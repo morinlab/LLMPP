@@ -1,2 +1,2 @@
-Gene	citekey	Tier	QC	Novel
-CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	1	TRUE

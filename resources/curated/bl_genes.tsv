@@ -1,11 +1,11 @@
 Gene	Tier	aSHM	QC	Mean Variant Quality	citekey	PMID	MutationEffect	Mutation-PMID	Effect-CiteKey	Additional_Support
 ARID1A	1				loveGeneticLandscapeMutations2012	23143597	LOF	38458187	barisicARID1AOrchestratesSWI2024	giulino-rothTargetedGenomicSequencing2012
-BACH2	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	26522720	hunterNFkBSubunitCRel2016	paneaWholeGenomeLandscape2019
-BCL6	1	TRUE	PASS	4	loveGeneticLandscapeMutations2012	30617194	LOF	12504096	masclePointMutationsBCL62003	grandeGenomewideDiscoverySomatic2019
+BACH2	2	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	26522720	hunterNFkBSubunitCRel2016	paneaWholeGenomeLandscape2019
+BCL6	1	TRUE	PASS	4	loveGeneticLandscapeMutations2012	23143597	LOF	12504096	masclePointMutationsBCL62003	grandeGenomewideDiscoverySomatic2019
 BCL7A	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	32576963	balinas-gaviraFrequentMutationsAminoterminal2020	thomasGeneticSubgroupsInform2023
 BMP7	1				paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
 CCND3	1				richterRecurrentMutationID32012	23143595	GOF	22885699	schmitzBurkittLymphomaPathogenesis2012	abateDistinctViralMutational2015
-CHD8	1				grandeGenomewideDiscoverySomatic2019	36201743				paneaWholeGenomeLandscape2019
+CHD8	1				thomasGeneticSubgroupsInform2023	36201743				paneaWholeGenomeLandscape2019
 CREBBP	1		PASS	4	loveGeneticLandscapeMutations2012	23143597	LOF	33431788	huangCREBBPEP300Mutations2021	grandeGenomewideDiscoverySomatic2019
 DDX3X	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	34437837	gongSequentialInverseDysregulation2021	abateDistinctViralMutational2015
 EZH2	1		PASS	5	loveGeneticLandscapeMutations2012	23143597				
@@ -13,11 +13,11 @@ FBXO11	1				richterRecurrentMutationID32012	23143595	LOF	22113614	duanFBXO11Targ
 FOXO1	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	23460611	trinhAnalysisFOXO1Mutations	grandeGenomewideDiscoverySomatic2019
 GNA13	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	26616858	ohayreInactivatingMutationsGNA132016	loveGeneticLandscapeMutations2012
 GNAI2	1				grandeGenomewideDiscoverySomatic2019	30617194				thomasGeneticSubgroupsInform2023
-HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	31558468				paneaWholeGenomeLandscape2019
+HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
 HNRNPU	1	TRUE			paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
 ID3	1				richterRecurrentMutationID32012	23143595				loveGeneticLandscapeMutations2012
 KMT2D	1				grandeGenomewideDiscoverySomatic2019	30617194	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	paneaWholeGenomeLandscape2019
-MYC	1	TRUE			johnstonCmycHypermutationBurkitt1992	1297477	GOF	38565249	freieGermlinePointMutation2024	loveGeneticLandscapeMutations2012
+MYC	1	TRUE			johnstonCmycHypermutationBurkitts1992	1297477	GOF	38565249	freieGermlinePointMutation2024	loveGeneticLandscapeMutations2012
 P2RY8	1				muppidiLossSignalingGa132014	25274307	LOF	25274307	muppidiLossSignalingGa132014	grandeGenomewideDiscoverySomatic2019
 PCBP1	1				schmitzBurkittLymphomaPathogenesis2012	22885699				wagenerPCBP1GeneEncoding2015
 PHF6	1				thomasGeneticSubgroupsInform2023	36201743				zhouSporadicEndemicBurkitt2019
@@ -116,7 +116,7 @@ ALPK2	3		FAIL	1	paneaWholeGenomeLandscape2019	31558468
 ATP2C2	3		FAIL	2	loveGeneticLandscapeMutations2012	23143597				
 BRAF	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 BRD4	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
-BTG2	3	TRUE	FAIL	1	loveGeneticLandscapeMutations2012	31558468				
+BTG2	3	TRUE	FAIL	1	paneaWholeGenomeLandscape2019	31558468				
 C6orf27	3		FAIL	Germline	loveGeneticLandscapeMutations2012	23143597				
 CAD	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 CCT6B	3		FAIL	Germline	loveGeneticLandscapeMutations2012	23143597				
@@ -128,7 +128,7 @@ CYB5D1	3		FAIL	2	loveGeneticLandscapeMutations2012	23143597
 CYP4F22	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 DLGAP1	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 DNMT1	3		FAIL	1	paneaWholeGenomeLandscape2019	31558468				
-DTX1	3	TRUE	FAIL	1	loveGeneticLandscapeMutations2012	31558468				
+DTX1	3	TRUE	FAIL	1	paneaWholeGenomeLandscape2019	31558468				
 EIF2C4	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 EML2	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
 ENTPD3	3		FAIL	2	loveGeneticLandscapeMutations2012	23143597				

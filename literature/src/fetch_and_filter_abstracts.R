@@ -420,6 +420,9 @@ annotated = fetch_dlbcl_gene_abstracts()
 
 
 full_gene_table = left_join(annotated,citation_counts_gene,by=c("Gene"="Hugo_Symbol"))
+
+dlbcl_genes = read_tsv("~/git/LLMPP/resources/curated/dlbcl_genes.tsv") %>% pull(Gene)
+
 require(GAMBLR)
 Sys.setenv(R_CONFIG_ACTIVE= "remote")
 genome_meta = get_gambl_metadata() %>% dplyr::filter(pathology=="DLBCL")
@@ -462,7 +465,7 @@ genome_coding = get_coding_ssm(these_samples_metadata = genome_meta)
 #create a patient-redacted MAF file for just the mutations in the full gene list
 genome_coding_annotated = left_join(genome_coding,dplyr::select(genome_meta,cohort,Tumor_Sample_Barcode,randomized_id)) %>%
   mutate(Tumor_Sample_Barcode=randomized_id) %>%
-  dplyr::filter(Hugo_Symbol %in% full_gene_table$Gene) %>%
+  dplyr::filter(Hugo_Symbol %in% dlbcl_genes) %>%
   dplyr::select(-randomized_id,-Matched_Norm_Sample_Barcode)
 
 write_tsv(genome_coding_annotated,file="~/git/LLMPP/literature/mutation_patterns/data/dlbcl_genome_gambl.maf.gz")

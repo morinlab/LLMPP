@@ -1,151 +1,151 @@
-Gene	citekey	Tier	QC	Novel
-KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	FALSE
-MYD88	ngoOncogenicallyActiveMYD882011a	1	NA	FALSE
-HIST1H1E	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-PIM1	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-CARD11	lenzOncogenicCARD11Mutations2008	1	NA	FALSE
-SPEN	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-TP53	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CDKN2A	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-ARID1B	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-SETD1B	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-GNA13	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SMARCA4	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-SGK1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MGA	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-DUSP2	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-CD70	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ATM	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-BTG2	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ZNF608	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-STAT6	yildizActivatingSTAT6Mutations2015c	1	NA	FALSE
-KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MTOR	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-BIRC6	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-IRF8	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-IRF4	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-PIK3CD	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-SETD2	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-TET2	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-B2M	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TNFAIP3	compagnoMutationsMultipleGenes2009a	1	NA	FALSE
-ARID5B	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-EZH2	morinSomaticMutationsAltering2010a	1	NA	FALSE
-ETS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ZNF292	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-BRINP3	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-MCL1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-EP300	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-KMT2C	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MYC	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-TBL1XR1	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-DCAF6	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-DDX10	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-PAX5	pasqualucciHypermutationMultipleProtooncogenes2001a	2	NA	FALSE
-KLHL14	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-GNAS	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-RB1	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-INO80	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-CDH8	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-BTG1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD79B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-DNMT3A	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-FOXO1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	TRUE
-BCL6	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BCL7A	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ZEB2	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-JAK3	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-MECOM	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-EBF1	bohleRoleEarlyBcell2013	1	NA	FALSE
-ANKRD17	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-ETV6	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-ZFAT	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-NCOR1	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MSH2	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-ATR	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-CHD1	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	FALSE
-PRDM1	pasqualucciInactivationPRDM1BLIMP12006a	1	NA	FALSE
-CD83	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-STAT3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TAF1	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-ZBTB7A	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-CCND3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MAP4K4	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-NF1	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-UBE2A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-IL16	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-SETD5	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-JUNB	lohrDiscoveryPrioritizationSomatic2012a	1	PASS	FALSE
-JAK1	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-PTPRK	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-CHST2	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-GOLGA5	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	FALSE
-RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-ACTB	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-CDC73	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-PIM2	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-BCL10	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BTK	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-CD58	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CBLB	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-MARK1	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-HNRNPU	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-SF3B1	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-UBR5	albuquerqueEnhancingKnowledgeDiscovery2017a	2	NA	FALSE
-MYB	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-TIPARP	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-NFKB2	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-MET	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-RRAGC	okosunRecurrentMTORC1activatingRRAGC2016a	1	NA	FALSE
-IKBKB	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-TOX	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-FAS	schollMutationsRegionFAS2007	1	NA	FALSE
-DICER1	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-GNAI2	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-MAGT1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-PHF6	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-POU2F2	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-XPO1	mareschalWholeExomeSequencing2016	1	NA	FALSE
-WAC	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-YY1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-CD22	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-HRAS	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-BRAF	tiacciBRAFMutationsHairycell2011a	1	NA	FALSE
-FOXP1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-HIST1H2BC	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-RARA	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-FUBP1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-STAT5B	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-KRAS	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-RUNX1	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-TCL1A	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	FALSE
-PTEN	reddyGeneticFunctionalDrivers2017	1	NA	TRUE
-FBXW7	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-MAP2K1	shinBRAFV600EMAP2K12015	2	NA	FALSE
-ZFX	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-BTBD3	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-CIITA	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-HNRNPD	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
-LIN54	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-MSH6	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-PIK3R1	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-KCMF1	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-SYK	reddyGeneticFunctionalDrivers2017	3	FAIL	TRUE
-TGFBR2	reddyGeneticFunctionalDrivers2017	2	PASS	TRUE
-CASP8	reddyGeneticFunctionalDrivers2017	2	NA	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	1	FALSE
+MYD88	ngoOncogenicallyActiveMYD882011	1	NA	1	FALSE
+HIST1H1E	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+PIM1	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+CARD11	lenzOncogenicCARD11Mutations2008	1	NA	1	FALSE
+SPEN	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+TP53	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CDKN2A	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+ARID1B	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+SETD1B	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+GNA13	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SMARCA4	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+SGK1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MGA	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+DUSP2	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+CD70	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ATM	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+BTG2	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ZNF608	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+STAT6	yildizActivatingSTAT6Mutations2015	1	NA	1	FALSE
+KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MTOR	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+BIRC6	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+IRF8	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+IRF4	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+PIK3CD	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+SETD2	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+TET2	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+B2M	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TNFAIP3	compagnoMutationsMultipleGenes2009	1	NA	1	FALSE
+ARID5B	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+EZH2	morinSomaticMutationsAltering2010	1	NA	1	FALSE
+ETS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ZNF292	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+BRINP3	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+MCL1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+EP300	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+KMT2C	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MYC	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+TBL1XR1	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+DCAF6	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+DDX10	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+PAX5	pasqualucciHypermutationMultipleProtooncogenes2001	2	NA	2	FALSE
+KLHL14	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+GNAS	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+RB1	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+INO80	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+CDH8	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+BTG1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
+DNMT3A	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+FOXO1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	1	TRUE
+BCL6	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BCL7A	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ZEB2	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+JAK3	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+MECOM	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+EBF1	bohleRoleEarlyBcell2013	1	NA	1	FALSE
+ANKRD17	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+ETV6	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+ZFAT	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+NCOR1	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MSH2	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+ATR	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+CHD1	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	1	FALSE
+PRDM1	pasqualucciInactivationPRDM1BLIMP12006	1	NA	1	FALSE
+CD83	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+STAT3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TAF1	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+ZBTB7A	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+CCND3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MAP4K4	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+NF1	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+UBE2A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+IL16	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+SETD5	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+JUNB	lohrDiscoveryPrioritizationSomatic2012	1	PASS	1	FALSE
+JAK1	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+PTPRK	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+CHST2	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+GOLGA5	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	1	FALSE
+RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+ACTB	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+CDC73	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+PIM2	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+BCL10	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BTK	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+CD58	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CBLB	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+MARK1	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+HNRNPU	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+SF3B1	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+UBR5	albuquerqueEnhancingKnowledgeDiscovery2017	2	NA	2	FALSE
+MYB	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+TIPARP	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+NFKB2	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+MET	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+RRAGC	okosunRecurrentMTORC1activatingRRAGC2016	1	NA	1	FALSE
+IKBKB	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+TOX	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+FAS	schollMutationsRegionFAS2007	1	NA	1	FALSE
+DICER1	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+GNAI2	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+MAGT1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+PHF6	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+POU2F2	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+XPO1	mareschalWholeExomeSequencing2016	1	NA	1	FALSE
+WAC	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+YY1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+CD22	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+HRAS	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+BRAF	tiacciBRAFMutationsHairycell2011	1	NA	1	FALSE
+FOXP1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+HIST1H2BC	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+RARA	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+FUBP1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+STAT5B	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+KRAS	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+RUNX1	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+TCL1A	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	1	FALSE
+PTEN	reddyGeneticFunctionalDrivers2017	1	NA	1	TRUE
+FBXW7	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+MAP2K1	shinBRAFV600EMAP2K12015	2	NA	2	FALSE
+ZFX	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+BTBD3	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+CIITA	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+HNRNPD	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
+LIN54	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+MSH6	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+PIK3R1	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+KCMF1	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+SYK	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+TGFBR2	reddyGeneticFunctionalDrivers2017	2	PASS	2	TRUE
+CASP8	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE

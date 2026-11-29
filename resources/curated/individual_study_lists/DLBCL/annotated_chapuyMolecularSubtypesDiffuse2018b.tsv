@@ -1,99 +1,99 @@
-Gene	citekey	Tier	QC	Novel
-TP53	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MYD88	ngoOncogenicallyActiveMYD882011a	1	NA	FALSE
-CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-CD79B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-HLA-B	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-CD70	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-FAS	schollMutationsRegionFAS2007	1	NA	FALSE
-KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-PRDM1	pasqualucciInactivationPRDM1BLIMP12006a	1	NA	FALSE
-TBL1XR1	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-BTG1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	FALSE
-CARD11	lenzOncogenicCARD11Mutations2008	1	NA	FALSE
-HLA-A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-PIM1	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-CCND3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-B2M	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-HIST1H1C	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-EBF1	bohleRoleEarlyBcell2013	1	NA	FALSE
-CD58	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TNFAIP3	compagnoMutationsMultipleGenes2009a	1	NA	FALSE
-KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	FALSE
-HLA-C	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-EEF1A1	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-UBE2A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-EZH2	morinSomaticMutationsAltering2010a	1	NA	FALSE
-POU2AF1	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-HIST1H1E	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-POU2F2	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-BRAF	tiacciBRAFMutationsHairycell2011a	1	NA	FALSE
-SGK1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-IGLL5	chapuyMolecularSubtypesDiffuse2018b	2	NA	TRUE
-STAT3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-GNA13	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BCL6	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ACTB	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-STAT6	yildizActivatingSTAT6Mutations2015c	1	NA	FALSE
-LYN	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-HVCN1	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-ETV6	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	FALSE
-KRAS	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TOX	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-HIST1H1B	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-HIST1H2BC	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-CRIP1	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-HIST1H2AC	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	FALSE
-BCL10	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD83	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-PTEN	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-EP300	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-GRB2	pasqualucciAnalysisCodingGenome2011	1	NA	FALSE
-NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	FALSE
-HIST1H2BK	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-ZC3H12A	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-XPO1	mareschalWholeExomeSequencing2016	1	NA	FALSE
-IRF8	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SPEN	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-CD274	morinFrequentMutationHistonemodifying2011	2	NA	FALSE
-HIST1H1D	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-RAD9A	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-DTX1	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-YY1	reddyGeneticFunctionalDrivers2017	2	PASS	FALSE
-NAV1	chapuyMolecularSubtypesDiffuse2018b	2	NA	TRUE
-CCL4	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-HIST1H2AM	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-LTB	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-SMEK1	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-NANOG	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-HLA-DMA	chapuyMolecularSubtypesDiffuse2018b	2	NA	TRUE
-SIN3A	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-ETS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-PRKCB	morinMutationalStructuralAnalysis2013	2	PASS	FALSE
-PRPS1	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-PDE4DIP	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-TLR2	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-ZNF423	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-SF3B1	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-CIITA	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-NLRP8	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-BCL11A	chapuyMolecularSubtypesDiffuse2018b	2	NA	TRUE
-ZEB2	reddyGeneticFunctionalDrivers2017	2	NA	FALSE
-GNAI2	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-FUT5	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	TRUE
-HIST1H3B	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-HIST2H2BE	chapuyMolecularSubtypesDiffuse2018b	1	NA	TRUE
-COQ7	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
-IL6	chapuyMolecularSubtypesDiffuse2018b	2	PASS	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+TP53	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MYD88	ngoOncogenicallyActiveMYD882011	1	NA	1	FALSE
+CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
+HLA-B	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+CD70	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+FAS	schollMutationsRegionFAS2007	1	NA	1	FALSE
+KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+PRDM1	pasqualucciInactivationPRDM1BLIMP12006	1	NA	1	FALSE
+TBL1XR1	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+BTG1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	1	FALSE
+CARD11	lenzOncogenicCARD11Mutations2008	1	NA	1	FALSE
+HLA-A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+PIM1	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+CCND3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+B2M	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+HIST1H1C	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+EBF1	bohleRoleEarlyBcell2013	1	NA	1	FALSE
+CD58	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TNFAIP3	compagnoMutationsMultipleGenes2009	1	NA	1	FALSE
+KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	1	FALSE
+HLA-C	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+EEF1A1	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+UBE2A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+EZH2	morinSomaticMutationsAltering2010	1	NA	1	FALSE
+POU2AF1	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+HIST1H1E	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+POU2F2	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+BRAF	tiacciBRAFMutationsHairycell2011	1	NA	1	FALSE
+SGK1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+IGLL5	chapuyMolecularSubtypesDiffuse2018	2	NA	2	FALSE
+STAT3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+GNA13	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BCL6	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ACTB	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+STAT6	yildizActivatingSTAT6Mutations2015	1	NA	1	FALSE
+LYN	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+HVCN1	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+ETV6	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	1	FALSE
+KRAS	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TOX	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+HIST1H1B	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+HIST1H2BC	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+CRIP1	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+HIST1H2AC	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	1	FALSE
+BCL10	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD83	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+PTEN	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+EP300	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+GRB2	pasqualucciAnalysisCodingGenome2011	1	NA	1	FALSE
+NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	1	FALSE
+HIST1H2BK	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+ZC3H12A	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+XPO1	mareschalWholeExomeSequencing2016	1	NA	1	FALSE
+IRF8	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SPEN	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+CD274	morinFrequentMutationHistonemodifying2011	2	NA	2	FALSE
+HIST1H1D	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+RAD9A	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+DTX1	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+YY1	reddyGeneticFunctionalDrivers2017	2	PASS	2	FALSE
+NAV1	chapuyMolecularSubtypesDiffuse2018	2	NA	2	FALSE
+CCL4	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+HIST1H2AM	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+LTB	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+SMEK1	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+NANOG	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+HLA-DMA	chapuyMolecularSubtypesDiffuse2018	2	NA	2	FALSE
+SIN3A	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+ETS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+PRKCB	morinMutationalStructuralAnalysis2013	2	PASS	2	FALSE
+PRPS1	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+PDE4DIP	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+TLR2	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+ZNF423	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+SF3B1	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+CIITA	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+NLRP8	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+BCL11A	chapuyMolecularSubtypesDiffuse2018	2	NA	2	FALSE
+ZEB2	reddyGeneticFunctionalDrivers2017	2	NA	2	FALSE
+GNAI2	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+FUT5	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+HIST1H3B	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+HIST2H2BE	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+COQ7	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+IL6	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE

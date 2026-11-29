@@ -1,2 +1,2 @@
-Gene	citekey	Tier	QC	Novel
-CARD11	lenzOncogenicCARD11Mutations2008	1	NA	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+CARD11	lenzOncogenicCARD11Mutations2008	1	NA	1	TRUE

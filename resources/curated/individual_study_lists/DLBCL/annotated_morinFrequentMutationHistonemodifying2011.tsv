@@ -1,40 +1,40 @@
-Gene	citekey	Tier	QC	Novel
-B2M	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-BCL10	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-BCL6	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	FALSE
-BTG1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-BTG2	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CARD11	lenzOncogenicCARD11Mutations2008	1	NA	FALSE
-CCND3	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CD274	morinFrequentMutationHistonemodifying2011	2	NA	TRUE
-CD58	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CD70	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CD79B	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CIITA	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-ETS1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-EZH2	morinSomaticMutationsAltering2010a	1	NA	FALSE
-FAS	schollMutationsRegionFAS2007	1	NA	FALSE
-FAT2	morinFrequentMutationHistonemodifying2011	2	NA	TRUE
-FOXO1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-GNA13	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-HIST1H1C	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-IRF4	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-IRF8	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-BCL7A	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-PIM1	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-MYD88	ngoOncogenicallyActiveMYD882011a	1	NA	FALSE
-S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-SGK1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-STAT3	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-RAPGEF1	morinFrequentMutationHistonemodifying2011	2	NA	TRUE
-TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-TP53	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
-ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+B2M	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+BCL10	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+BCL6	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	1	FALSE
+BTG1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+BTG2	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+CARD11	lenzOncogenicCARD11Mutations2008	1	NA	1	FALSE
+CCND3	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+CD274	morinFrequentMutationHistonemodifying2011	2	NA	2	TRUE
+CD58	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+CD70	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
+CIITA	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+ETS1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+EZH2	morinSomaticMutationsAltering2010	1	NA	1	FALSE
+FAS	schollMutationsRegionFAS2007	1	NA	1	FALSE
+FAT2	morinFrequentMutationHistonemodifying2011	2	NA	2	TRUE
+FOXO1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+GNA13	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+HIST1H1C	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+IRF4	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+IRF8	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+IKZF3	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+BCL7A	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+PIM1	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+KLHL6	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+MYD88	ngoOncogenicallyActiveMYD882011	1	NA	1	FALSE
+S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+SGK1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+STAT3	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+RAPGEF1	morinFrequentMutationHistonemodifying2011	2	NA	2	TRUE
+TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+TP53	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE
+ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	1	TRUE

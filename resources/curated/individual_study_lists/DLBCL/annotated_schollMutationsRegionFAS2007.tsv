@@ -1,2 +1,2 @@
-Gene	citekey	Tier	QC	Novel
-FAS	schollMutationsRegionFAS2007	1	NA	TRUE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+FAS	schollMutationsRegionFAS2007	1	NA	1	TRUE

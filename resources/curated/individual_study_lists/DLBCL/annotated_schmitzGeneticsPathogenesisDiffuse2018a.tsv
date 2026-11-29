@@ -1,63 +1,63 @@
-Gene	citekey	Tier	QC	Novel
-ACTB	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-BCL10	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	FALSE
-BCL6	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BTG1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BTG2	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD58	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD70	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD79B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD83	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-CDKN2A	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-CIITA	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-DTX1	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-DUSP2	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-EP300	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-ETS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ETV6	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-EZH2	morinSomaticMutationsAltering2010a	1	NA	FALSE
-FOXC1	schmitzGeneticsPathogenesisDiffuse2018a	2	NA	TRUE
-GRHPR	schmitzGeneticsPathogenesisDiffuse2018a	1	NA	TRUE
-HLA-A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-HLA-B	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-ID3	schmitzGeneticsPathogenesisDiffuse2018a	2	NA	TRUE
-IRF4	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-IRF8	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ITPKB	schmitzGeneticsPathogenesisDiffuse2018a	1	NA	TRUE
-JUNB	lohrDiscoveryPrioritizationSomatic2012a	1	PASS	FALSE
-KLF2	pasqualucciAnalysisCodingGenome2011	1	NA	FALSE
-KLHL14	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MPEG1	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-MYD88	ngoOncogenicallyActiveMYD882011a	1	NA	FALSE
-NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	FALSE
-NOL9	schmitzGeneticsPathogenesisDiffuse2018a	1	NA	TRUE
-NOTCH1	pasqualucciAnalysisCodingGenome2011	1	NA	FALSE
-NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-OSBPL10	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-PIM1	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-PIM2	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-PRDM1	pasqualucciInactivationPRDM1BLIMP12006a	1	NA	FALSE
-PRKDC	schmitzGeneticsPathogenesisDiffuse2018a	2	NA	TRUE
-S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SETD1B	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-SGK1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SPEN	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-STAT3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-STAT6	yildizActivatingSTAT6Mutations2015c	1	NA	FALSE
-TBL1XR1	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-TET2	albuquerqueEnhancingKnowledgeDiscovery2017a	1	NA	FALSE
-TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TNFAIP3	compagnoMutationsMultipleGenes2009a	1	NA	FALSE
-TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TOX	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-TP53	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-UBE2A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-WEE1	schmitzGeneticsPathogenesisDiffuse2018a	1	NA	TRUE
-ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+ACTB	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+BCL10	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BCL2	tanakaFrequentIncidenceSomatic1992	1	NA	1	FALSE
+BCL6	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BTG1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BTG2	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD58	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD70	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
+CD83	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+CDKN2A	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+CIITA	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+DTX1	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+DUSP2	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+EP300	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+ETS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ETV6	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+EZH2	morinSomaticMutationsAltering2010	1	NA	1	FALSE
+FOXC1	schmitzGeneticsPathogenesisDiffuse2018	2	NA	2	FALSE
+GRHPR	schmitzGeneticsPathogenesisDiffuse2018	1	NA	1	FALSE
+HLA-A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+HLA-B	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+ID3	schmitzGeneticsPathogenesisDiffuse2018	2	NA	2	FALSE
+IRF4	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+IRF8	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ITPKB	schmitzGeneticsPathogenesisDiffuse2018	1	NA	1	FALSE
+JUNB	lohrDiscoveryPrioritizationSomatic2012	1	PASS	1	FALSE
+KLF2	pasqualucciAnalysisCodingGenome2011	1	NA	1	FALSE
+KLHL14	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MEF2B	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MPEG1	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+MYD88	ngoOncogenicallyActiveMYD882011	1	NA	1	FALSE
+NFKBIA	thomasMutationalAnalysisIkappaBalpha2004	1	NA	1	FALSE
+NOL9	schmitzGeneticsPathogenesisDiffuse2018	1	NA	1	FALSE
+NOTCH1	pasqualucciAnalysisCodingGenome2011	1	NA	1	FALSE
+NOTCH2	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+OSBPL10	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+PIM1	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+PIM2	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+PRDM1	pasqualucciInactivationPRDM1BLIMP12006	1	NA	1	FALSE
+PRKDC	schmitzGeneticsPathogenesisDiffuse2018	2	NA	2	FALSE
+S1PR2	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SETD1B	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+SGK1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SPEN	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+STAT3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+STAT6	yildizActivatingSTAT6Mutations2015	1	NA	1	FALSE
+TBL1XR1	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+TET2	albuquerqueEnhancingKnowledgeDiscovery2017	1	NA	1	FALSE
+TMEM30A	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TNFAIP3	compagnoMutationsMultipleGenes2009	1	NA	1	FALSE
+TNFRSF14	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TOX	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+TP53	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+UBE2A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+WEE1	schmitzGeneticsPathogenesisDiffuse2018	1	NA	1	FALSE
+ZFP36L1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE

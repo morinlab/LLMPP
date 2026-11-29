@@ -148,7 +148,6 @@ These lists are meant to be comprehensive lists of genes that are (reportedly) e
 |CTSS||1||
 |HIST1H2BG||1||
 |VMA21||1||
-|BACH2|||1|
 |BMP7|||1|
 |CHD8|||1|
 |PCBP1|||1|

@@ -1,10 +1,10 @@
 citekey	methodology	date	tumor-normal pairs	unpaired-tumors	cell lines	notes
 tanakaFrequentIncidenceSomatic1992	Sanger	1992-01-01	0	5	0	
-johnstonCmycHypermutationBurkitt1992	Sanger	1992-12-01	0	0	9	
+johnstonCmycHypermutationBurkitts1992	Sanger	1992-12-01	0	0	9	
 pasqualucciHypermutationMultipleProtooncogenes2001	Sanger	2001-07-19	11	28	0	
 wildaInactivationARFMDM2p53Pathway2004	Sanger	2004-03-01	0	24	0	
 pasqualucciInactivationPRDM1BLIMP12006	Sanger	2006-02-02	134	0	20	
-schollMutationsRegionFAS2007	Sanger	2007-05-01				
+schollMutations5Region2007	Sanger	2007-05-01				
 lenzOncogenicCARD11Mutations2008	Sanger	2008-03-03	6	217	21	
 compagnoMutationsMultipleGenes2009	Sanger	2009-06-04	0	101	Unclear	
 morinSomaticMutationsAltering2010	RNA-seq/WGS	2010-02-02	1	31	7	

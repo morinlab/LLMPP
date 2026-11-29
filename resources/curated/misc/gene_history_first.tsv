@@ -5,7 +5,7 @@ ABCA4	2016		DLBCL	3
 ABCB1	2016		DLBCL	3
 ABCC9	2013	beaLandscapeSomaticMutations2013	MCL	2
 ABI3BP	2013		DLBCL	2
-ABL2	2023	russler-germainMutationsAssociatedProgression2023	FL	2
+ABL2	2023	kalmbachNovelInsightsPathogenesis2023	FL	2
 ACAD9	2012	loveGeneticLandscapeMutations2012	BL	3
 ACE	2012		DLBCL	3
 ACSM3	2012		DLBCL	3
@@ -77,7 +77,7 @@ ATR	2015		DLBCL	2
 AXDND1	2023	gomezUltraDeepSequencingReveals2023	PMBL	2
 B2M	2023	LOF	DLBCL	1
 B4GALNT2	2023		DLBCL	3
-BACH2	2019	grandeGenomewideDiscoverySomatic2019	BL	1
+BACH2	2019	grandeGenomewideDiscoverySomatic2019	BL	2
 BAI1	2019		DLBCL	2
 BAZ1A	2019		DLBCL	3
 BCAT2	2019		DLBCL	3
@@ -164,7 +164,7 @@ CGN	2023		DLBCL	3
 CHD1	2023		DLBCL	3
 CHD3	2023		DLBCL	3
 CHD4	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
-CHD8	2019	grandeGenomewideDiscoverySomatic2019	BL	1
+CHD8	2023	thomasGeneticSubgroupsInform2023	BL	1
 CHEK2	2019		DLBCL	3
 CHMP4C	2013	beaLandscapeSomaticMutations2013	MCL	2
 CHRM5	2013		DLBCL	3
@@ -349,7 +349,7 @@ GABRG1	2021		DLBCL	3
 GAK	2021		DLBCL	3
 GATA2	2021		DLBCL	3
 GATA3	2021		DLBCL	3
-GBP7	2023	russler-germainMutationsAssociatedProgression2023	FL	2
+GBP7	2023	kalmbachNovelInsightsPathogenesis2023	FL	2
 GCN1L1	2023		DLBCL	3
 GCSAM	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 GGTLA4	2012	loveGeneticLandscapeMutations2012	BL	2
@@ -493,7 +493,7 @@ KIF1C	2013		DLBCL	2
 KIF21B	2013		DLBCL	3
 KIF26A	2017	jalladesExomeSequencingIdentifies2017	MZL	2
 KIFC3	2012	loveGeneticLandscapeMutations2012	BL	3
-KIR3DL1	2023	russler-germainMutationsAssociatedProgression2023	FL	2
+KIR3DL1	2023	kalmbachNovelInsightsPathogenesis2023	FL	2
 KIT	2023		DLBCL	3
 KITLG	2023		DLBCL	3
 KLB	2023		DLBCL	3
@@ -535,7 +535,7 @@ LTB	2021		DLBCL	1
 LUZP4	2013	beaLandscapeSomaticMutations2013	MCL	2
 LYN	2013		DLBCL	2
 LYST	2013		DLBCL	3
-MAGEC1	2023	russler-germainMutationsAssociatedProgression2023	FL	2
+MAGEC1	2023	kalmbachNovelInsightsPathogenesis2023	FL	2
 MAGEC2	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 MAGEC3	2019		DLBCL	2
 MAGT1	2019		DLBCL	2
@@ -545,7 +545,7 @@ MAP2K3	2019		DLBCL	3
 MAP3K14	2011	rossiAlterationBIRC3Multiple2011	MZL	1
 MAP3K6	2012	loveGeneticLandscapeMutations2012	BL	3
 MAP4K4	2012		DLBCL	3
-MAP7D1	2023	russler-germainMutationsAssociatedProgression2023	FL	2
+MAP7D1	2023	kalmbachNovelInsightsPathogenesis2023	FL	2
 MARCHF7	2023		DLBCL	3
 MARK1	2023		DLBCL	3
 MBL2	2023		DLBCL	3
@@ -842,7 +842,7 @@ SMAD3	NA	Unknown	PMBL	2
 SMARCA1	NA		DLBCL	2
 SMARCA2	NA	Unknown	PMBL	2
 SMARCA4	NA	LOF	DLBCL	1
-SMARCB1	2020	nadeuGenomicEpigenomicInsights2020b	MCL	2
+SMARCB1	2020	nadeuGenomicEpigenomicInsights2020	MCL	2
 SMC1A	2014	zhangGenomicLandscapeMantle2014	MCL	2
 SMEK1	2014		DLBCL	2
 SMO	2014		DLBCL	3
@@ -868,7 +868,7 @@ SULF2	2016		DLBCL	3
 SWAP70	2012	rossiCodingGenomeSplenic2012	MZL	2
 SYK	2012		DLBCL	3
 SYN2	2012		DLBCL	2
-SYNE1	2020	nadeuGenomicEpigenomicInsights2020b	MCL	1
+SYNE1	2020	nadeuGenomicEpigenomicInsights2020	MCL	1
 SYNGAP1	2012	loveGeneticLandscapeMutations2012	BL	3
 SYPL1	2012		DLBCL	2
 TAF1	2012		DLBCL	1
@@ -887,7 +887,7 @@ TCF3	2012	schmitzBurkittLymphomaPathogenesis2012	BL	1
 TCL1A	2012		DLBCL	2
 TCTN2	2016	spinaGeneticsNodalMarginal2016	MZL	2
 TECRL	2016		DLBCL	3
-TERT	2020	nadeuGenomicEpigenomicInsights2020b	MCL	1
+TERT	2020	nadeuGenomicEpigenomicInsights2020	MCL	1
 TET2	2020	LOF	DLBCL	1
 TET3	NA	Unknown	PMBL	2
 TFAP4	2019	grandeGenomewideDiscoverySomatic2019	BL	1

@@ -1,134 +1,134 @@
-Gene	citekey	Tier	QC	Novel
-IGLL5	chapuyMolecularSubtypesDiffuse2018b	2	NA	FALSE
-KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-BTG2	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-B2M	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-PIM1	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-CARD11	lenzOncogenicCARD11Mutations2008	1	NA	FALSE
-ATM	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-EGFR	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-P2RY8	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-STAT3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TNFAIP3	compagnoMutationsMultipleGenes2009a	1	NA	FALSE
-HLA-C	chapuyMolecularSubtypesDiffuse2018b	1	NA	FALSE
-IRF4	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-MYD88	ngoOncogenicallyActiveMYD882011a	1	NA	FALSE
-PDE4DIP	chapuyMolecularSubtypesDiffuse2018b	3	FAIL	FALSE
-RHPN2	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ZNF814	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-AGA	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011a	1	NA	FALSE
-DOCK5	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-KDR	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-CD79B	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CIITA	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-FAS	schollMutationsRegionFAS2007	1	NA	FALSE
-FLNC	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-HLA-A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-MYC	pasqualucciHypermutationMultipleProtooncogenes2001a	1	NA	FALSE
-NF1	zhangGeneticHeterogeneityDiffuse2013	2	NA	FALSE
-PCDH7	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-POLQ	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-SGK1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-TLN1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-TP53	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-ACTG1	fanComprehensiveCharacterizationDriver2020b	1	NA	TRUE
-DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-FLNA	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-FN1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-HLA-B	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-HLA-DRB1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-IL6ST	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-KLF2	pasqualucciAnalysisCodingGenome2011	1	NA	FALSE
-NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	FALSE
-PABPC1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PGR	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PLCG2	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PRDM1	pasqualucciInactivationPRDM1BLIMP12006a	1	NA	FALSE
-RECQL4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-RET	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-TNF	lohrDiscoveryPrioritizationSomatic2012a	2	NA	FALSE
-TPR	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-TYRO3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-UBE2A	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-UBXN11	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-UNC13B	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-ACTB	lohrDiscoveryPrioritizationSomatic2012a	1	NA	FALSE
-APMAP	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-BRCA1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CBX3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CSNK2A1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	FALSE
-DHX33	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-EZH2	morinSomaticMutationsAltering2010a	1	NA	FALSE
-FAM161A	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-GATA3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-IKBKB	reddyGeneticFunctionalDrivers2017	2	PASS	FALSE
-ITGB4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ITPR1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-MAP2K1	shinBRAFV600EMAP2K12015	2	NA	FALSE
-MCM8	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-MLH1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-NFKB2	reddyGeneticFunctionalDrivers2017	3	FAIL	FALSE
-PTCH1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	FALSE
-RAF1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-RAPGEF3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-RIF1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-SCYL1	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-SLC16A8	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-SMARCA4	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-SMO	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-STAT6	yildizActivatingSTAT6Mutations2015c	1	NA	FALSE
-TLR4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-UBXN2B	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-VANGL1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ZMYM4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ABCB1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ATP6V0A1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-ATR	reddyGeneticFunctionalDrivers2017	2	PASS	FALSE
-CCND3	morinFrequentMutationHistonemodifying2011	1	NA	FALSE
-CD44	arthurGenomewideDiscoverySomatic2018	2	NA	FALSE
-CDH1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CDKN1A	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CGN	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CHEK2	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CSNK1A1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-CYYR1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-DGCR8	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-DLGAP1	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-ECT2L	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-FAIM	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-FLT1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-FZD1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-GATA2	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-GNAI2	morinMutationalStructuralAnalysis2013	1	NA	FALSE
-HFE	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-JAK3	reddyGeneticFunctionalDrivers2017	2	NA	FALSE
-KITLG	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-KLRC4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-LEPR	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-LYN	chapuyMolecularSubtypesDiffuse2018b	2	PASS	FALSE
-MAP2K3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-MMEL1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-MSN	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-NGFR	zhangGeneticHeterogeneityDiffuse2013	3	NA	FALSE
-NOTCH3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-NUP153	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PDGFRB	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PFN1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PLCB4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-POLD3	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PPP2R2B	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-PTEN	reddyGeneticFunctionalDrivers2017	1	NA	FALSE
-RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	FALSE
-RIMS4	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-RPTOR	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-SOS2	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-TECRL	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-TLR2	chapuyMolecularSubtypesDiffuse2018b	2	PASS	FALSE
-TNPO1	fanComprehensiveCharacterizationDriver2020b	3	NA	TRUE
-XPO1	mareschalWholeExomeSequencing2016	1	NA	FALSE
+Gene	citekey	Tier	QC	DLBCL_Tier	Novel
+IGLL5	chapuyMolecularSubtypesDiffuse2018	2	NA	2	FALSE
+KMT2D	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+BTG2	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+B2M	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+PIM1	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+CARD11	lenzOncogenicCARD11Mutations2008	1	NA	1	FALSE
+ATM	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+EGFR	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+P2RY8	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+STAT3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TNFAIP3	compagnoMutationsMultipleGenes2009	1	NA	1	FALSE
+HLA-C	chapuyMolecularSubtypesDiffuse2018	1	NA	1	FALSE
+IRF4	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+MYD88	ngoOncogenicallyActiveMYD882011	1	NA	1	FALSE
+PDE4DIP	chapuyMolecularSubtypesDiffuse2018	3	FAIL	3	FALSE
+RHPN2	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ZNF814	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+AGA	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CREBBP	pasqualucciInactivatingMutationsAcetyltransferase2011	1	NA	1	FALSE
+DOCK5	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+KDR	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+TMSB4X	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+ARID1A	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
+CIITA	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+FAS	schollMutationsRegionFAS2007	1	NA	1	FALSE
+FLNC	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+HLA-A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+MYC	pasqualucciHypermutationMultipleProtooncogenes2001	1	NA	1	FALSE
+NF1	zhangGeneticHeterogeneityDiffuse2013	2	NA	2	FALSE
+PCDH7	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+POLQ	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+SGK1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+SOCS1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+TLN1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+TP53	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+ACTG1	fanComprehensiveCharacterizationDriver2020	1	NA	1	FALSE
+DDX3X	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+FLNA	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+FN1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+HLA-B	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+HLA-DRB1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+IL6ST	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+KLF2	pasqualucciAnalysisCodingGenome2011	1	NA	1	FALSE
+NFKBIE	morinGeneticLandscapesRelapsed2016	1	NA	1	FALSE
+PABPC1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PGR	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PLCG2	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PRDM1	pasqualucciInactivationPRDM1BLIMP12006	1	NA	1	FALSE
+RECQL4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+RET	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+TNF	lohrDiscoveryPrioritizationSomatic2012	2	NA	2	FALSE
+TPR	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+TYRO3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+UBE2A	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+UBXN11	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+UNC13B	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+ACTB	lohrDiscoveryPrioritizationSomatic2012	1	NA	1	FALSE
+APMAP	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+BRCA1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CBX3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CSNK2A1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CXCR4	khodabakhshiRecurrentTargetsAberrant2012	1	NA	1	FALSE
+DHX33	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+EZH2	morinSomaticMutationsAltering2010	1	NA	1	FALSE
+FAM161A	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+GATA3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+IKBKB	reddyGeneticFunctionalDrivers2017	2	PASS	2	FALSE
+ITGB4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ITPR1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+MAP2K1	shinBRAFV600EMAP2K12015	2	NA	2	FALSE
+MCM8	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+MLH1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+NFKB2	reddyGeneticFunctionalDrivers2017	3	FAIL	3	FALSE
+PTCH1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PTPN6	reddyGeneticFunctionalDrivers2017	1	PASS	1	FALSE
+RAF1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+RAPGEF3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+RIF1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+SCYL1	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+SLC16A8	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+SMARCA4	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+SMO	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+STAT6	yildizActivatingSTAT6Mutations2015	1	NA	1	FALSE
+TLR4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+UBXN2B	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+VANGL1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ZMYM4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ABCB1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ATP6V0A1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+ATR	reddyGeneticFunctionalDrivers2017	2	PASS	2	FALSE
+CCND3	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
+CD44	arthurGenomewideDiscoverySomatic2018	2	NA	2	FALSE
+CDH1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CDKN1A	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CGN	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CHEK2	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CSNK1A1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+CYYR1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+DGCR8	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+DLGAP1	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+ECT2L	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+FAIM	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+FLT1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+FZD1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+GATA2	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+GNAI2	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
+HFE	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+JAK3	reddyGeneticFunctionalDrivers2017	2	NA	2	FALSE
+KITLG	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+KLRC4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+LEPR	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+LYN	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+MAP2K3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+MMEL1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+MSN	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+NGFR	zhangGeneticHeterogeneityDiffuse2013	3	NA	3	FALSE
+NOTCH3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+NUP153	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PDGFRB	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PFN1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PLCB4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+POLD3	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PPP2R2B	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+PTEN	reddyGeneticFunctionalDrivers2017	1	NA	1	FALSE
+RHOA	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
+RIMS4	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+RPTOR	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+SOS2	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+TECRL	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+TLR2	chapuyMolecularSubtypesDiffuse2018	2	PASS	2	FALSE
+TNPO1	fanComprehensiveCharacterizationDriver2020	3	NA	3	FALSE
+XPO1	mareschalWholeExomeSequencing2016	1	NA	1	FALSE
