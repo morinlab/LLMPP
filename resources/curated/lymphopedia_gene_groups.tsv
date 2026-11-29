@@ -1,0 +1,10 @@
+group	slug	position	gene	note
+IGH constant genes	igh-constant	1	IGHM	IGH constant genes in locus order from the VDJ outwards; Lymphopedia gives the group one page, not gene pages
+IGH constant genes	igh-constant	2	IGHD	
+IGH constant genes	igh-constant	3	IGHG3	
+IGH constant genes	igh-constant	4	IGHG1	
+IGH constant genes	igh-constant	5	IGHA1	
+IGH constant genes	igh-constant	6	IGHG2	
+IGH constant genes	igh-constant	7	IGHG4	
+IGH constant genes	igh-constant	8	IGHE	
+IGH constant genes	igh-constant	9	IGHA2	
