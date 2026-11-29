@@ -110,7 +110,7 @@ STAT3	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	2386182
 STAT6	1	FALSE	NA		yildizActivatingSTAT6Mutations2015	25428220	GOF	35851155	mentzPARP14NovelTarget2022	TRUE	
 TAF1	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	
 TBL1XR1	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	32619424	venturuttiTBL1XR1MutationsDrive2020	TRUE	
-TET2	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	23831920	asmarGenomewideProfilingIdentifies2013	TRUE	
+TET2	1	FALSE	NA		asmarGenomewideProfilingIdentifies2013	23831920	LOF	23831920	asmarGenomewideProfilingIdentifies2013	TRUE	
 TMEM30A	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	32094924	ennishiTMEM30ALossoffunctionMutations2020	TRUE	
 TMSB4X	1	TRUE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 TNFAIP3	1	FALSE	NA		compagnoMutationsMultipleGenes2009	19412164	LOF	19412164	compagnoMutationsMultipleGenes2009	TRUE	
