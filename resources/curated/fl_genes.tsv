@@ -40,7 +40,7 @@ MEF2B	1	TRUE			morinFrequentMutationHistonemodifying2011	21796119	NEO	23974956; 
 MYC	1	TRUE			rossiAberrantSomaticHypermutation2006	17018394	GOF	38565249	freieGermlinePointMutation2024	crouchMolecularSubclustersFollicular2022	
 PIM1	1	TRUE			drevalGeneticSubdivisionsFollicular2023	37084389	GOF	27904766	kuoRolePIM1Ibrutinibresistant2016	crouchMolecularSubclustersFollicular2022	
 POU2AF1	1				krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
-POU2F2	1				krysiakRecurrentSomaticMutations2017	28064239	LOF	26993806	hodsonRegulationNormalBcell2016	crouchMolecularSubclustersFollicular2022	
+POU2F2	1				krysiakRecurrentSomaticMutations2017	28064239	NEO	26993806	hodsonRegulationNormalBcell2016	crouchMolecularSubclustersFollicular2022	
 RRAGC	1				okosunRecurrentMTORC1activatingRRAGC2016	26691987	GOF	26691987	okosunRecurrentMTORC1activatingRRAGC2016	drevalGeneticSubdivisionsFollicular2023	
 SGK1	1	TRUE			morinFrequentMutationHistonemodifying2011	21796119	GOF	33988691	gaoSGK1MutationsDLBCL2021	crouchMolecularSubclustersFollicular2022	
 SMARCA4	1				greenMutationsEarlyFollicular2015	25713363	LOF	33144586	fernandoFunctionalCharacterizationSMARCA42020	krysiakRecurrentSomaticMutations2017	
@@ -103,7 +103,7 @@ PRKDC	2				hubschmannMutationalMechanismsShaping2021	33953289
 PTPRD	2				drevalGeneticSubdivisionsFollicular2023	37084389					
 PZP	2				russler-germainMutationsAssociatedProgression2023	37493986					
 RBM6	2				hubschmannMutationalMechanismsShaping2021	33953289					
-S1PR2	2	TRUE			drevalGeneticSubdivisionsFollicular2023	37084389					
+S1PR2	2	TRUE			kridelHistologicalTransformationProgression2016	27959929					
 SHROOM3	2				russler-germainMutationsAssociatedProgression2023	37493986					
 SRRM2	2				russler-germainMutationsAssociatedProgression2023	37493986					
 STAB2	2				russler-germainMutationsAssociatedProgression2023	37493986					

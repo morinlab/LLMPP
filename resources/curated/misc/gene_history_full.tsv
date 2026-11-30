@@ -179,7 +179,7 @@ CCND3	2017	jalladesExomeSequencingIdentifies2017	MZL	1
 CCND3	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 CCND3	2011	morinFrequentMutationHistonemodifying2011	FL	1
 CCND3	2020	deschGenotypingCirculatingTumor2020	PMBL	2
-CCND3	2012	richterRecurrentMutationID32012	BL	1
+CCND3	2012	schmitzBurkittLymphomaPathogenesis2012	BL	1
 CCNF	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 CCNF	2015	abateDistinctViralMutational2015	BL	2
 CCT6B	2012	loveGeneticLandscapeMutations2012	BL	3
@@ -739,7 +739,7 @@ MED13L	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 MEF2B	2013	beaLandscapeSomaticMutations2013	MCL	1
 MEF2B	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 MEF2B	2011	morinFrequentMutationHistonemodifying2011	FL	1
-MEF2C	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	1
+MEF2C	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 MEF2C	2024	laurentFollicularLymphomaComprises2024	FL	2
 MET	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 MFHAS1	2021	sarkozyMutationalLandscapeGray2021	PMBL	2
@@ -778,7 +778,6 @@ MYC	1992	johnstonCmycHypermutationBurkitts1992	BL	1
 MYC	2021	dunsCharacterizationDLBCLPMBL2021	PMBL	2
 MYC	2001	pasqualucciHypermutationMultipleProtooncogenes2001	DLBCL	1
 MYC	2006	rossiAberrantSomaticHypermutation2006	FL	1
-MYC	2017	jalladesExomeSequencingIdentifies2017	MZL	2
 MYCBP2	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 MYD88	2012	yanBCRTLRSignaling2012	MZL	1
 MYD88	2023	drevalGeneticSubdivisionsFollicular2023	FL	2
@@ -814,7 +813,7 @@ NFKBIA	2004	thomasMutationalAnalysisIkappaBalpha2004	DLBCL	1
 NFKBIA	2023	russler-germainMutationsAssociatedProgression2023	FL	2
 NFKBIE	2020	pararajalingamCodingNoncodingDrivers2020	MCL	1
 NFKBIE	2016	mansouriFrequentNFKBIEDeletions2016	PMBL	1
-NFKBIE	2016	morinGeneticLandscapesRelapsed2016	DLBCL	1
+NFKBIE	2015	mansouriFunctionalLossIkBe2015	DLBCL	1
 NFKBIZ	2016	morinGeneticLandscapesRelapsed2016	DLBCL	1
 NFX1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 NGFR	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -1014,7 +1013,7 @@ RGS1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 RGS4	2013	beaLandscapeSomaticMutations2013	MCL	2
 RHEX	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 RHOA	2012	richterRecurrentMutationID32012	BL	1
-RHOA	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	1
+RHOA	2013	morinMutationalStructuralAnalysis2013	DLBCL	1
 RHOA	2022	maSubtypespecificCooccurringGenetic2022	FL	2
 RHOH	2001	pasqualucciHypermutationMultipleProtooncogenes2001	DLBCL	2
 RHPN2	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
@@ -1036,8 +1035,8 @@ RYR1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 S1PR1	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 S1PR1	2020	pararajalingamCodingNoncodingDrivers2020	MCL	1
 S1PR2	2014	muppidiLossSignalingGa132014	BL	2
-S1PR2	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
-S1PR2	2023	drevalGeneticSubdivisionsFollicular2023	FL	2
+S1PR2	2013	morinMutationalStructuralAnalysis2013	DLBCL	1
+S1PR2	2016	kridelHistologicalTransformationProgression2016	FL	2
 SAL3	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 SALL3	2014	zhangGenomicLandscapeMantle2014	MCL	2
 SALL3	2012	loveGeneticLandscapeMutations2012	BL	3
@@ -1177,7 +1176,7 @@ TMEM30A	2011	morinFrequentMutationHistonemodifying2011	FL	2
 TMEM30A	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 TMEM63A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 TMSB4X	2023	drevalGeneticSubdivisionsFollicular2023	FL	1
-TMSB4X	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
+TMSB4X	2014	demirandaExomeSequencingReveals2014	DLBCL	1
 TMSL3	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 TNF	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 TNFAIP3	2009	schmitzTNFAIP3A20Tumor2009	PMBL	1
