@@ -1,6 +1,6 @@
 Gene	Tier	aSHM	QC	Mean variant quality	citekey	PMID	MutationEffect	Mutation-PMID	MutationEffect-citekey	LymphGen	Additional_Support
 ACTB	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	albuquerqueEnhancingKnowledgeDiscovery2017
-ACTG1	1	TRUE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	hubschmannMutationalMechanismsShaping2021
+ACTG1	1	TRUE	NA		hubschmannMutationalMechanismsShaping2021	33953289				FALSE	fanComprehensiveCharacterizationDriver2020
 ARID1A	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	38458187	barisicARID1AOrchestratesSWI2024	TRUE	reddyGeneticFunctionalDrivers2017
 ATM	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	11756177	camachoATMGeneInactivation2002	FALSE	fanComprehensiveCharacterizationDriver2020
 B2M	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	22137796	challa-malladiCombinedGeneticInactivation2011	FALSE	lohrDiscoveryPrioritizationSomatic2012
