@@ -310,6 +310,27 @@ The following three files are semi-redundant representations of the same informa
 
 `somatic_hypermutation_locations_GRCh37.bed`
 
+### Published outcome associations
+
+[`outcome_associations.tsv`](outcome_associations.tsv) lists published associations between mutation of a single
+gene and patient outcome, one row per claim. Lymphopedia tests each claim it can in the GAMBL patients with published
+outcome data and shows the result on the gene's page. Associations of genetic subtypes or signatures that a gene is
+part of (e.g. MCD, BN2, ST2) are not listed here.
+
+| Column | Meaning |
+|:--|:--|
+| `gene`, `entity` | the gene and the lymphoma the claim is about |
+| `features` | the mutation definition, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation) or a gene and protein change (`MYD88 L265P`); several separated by `;`. Empty when the published definition can't be tested this way (copy-number loss, a mutation subtype, a treatment interaction) |
+| `combine` | with several features: `all` (patients with all of them) or `any` |
+| `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`); empty for all patients |
+| `endpoint` | `OS` or `PFS`, the closest GAMBL endpoint to the published one; anything else (e.g. `transformation`) isn't tested |
+| `direction` | the published direction for mutated patients: `worse`, `better`, `none` (a published null result) or `unstated` |
+| `adjusted_for` | covariates the claim was independent of, e.g. `IPI` |
+| `source_cohorts` | GAMBL studies that contain the publication's own patients; they're left out of the test, so a test is never run on the patients that produced the claim |
+| `finding` | the published result, in a sentence |
+| `population_note` | the published population or endpoint, where it differs from what GAMBL can match |
+| `citekey`, `pmid` | the publication |
+
 ## How to contribute
 
 These lists may be incomplete and may contain errors. If you believe a gene is missing, is mis-attributed, etc please let us know. _Contributors willing to help fill in missing data (genes, citations, hot spots) are encouraged to submit a GitHub issue._ 
