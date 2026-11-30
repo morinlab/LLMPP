@@ -1,5 +1,5 @@
 Gene	Tier	aSHM	QC	Mean Variant Quality	citekey	PMID	MutationEffect	Mutation-PMID	Effect-CiteKey	Additional_Support	
-ACTB	1	TRUE			drevalGeneticSubdivisionsFollicular2023	37084389				kalmbachNovelInsightsPathogenesis2023	
+ACTB	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				kalmbachNovelInsightsPathogenesis2023	
 ARID1A	1				krysiakRecurrentSomaticMutations2017	28064239	LOF	38458187	barisicARID1AOrchestratesSWI2024	crouchMolecularSubclustersFollicular2022	
 ATP6AP1	1				greenMutationsEarlyFollicular2015	25713363				okosunRecurrentMTORC1activatingRRAGC2016	
 ATP6V1B2	1				greenMutationsEarlyFollicular2015	25713363	LOF	28064239	krysiakRecurrentSomaticMutations2017	okosunRecurrentMTORC1activatingRRAGC2016	
