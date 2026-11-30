@@ -100,7 +100,7 @@ RHOA	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	26616858	ohay
 RRAGC	1	FALSE	NA		okosunRecurrentMTORC1activatingRRAGC2016	26691987	GOF	26691987	okosunRecurrentMTORC1activatingRRAGC2016	FALSE	
 S1PR2	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	25274307	muppidiLossSignalingGa132014	TRUE	
 SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	TBD		TRUE	
-SF3B1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	NEO	23160465	cazzolaBiologicClinicalSignificance2013	FALSE	
+SF3B1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 SGK1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33988691	gaoSGK1MutationsDLBCL2021	TRUE	
 SIN3A	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 SMARCA4	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	33144586	fernandoFunctionalCharacterizationSMARCA42020	FALSE	

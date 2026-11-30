@@ -15,7 +15,7 @@ GNA13	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	26616858	ohayreIn
 GNAI2	1				grandeGenomewideDiscoverySomatic2019	30617194				thomasGeneticSubgroupsInform2023
 HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
 HNRNPU	1	TRUE			paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
-ID3	1				schmitzBurkittLymphomaPathogenesis2012	22885699				loveGeneticLandscapeMutations2012
+ID3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	22885699	schmitzBurkittLymphomaPathogenesis2012	loveGeneticLandscapeMutations2012
 KMT2D	1				grandeGenomewideDiscoverySomatic2019	30617194	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	paneaWholeGenomeLandscape2019
 MYC	1	TRUE			johnstonCmycHypermutationBurkitts1992	1297477	GOF	38565249	freieGermlinePointMutation2024	loveGeneticLandscapeMutations2012
 P2RY8	1				muppidiLossSignalingGa132014	25274307	LOF	25274307	muppidiLossSignalingGa132014	grandeGenomewideDiscoverySomatic2019
