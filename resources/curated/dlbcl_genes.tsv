@@ -402,6 +402,7 @@ CECR1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 CELSR2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 CGN	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 CHD1	3	FALSE	FAIL	2	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+CHD8	3	FALSE			reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 CHD3	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 CHEK2	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 CHRM5	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	

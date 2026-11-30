@@ -53,7 +53,7 @@ KLHL14	zhangGeneticHeterogeneityDiffuse2013	1	NA	1	FALSE
 GNAS	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
 RB1	morinMutationalStructuralAnalysis2013	1	NA	1	FALSE
 INO80	reddyGeneticFunctionalDrivers2017	2	NA	2	TRUE
-CDH8	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
+CHD8	reddyGeneticFunctionalDrivers2017	3	NA	3	FALSE
 BTG1	morinFrequentMutationHistonemodifying2011	1	NA	1	FALSE
 CD79B	davisChronicActiveBcellreceptor2010	1	NA	1	FALSE
 DNMT3A	reddyGeneticFunctionalDrivers2017	3	FAIL	3	TRUE
