@@ -93,7 +93,7 @@ POU2AF1	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087	LOF	30802265	gonz
 POU2F2	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	NEO	26993806	hodsonRegulationNormalBcell2016	FALSE	
 PRDM1	1	FALSE	NA		pasqualucciInactivationPRDM1BLIMP12006	NA	LOF	16492805	pasqualucciInactivationPRDM1BLIMP12006	TRUE	
 PTEN	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	23840064	pfeiferPTENLossDefines2013	FALSE	
-PTPN6	1	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567	LOF	26565811	demosthenousLossFunctionMutations2015	FALSE	
+PTPN6	1	FALSE	PASS	3	demosthenousLossFunctionMutations2015	26565811	LOF	26565811	demosthenousLossFunctionMutations2015	FALSE	
 RB1	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	
 RFX7	1	FALSE	NA	NA	arthurGenomewideDiscoverySomatic2018	30275490	LOF	30926791	weberPiggyBacTransposonTools2019	FALSE	
 RHOA	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	26616858	ohayreInactivatingMutationsGNA132016	FALSE	
@@ -231,7 +231,7 @@ LRP12	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE
 LYN	2	FALSE	PASS	4	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 MAGT1	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MALAT1	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
-MAP2K1	2	FALSE	NA		shinBRAFV600EMAP2K12015	25729732				FALSE	
+MAP2K1	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MCL1	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MECOM	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MET	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	

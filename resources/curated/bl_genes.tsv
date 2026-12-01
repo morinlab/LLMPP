@@ -27,8 +27,8 @@ RHOA	1				richterRecurrentMutationID32012	23143595	LOF	26616858	ohayreInactivati
 SIN3A	1				grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
 SMARCA4	1				richterRecurrentMutationID32012	23143595	LOF	33144586	fernandoFunctionalCharacterizationSMARCA42020	grandeGenomewideDiscoverySomatic2019
 TCF3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	22885699	schmitzBurkittLymphomaPathogenesis2012	abateDistinctViralMutational2015
-TCL1A	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194				thomasGeneticSubgroupsInform2023
-TFAP4	1				grandeGenomewideDiscoverySomatic2019	30617194	LOF	34283887	toncUnexpectedSuppressionTumorigenesis2021	paneaWholeGenomeLandscape2019
+TCL1A	1	TRUE			thomasGeneticSubgroupsInform2023	36201743				thomasGeneticSubgroupsInform2023
+TFAP4	1				kaymazComprehensiveTranscriptomeMutational2017	28465297	LOF	34283887	toncUnexpectedSuppressionTumorigenesis2021	paneaWholeGenomeLandscape2019
 TP53	1				wildaInactivationARFMDM2p53Pathway2004	14712292	LOF	12826609	katoUnderstandingFunctionstructureFunctionmutation2003	schmitzBurkittLymphomaPathogenesis2012
 USP7	1				grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
 WNK1	1				thomasGeneticSubgroupsInform2023	36201743				paneaWholeGenomeLandscape2019

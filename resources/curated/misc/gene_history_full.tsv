@@ -718,7 +718,7 @@ MAGEC3	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 MAGT1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 MALAT1	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 MAP2K1	2016	louissaintPediatrictypeNodalFollicular2016	FL	1
-MAP2K1	2015	shinBRAFV600EMAP2K12015	DLBCL	2
+MAP2K1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 MAP2K3	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 MAP3K14	2011	rossiAlterationBIRC3Multiple2011	MZL	1
 MAP3K6	2012	loveGeneticLandscapeMutations2012	BL	3
@@ -963,7 +963,7 @@ PTPN1	2014	gunawardanaRecurrentSomaticMutations2014	PMBL	1
 PTPN14	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 PTPN21	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 PTPN23	2013	morinMutationalStructuralAnalysis2013	DLBCL	3
-PTPN6	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
+PTPN6	2015	demosthenousLossFunctionMutations2015	DLBCL	1
 PTPRD	2023	drevalGeneticSubdivisionsFollicular2023	FL	2
 PTPRD	2023	drevalGeneticSubdivisionsFollicular2023	DLBCL	2
 PTPRD	2016	spinaGeneticsNodalMarginal2016	MZL	1
@@ -1148,14 +1148,14 @@ TBL1XR1	2012	rossiCodingGenomeSplenic2012	MZL	1
 TBL1XR1	2022	maSubtypespecificCooccurringGenetic2022	BL	2
 TBP	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 TCF3	2012	schmitzBurkittLymphomaPathogenesis2012	BL	1
-TCL1A	2019	grandeGenomewideDiscoverySomatic2019	BL	1
+TCL1A	2023	thomasGeneticSubgroupsInform2023	BL	1
 TCL1A	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 TCTN2	2016	spinaGeneticsNodalMarginal2016	MZL	2
 TECRL	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 TERT	2020	nadeuGenomicEpigenomicInsights2020	MCL	1
 TET2	2023	thomasGeneticSubgroupsInform2023	BL	2
 TET2	2013	asmarGenomewideProfilingIdentifies2013	DLBCL	1
-TFAP4	2019	grandeGenomewideDiscoverySomatic2019	BL	1
+TFAP4	2017	kaymazComprehensiveTranscriptomeMutational2017	BL	1
 TGFBR2	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 THBS4	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 TICRR	2015	reichelFlowSortingExome2015	PMBL	2
@@ -1238,7 +1238,7 @@ USP7	2019	grandeGenomewideDiscoverySomatic2019	BL	1
 USP7	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 VANGL1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 VAX1	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
-VMA21	2021	hubschmannMutationalMechanismsShaping2021	FL	1
+VMA21	2017	krysiakRecurrentSomaticMutations2017	FL	1
 VMP1	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 VPS13A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 VWA7	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
