@@ -320,16 +320,17 @@ part of (e.g. MCD, BN2, ST2) are not listed here.
 | Column | Meaning |
 |:--|:--|
 | `gene`, `entity` | the gene and the lymphoma the claim is about |
-| `features` | the mutation definition, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation) or a gene and protein change (`MYD88 L265P`); several separated by `;`. Empty when the published definition can't be tested this way (copy-number loss, a mutation subtype, a treatment interaction) |
+| `features` | the alteration, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation), a gene and protein change (`MYD88 L265P`) or a gene's copy-number change (`CDKN2A loss`, `MYC gain`); several separated by `;`. Empty when the published definition can't be tested this way (a mutation subtype, a treatment interaction) |
 | `combine` | with several features: `all` (patients with all of them) or `any` |
 | `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`); empty for all patients |
 | `endpoint` | `OS` or `PFS`, the closest GAMBL endpoint to the published one; anything else (e.g. `transformation`) isn't tested |
 | `direction` | the published direction for mutated patients: `worse`, `better`, `none` (a published null result) or `unstated` |
 | `adjusted_for` | covariates the claim was independent of, e.g. `IPI` |
-| `source_cohorts` | GAMBL studies that contain the publication's own patients; they're left out of the test, so a test is never run on the patients that produced the claim |
+| `source_cohorts` | GAMBL studies that contain the publication's own patients. The claim is tested on them (reproduction) and, separately, on the other patients (validation), so the independent test never uses the patients that produced the claim |
 | `finding` | the published result, in a sentence |
 | `population_note` | the published population or endpoint, where it differs from what GAMBL can match |
 | `citekey`, `pmid` | the publication |
+| `reproduction_features` | optional: the alteration for the reproduction, when it can't be the published one on the publication's own patients (e.g. mutations only, where GAMBL has no copy number for them); empty to use `features` |
 
 ## How to contribute
 
