@@ -322,7 +322,7 @@ part of (e.g. MCD, BN2, ST2) are not listed here.
 | `gene`, `entity` | the gene and the lymphoma the claim is about |
 | `features` | the alteration, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation), a gene and protein change (`MYD88 L265P`) or a gene's copy-number change (`CDKN2A loss`, `MYC gain`); several separated by `;`. Empty when the published definition can't be tested this way (a mutation subtype, a treatment interaction) |
 | `combine` | with several features: `all` (patients with all of them) or `any` |
-| `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`); empty for all patients |
+| `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`), several values separated by `,`, or `grouping!=value` for everyone but those values (e.g. `site_country!=Uganda,Brazil`, where a paper excluded patients by treatment site); several filters separated by `;`; empty for all patients |
 | `endpoint` | `OS` or `PFS`, the closest GAMBL endpoint to the published one; anything else (e.g. `transformation`) isn't tested |
 | `direction` | the published direction for mutated patients: `worse`, `better`, `none` (a published null result, kept as a record; Lymphopedia doesn't test these, since a non-significant result is no evidence of no effect) or `unstated` |
 | `adjusted_for` | covariates the claim was independent of, e.g. `IPI` |
