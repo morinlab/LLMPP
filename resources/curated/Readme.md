@@ -325,12 +325,14 @@ part of (e.g. MCD, BN2, ST2) are not listed here.
 | `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`), several values separated by `,`, or `grouping!=value` for everyone but those values (e.g. `site_country!=Uganda,Brazil`, where a paper excluded patients by treatment site); several filters separated by `;`; empty for all patients |
 | `endpoint` | `OS` or `PFS`, the closest GAMBL endpoint to the published one; anything else (e.g. `transformation`) isn't tested |
 | `direction` | the published direction for mutated patients: `worse`, `better`, `none` (a published null result, kept as a record; Lymphopedia doesn't test these, since a non-significant result is no evidence of no effect) or `unstated` |
-| `adjusted_for` | covariates the claim was independent of, e.g. `IPI` |
+| `adjusted_for` | covariates the claim was independent of: `IPI` and/or `LymphGen`, separated by `;` |
 | `source_cohorts` | GAMBL studies that contain the publication's own patients. The claim is tested on them (reproduction) and, separately, on the other patients (validation), so the independent test never uses the patients that produced the claim |
 | `finding` | the published result, in a sentence |
 | `population_note` | the published population or endpoint, where it differs from what GAMBL can match |
 | `citekey`, `pmid` | the publication |
 | `reproduction_features` | optional: the alteration for the reproduction, when it can't be the published one on the publication's own patients (e.g. mutations only, where GAMBL has no copy number for them); empty to use `features` |
+| `contrast` | optional, for several features combined with `all`: `none` to compare patients with all of them with patients with none (each other combination its own group, as in a model with one group per genotype); empty to compare them with everyone else |
+| `published_n` | optional: the number of patients in the publication's analysis, shown beside the reproduction's |
 
 [`outcome_associations_other.tsv`](outcome_associations_other.tsv) records published outcome associations that don't
 fit a gene page yet, so they can be revisited: alterations other than mutation (a copy-number gain or loss, or a
