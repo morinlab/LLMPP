@@ -5,7 +5,7 @@ BCL6	1	TRUE	PASS	4	loveGeneticLandscapeMutations2012	23143597	LOF	12504096	mascl
 BCL7A	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	32576963	balinas-gaviraFrequentMutationsAminoterminal2020	thomasGeneticSubgroupsInform2023
 BMP7	1				paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
 CCND3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	22885699	schmitzBurkittLymphomaPathogenesis2012	abateDistinctViralMutational2015
-CHD8	1				thomasGeneticSubgroupsInform2023	36201743				paneaWholeGenomeLandscape2019
+CHD8	1				grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
 CREBBP	1		PASS	4	loveGeneticLandscapeMutations2012	23143597	LOF	33431788	huangCREBBPEP300Mutations2021	grandeGenomewideDiscoverySomatic2019
 DDX3X	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	34437837	gongSequentialInverseDysregulation2021	abateDistinctViralMutational2015
 EZH2	1		PASS	5	loveGeneticLandscapeMutations2012	23143597				
