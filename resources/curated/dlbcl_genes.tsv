@@ -99,7 +99,7 @@ RFX7	1	FALSE	NA	NA	arthurGenomewideDiscoverySomatic2018	30275490	LOF	30926791	we
 RHOA	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	26616858	ohayreInactivatingMutationsGNA132016	FALSE	
 RRAGC	1	FALSE	NA		okosunRecurrentMTORC1activatingRRAGC2016	26691987	GOF	26691987	okosunRecurrentMTORC1activatingRRAGC2016	FALSE	
 S1PR2	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	25274307	muppidiLossSignalingGa132014	TRUE	
-SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	TBD		TRUE	
+SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945				TRUE	
 SF3B1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 SGK1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33988691	gaoSGK1MutationsDLBCL2021	TRUE	
 SIN3A	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
@@ -108,7 +108,7 @@ SOCS1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	15572583
 SPEN	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945				TRUE	
 STAT3	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	23861822	huNovelMissenseM206K2013	TRUE	
 STAT6	1	FALSE	NA		yildizActivatingSTAT6Mutations2015	25428220	GOF	35851155	mentzPARP14NovelTarget2022	TRUE	
-TAF1	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	
+TAF1	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	
 TBL1XR1	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	32619424	venturuttiTBL1XR1MutationsDrive2020	TRUE	
 TET2	1	FALSE	NA		asmarGenomewideProfilingIdentifies2013	23831920	LOF	23831920	asmarGenomewideProfilingIdentifies2013	TRUE	
 TMEM30A	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	32094924	ennishiTMEM30ALossoffunctionMutations2020	TRUE	
