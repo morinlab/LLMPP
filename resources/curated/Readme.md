@@ -342,6 +342,33 @@ above (`gene` is the gene a claim is about, if any) plus `alteration` (e.g. "BCL
 data could test it). Lymphopedia doesn't read it. Claims about a mutation together with a deletion of the same gene stay
 in the main table.
 
+### Copy-number drivers
+
+[`cn_drivers.tsv`](cn_drivers.tsv) lists genes curated as drivers through copy-number change: amplification, gain or deletion rather than coding mutation. It's separate from the per-entity gene lists, which only take genes nominated by coding mutation (Coyle et al. 2025). A gene can be in both. CD274, for example, is a tier 1 DLBCL gene by mutation and also a DLBCL copy-number driver by amplification. Each row is one gene, entity and copy-number event.
+
+| Column | Meaning |
+|:--|:--|
+| `gene` | HGNC symbol. Empty for an event recorded only as a region, because no gene in it is attributed yet. |
+| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, … |
+| `region` | Cytoband of the recurrent event, e.g. `9p24.1`. |
+| `direction` | `gain` or `loss`. |
+| `cn_level` | The level that counts: `amplification` or `gain` for gains, `deep_loss` (homozygous deletion) or `loss` for losses. Use the level the evidence supports. For example, only amplification raises PD-L1 in DLBCL, so 9p24.1 is recorded as `amplification`. |
+| `tier` | `1` (high confidence) or `2` (nominated, not yet confirmed). |
+| `citekey`, `pmid` | The nominating study: the first to report a significant recurrent focal event in the entity that contains the gene. |
+| `confirmed_by_pmid` | Independent studies that reproduce the event over the gene in the entity, separated by `;`. |
+| `attribution` | Why the gene, rather than its neighbours in the region, is the target. A `;`-separated list of `type:pmid,pmid`, where `type` is one of: `sole_gene` (the only gene in the minimal region or recurrent high-level event), `cis_expression` (its expression or protein level tracks its copy number in primary tumours), `structural_variant` or `mutation` (role-concordant alterations of the same gene in the entity), or `functional` (experimental evidence for the altered gene). |
+| `notes` | Caveats, and the evidence behind decisions. |
+
+Rules:
+- **Tier 2 (nomination):** a study reports a significant recurrent focal event in the entity (e.g. GISTIC q < 0.1, at least 3% of tumours) that contains the gene, in a direction that fits a known or plausible role.
+- **Naming a gene:** at least one `attribution` type is needed. Otherwise the event is recorded as a region (`gene` empty).
+- **Arm-level events** are never attributed to a gene.
+- **Tier 1:** the event over the gene is reproduced in the entity by a study from a different group and cohort, and the gene has attribution evidence.
+  - Gene-specific FISH or qPCR can confirm.
+  - A study doesn't count as self-confirmation just because one author also wrote the nominating paper.
+  - The nominating group, the same cohort reanalysed, and the high false-positive sources (Duke: Zhang 2013, Reddy 2017; Fan 2020) can't confirm.
+- **Evidence:** only published literature counts, never GAMBL's own calls.
+
 ## How to contribute
 
 These lists may be incomplete and may contain errors. If you believe a gene is missing, is mis-attributed, etc please let us know. _Contributors willing to help fill in missing data (genes, citations, hot spots) are encouraged to submit a GitHub issue._ 
