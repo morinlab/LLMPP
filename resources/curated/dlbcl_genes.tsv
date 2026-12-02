@@ -260,7 +260,7 @@ PDS5B	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE
 PIK3CD	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PIK3R1	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PNPO	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
-PRKCB	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
+PRKCB	1	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	chapuyMolecularSubtypesDiffuse2018
 PRKDC	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	
 PRPS1	2	FALSE	PASS	4	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 PTPRD	2	FALSE	NA	NA	drevalGeneticSubdivisionsFollicular2023	37084389				FALSE	
@@ -282,7 +282,7 @@ SIAH2	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE
 SLC34A2	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 SLC38A8	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 SLITRK6	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
-SMEK1	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
+SMEK1	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	chapuyMolecularSubtypesDiffuse2018
 SRPX	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 SRRM2	2	FALSE	PASS	3	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 ST6GAL1	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
@@ -310,9 +310,9 @@ UNC5D	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE
 USP7	2	FALSE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
 WDFY3	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 WNK1	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
-YY1	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+YY1	1	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	chapuyMolecularSubtypesDiffuse2018
 ZCCHC7	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
-ZEB2	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+ZEB2	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	chapuyMolecularSubtypesDiffuse2018
 ZFX	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 ZNF217	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 ZNF423	2	FALSE	PASS	3	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
