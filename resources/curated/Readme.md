@@ -349,7 +349,7 @@ in the main table.
 | Column | Meaning |
 |:--|:--|
 | `gene` | HGNC symbol. Empty for an event recorded only as a region, because no gene in it is attributed yet. |
-| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, … |
+| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
 | `region` | Cytoband of the recurrent event, e.g. `9p24.1`. |
 | `direction` | `gain` or `loss`. |
 | `cn_level` | The level that counts: `amplification` or `gain` for gains, `deep_loss` (homozygous deletion) or `loss` for losses. Use the level the evidence supports. For example, only amplification raises PD-L1 in DLBCL, so 9p24.1 is recorded as `amplification`. |
@@ -360,6 +360,7 @@ in the main table.
 | `notes` | Caveats, and the evidence behind decisions. |
 
 Rules:
+- **Region-only rows** (`gene` empty) record recurrent events whose target isn't attributed; `tier` 1 then means the region was reproduced by an independent study.
 - **Tier 2 (nomination):** a study reports a significant recurrent focal event in the entity (e.g. GISTIC q < 0.1, at least 3% of tumours) that contains the gene, in a direction that fits a known or plausible role.
 - **Naming a gene:** at least one `attribution` type is needed. Otherwise the event is recorded as a region (`gene` empty).
 - **Arm-level events** are never attributed to a gene.
