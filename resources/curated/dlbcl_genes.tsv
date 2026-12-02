@@ -157,7 +157,7 @@ CADPS2	2	FALSE	PASS	4	hubschmannMutationalMechanismsShaping2021	33953289				FALS
 CYTSB	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
 CASP8	2	FALSE	NA	4	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 CD22	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
-CD274	2	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	
+CD274	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	chapuyMolecularSubtypesDiffuse2018
 DCHS1	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
 CD36	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
 CD44	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
