@@ -349,7 +349,7 @@ in the main table.
 | Column | Meaning |
 |:--|:--|
 | `gene` | HGNC symbol. Empty for an event recorded only as a region, because no gene in it is attributed yet. |
-| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
+| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, with PMBL covering the mediastinal spectrum (cHL and gray-zone evidence count under PMBL, as in the PMBL gene list), and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
 | `region` | Cytoband of the recurrent event, e.g. `9p24.1`. |
 | `direction` | `gain` or `loss`. |
 | `cn_level` | The level that counts: `amplification` or `gain` for gains, `deep_loss` (homozygous deletion) or `loss` for losses. Use the level the evidence supports. For example, only amplification raises PD-L1 in DLBCL, so 9p24.1 is recorded as `amplification`. |
