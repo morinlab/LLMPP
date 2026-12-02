@@ -208,7 +208,7 @@ HLA-DMA	2	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE
 HNF1B	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
 HNRNPD	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 HNRNPH1	2	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292				FALSE	
-ID3	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	
+ID3	1	FALSE	NA		duboisNextGenerationSequencingDiffuse2016	26819451				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 IFNGR1	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 IGLL5	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 IKBKB	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
