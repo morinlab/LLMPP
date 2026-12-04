@@ -315,16 +315,17 @@ The following three files are semi-redundant representations of the same informa
 [`outcome_associations.tsv`](outcome_associations.tsv) lists published associations between mutation of a single
 gene and patient outcome, one row per claim. It also takes copy-number claims for genes curated as copy-number drivers
 in that entity and direction ([`cn_drivers.tsv`](cn_drivers.tsv)), e.g. BCL2 gain or TP53 loss in DLBCL, with `features`
-naming the event ("BCL2 gain", "FCGR2B high-level gain"). Lymphopedia tests each claim it can in the GAMBL patients with
+naming the event ("BCL2 gain", "FCGR2B high-level gain"), and rearrangement claims ("MYC rearrangement", a double hit
+as "MYC rearrangement;BCL2 rearrangement" with `combine` `all`, listed under each gene). Lymphopedia tests each claim it can in the GAMBL patients with
 published outcome data and shows the result on the gene's page. Associations of genetic subtypes or signatures that a gene is
 part of (e.g. MCD, BN2, ST2) are not listed here.
 
 | Column | Meaning |
 |:--|:--|
 | `gene`, `entity` | the gene and the lymphoma the claim is about |
-| `features` | the alteration, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation), a gene and protein change (`MYD88 L265P`) or a gene's copy-number change (`CDKN2A loss`, `MYC gain`); several separated by `;`. Empty when the published definition can't be tested this way (a mutation subtype, a treatment interaction) |
+| `features` | the alteration, in GAMBLR.chat feature syntax: a gene (any non-silent coding mutation), a gene and protein change (`MYD88 L265P`) a gene's copy-number change (`CDKN2A loss`, `MYC gain`) or rearrangement (`MYC rearrangement`, `MYC rearrangement IG`; `BCL2 rearrangement or BCL6 rearrangement` for either; `excluding BCL2 rearrangement` to leave those patients out); several separated by `;`. Empty when the published definition can't be tested this way (a mutation subtype, a treatment interaction) |
 | `combine` | with several features: `all` (patients with all of them) or `any` |
-| `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`), several values separated by `,`, or `grouping!=value` for everyone but those values (e.g. `site_country!=Uganda,Brazil`, where a paper excluded patients by treatment site); several filters separated by `;`; empty for all patients |
+| `filter` | the published population as `grouping=value` (e.g. `COO_consensus=ABC`, `cohort=BL_Pediatric`), several values separated by `,`, or `grouping!=value` for everyone but those values (e.g. `site_country!=Uganda,Brazil`, where a paper excluded patients by treatment site); several filters separated by `;`; empty for all patients. A grouping GAMBL's data don't have (e.g. `stage=limited`) still records the published population; Lymphopedia lists the claim as not testable |
 | `endpoint` | `OS` or `PFS`, the closest GAMBL endpoint to the published one; anything else (e.g. `transformation`) isn't tested |
 | `direction` | the published direction for mutated patients: `worse`, `better`, `none` (a published null result, kept as a record; Lymphopedia doesn't test these, since a non-significant result is no evidence of no effect) or `unstated` |
 | `adjusted_for` | covariates the claim was independent of: `IPI` and/or `LymphGen`, separated by `;` |
@@ -338,7 +339,7 @@ part of (e.g. MCD, BN2, ST2) are not listed here.
 | `supported_by` | optional: PMIDs (`;`-separated) of later papers reporting the same claim, shown as "also reported in". One row per distinct claim (gene, entity, definition, population, endpoint, direction); a paper that repeats a claim goes here rather than getting its own row |
 
 [`outcome_associations_other.tsv`](outcome_associations_other.tsv) records published outcome associations that don't
-fit a gene page yet, so they can be revisited: rearrangements on their own, copy-number gains or losses of genes
+fit a gene page yet, so they can be revisited: copy-number gains or losses of genes
 that aren't curated copy-number drivers in that entity (those of curated drivers go in the main table), regions and arms, subtypes and signatures, gene expression levels, and genes without a page. It has the columns
 above (`gene` is the gene a claim is about, if any) plus `alteration` (e.g. "BCL2 rearrangement"), `alteration_type`
 (rearrangement, gain, loss, region, subtype, expression or mutation), `why_not_on_site` and `testable_now` (whether, and how, GAMBL's
