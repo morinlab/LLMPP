@@ -370,6 +370,21 @@ Rules:
   - The nominating group, the same cohort reanalysed, and the high false-positive sources (Duke: Zhang 2013, Reddy 2017; Fan 2020) can't confirm.
 - **Evidence:** only published literature counts, never GAMBL's own calls.
 
+### Driver rearrangements
+
+[`sv_drivers.tsv`](sv_drivers.tsv) lists the established translocations and fusions that activate a driver gene, one row per gene and entity. It completes the per-gene driver tables on Lymphopedia; it isn't tiered and doesn't track confirming studies.
+
+| Column | Meaning |
+|:--|:--|
+| `gene` | HGNC symbol of the gene activated or fused. |
+| `entity` | As in `cn_drivers.tsv`. |
+| `event` | The rearrangement, e.g. `t(14;18)`. |
+| `partners` | `;`-separated partners: IG loci (`IGH`, `IGK`, `IGL`), partner genes, or `non-IG` for varied non-immunoglobulin partners. |
+| `citekey`, `pmid` | Discovery: the first paper to clone the rearrangement and name the gene, in any entity (`;`-separated when two groups published together). |
+| `notes` | Caveats. |
+
+Only published literature counts, never GAMBL's own calls.
+
 ## How to contribute
 
 These lists may be incomplete and may contain errors. If you believe a gene is missing, is mis-attributed, etc please let us know. _Contributors willing to help fill in missing data (genes, citations, hot spots) are encouraged to submit a GitHub issue._ 

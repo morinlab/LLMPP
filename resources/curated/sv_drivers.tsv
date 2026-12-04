@@ -1,0 +1,16 @@
+gene	entity	event	partners	citekey	pmid	notes
+MYC	BL	t(8;14) and variants	IGH;IGK;IGL	dalla-faveraHumanCmycOnc1982	6961453	t(2;8) and t(8;22) are the IGK and IGL variants.
+MYC	DLBCL	MYC rearrangement	IGH;IGK;IGL;non-IG	dalla-faveraHumanCmycOnc1982	6961453	Discovery: the first cloning of the rearrangement (in BL). IG and non-IG partners.
+BCL2	FL	t(14;18)	IGH	tsujimotoCloningChromosomeBreakpoint1984	6093263	
+BCL2	DLBCL	t(14;18)	IGH	tsujimotoCloningChromosomeBreakpoint1984	6093263	Discovery: the first cloning of the rearrangement (in FL and other B-cell lymphomas).
+BCL6	DLBCL	3q27 rearrangement	IGH;IGK;IGL;non-IG	yeCloningBcl6Locus1993;kerckaertLAZ3NovelZincfinger1993	8504412;8220427	Cloned at the same time by two groups (bcl-6 / LAZ3).
+BCL6	FL	3q27 rearrangement	IGH;IGK;IGL;non-IG	yeCloningBcl6Locus1993;kerckaertLAZ3NovelZincfinger1993	8504412;8220427	Discovery: the first cloning of the rearrangement (in DLBCL).
+CCND1	MCL	t(11;14)	IGH	tsujimotoMolecularCloningChromosomal1984	6610211	Cloned as the bcl-1 breakpoint; the gene was identified as cyclin D1 (PRAD1) later.
+FOXP1	MZL	t(3;14)	IGH	streubelT314p141q32InvolvingIGH2005	15703784	MALT lymphoma.
+FOXP1	DLBCL	FOXP1 rearrangement	IGH;non-IG	wlodarskaFOXP1GeneHighly2005a	15944719	
+MALT1	MZL	t(11;18)	BIRC3	dierlammApoptosisInhibitorGene1999	10339464	MALT lymphoma; BIRC3 (API2)::MALT1 fusion.
+CIITA	PMBL	CIITA fusions	non-IG	steidlMHCClassII2011	21368758	Also in classic Hodgkin lymphoma.
+CD274	PMBL	CD274 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
+PDCD1LG2	PMBL	PDCD1LG2 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
+IRF4	DLBCL	IRF4 rearrangement	IGH;IGK;IGL	salaverriaTranslocationsActivatingIRF42011	21487109	Large B-cell lymphoma with IRF4 rearrangement.
+FCGR2B	FL	t(1;22)	IGL	callananIgGFcReceptor2000	10618414	
