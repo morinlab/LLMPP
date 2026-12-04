@@ -2,3 +2,5 @@ gene	reason
 EIF4A1	Tier 2 in BL (Panea et al. 2019); featured on Lymphopedia at the curators' request (2026-11-28)
 RBM38	Tier 2 in PMBL (Wienand et al. 2019); featured on Lymphopedia at the curators' request (2026-11-28)
 FUBP1	Tier 2 in DLBCL (Reddy et al. 2017); featured on Lymphopedia at the curators' request (2026-11-28)
+FCGR2B	Driver rearrangement t(1;22) in FL (Callanan et al. 2000; LLMPP sv_drivers.tsv); summarised like a tier 1 gene at the curators' request (2026-12-04)
+MALT1	Driver rearrangement t(11;18) BIRC3::MALT1 in MALT lymphoma (Dierlamm et al. 1999; LLMPP sv_drivers.tsv); featured at the curators' request (2026-12-04)
