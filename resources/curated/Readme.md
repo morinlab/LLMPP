@@ -313,8 +313,10 @@ The following three files are semi-redundant representations of the same informa
 ### Published outcome associations
 
 [`outcome_associations.tsv`](outcome_associations.tsv) lists published associations between mutation of a single
-gene and patient outcome, one row per claim. Lymphopedia tests each claim it can in the GAMBL patients with published
-outcome data and shows the result on the gene's page. Associations of genetic subtypes or signatures that a gene is
+gene and patient outcome, one row per claim. It also takes copy-number claims for genes curated as copy-number drivers
+in that entity and direction ([`cn_drivers.tsv`](cn_drivers.tsv)), e.g. BCL2 gain or TP53 loss in DLBCL, with `features`
+naming the event ("BCL2 gain", "FCGR2B high-level gain"). Lymphopedia tests each claim it can in the GAMBL patients with
+published outcome data and shows the result on the gene's page. Associations of genetic subtypes or signatures that a gene is
 part of (e.g. MCD, BN2, ST2) are not listed here.
 
 | Column | Meaning |
@@ -333,12 +335,13 @@ part of (e.g. MCD, BN2, ST2) are not listed here.
 | `reproduction_features` | optional: the alteration for the reproduction, when it can't be the published one on the publication's own patients (e.g. mutations only, where GAMBL has no copy number for them); empty to use `features` |
 | `contrast` | optional, for several features combined with `all`: `none` to compare patients with all of them with patients with none (each other combination its own group, as in a model with one group per genotype); empty to compare them with everyone else |
 | `published_n` | optional: the number of patients in the publication's analysis, shown beside the reproduction's |
+| `supported_by` | optional: PMIDs (`;`-separated) of later papers reporting the same claim, shown as "also reported in". One row per distinct claim (gene, entity, definition, population, endpoint, direction); a paper that repeats a claim goes here rather than getting its own row |
 
 [`outcome_associations_other.tsv`](outcome_associations_other.tsv) records published outcome associations that don't
-fit a gene page yet, so they can be revisited: alterations other than mutation (a copy-number gain or loss, or a
-rearrangement, on its own), regions and arms, subtypes and signatures, and genes without a page. It has the columns
+fit a gene page yet, so they can be revisited: rearrangements on their own, copy-number gains or losses of genes
+that aren't curated copy-number drivers in that entity (those of curated drivers go in the main table), regions and arms, subtypes and signatures, gene expression levels, and genes without a page. It has the columns
 above (`gene` is the gene a claim is about, if any) plus `alteration` (e.g. "BCL2 rearrangement"), `alteration_type`
-(rearrangement, gain, loss, region, subtype or mutation), `why_not_on_site` and `testable_now` (whether, and how, GAMBL's
+(rearrangement, gain, loss, region, subtype, expression or mutation), `why_not_on_site` and `testable_now` (whether, and how, GAMBL's
 data could test it). Lymphopedia doesn't read it. Claims about a mutation together with a deletion of the same gene stay
 in the main table.
 
