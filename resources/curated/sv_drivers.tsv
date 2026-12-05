@@ -9,8 +9,8 @@ CCND1	MCL	t(11;14)	IGH	tsujimotoMolecularCloningChromosomal1984	6610211	Cloned a
 FOXP1	MZL	t(3;14)	IGH	streubelT314p141q32InvolvingIGH2005	15703784	MALT lymphoma.
 FOXP1	DLBCL	FOXP1 rearrangement	IGH;non-IG	wlodarskaFOXP1GeneHighly2005a	15944719	
 MALT1	MZL	t(11;18)	BIRC3	dierlammApoptosisInhibitorGene1999	10339464	MALT lymphoma; BIRC3 (API2)::MALT1 fusion.
-CIITA	PMBL	CIITA fusions	non-IG	steidlMHCClassII2011	21368758	Also in classic Hodgkin lymphoma.
-CD274	PMBL	CD274 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
-PDCD1LG2	PMBL	PDCD1LG2 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
+CIITA	PMBCL	CIITA fusions	non-IG	steidlMHCClassII2011	21368758	Also in classic Hodgkin lymphoma.
+CD274	PMBCL	CD274 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
+PDCD1LG2	PMBCL	PDCD1LG2 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	
 IRF4	DLBCL	IRF4 rearrangement	IGH;IGK;IGL	salaverriaTranslocationsActivatingIRF42011	21487109	Large B-cell lymphoma with IRF4 rearrangement.
 FCGR2B	FL	t(1;22)	IGL	callananIgGFcReceptor2000	10618414	

@@ -1,7 +1,7 @@
 Gene	Tier	aSHM	QC	Mean Variant Quality	citekey	PMID	MutationEffect	Mutation-PMID	Effect-CiteKey	Additional_Support
 ARID1A	1				loveGeneticLandscapeMutations2012	23143597	LOF	38458187	barisicARID1AOrchestratesSWI2024	giulino-rothTargetedGenomicSequencing2012
 BACH2	2	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	26522720	hunterNFkBSubunitCRel2016	paneaWholeGenomeLandscape2019
-BCL6	1	TRUE	PASS	4	loveGeneticLandscapeMutations2012	23143597	LOF	12504096	masclePointMutationsBCL62003	grandeGenomewideDiscoverySomatic2019
+BCL6	1	TRUE	PASS	4	loveGeneticLandscapeMutations2012	23143597				grandeGenomewideDiscoverySomatic2019
 BCL7A	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	32576963	balinas-gaviraFrequentMutationsAminoterminal2020	thomasGeneticSubgroupsInform2023
 BMP7	1				paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
 CCND3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	22885699	schmitzBurkittLymphomaPathogenesis2012	abateDistinctViralMutational2015
