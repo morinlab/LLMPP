@@ -18,7 +18,7 @@ ACTB	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	1
 ACTB	2017	krysiakRecurrentSomaticMutations2017	FL	1
 ACTB	2019	wienandGenomicAnalysesFlowsorted2019	PMBL	1
 ACTG1	2020	deschGenotypingCirculatingTumor2020	PMBL	2
-ACTG1	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	1
+ACTG1	2018	renGeneticLandscapeHepatitis2018	DLBCL	1
 ACTG1	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 ACTG1	2016	spinaGeneticsNodalMarginal2016	MZL	2
 ACTN1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -87,7 +87,6 @@ ATP2A3	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 ATP2C2	2012	loveGeneticLandscapeMutations2012	BL	3
 ATP6AP1	2015	greenMutationsEarlyFollicular2015	FL	1
 ATP6V0A1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
-ATP6V1A	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 ATP6V1B2	2015	greenMutationsEarlyFollicular2015	FL	1
 ATR	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 AXDND1	2023	gomezUltraDeepSequencingReveals2023	PMBL	2
