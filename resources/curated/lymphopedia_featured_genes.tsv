@@ -47,3 +47,6 @@ SRSF7	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, 2026-12-0
 NRF1	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, 2026-12-04) in MCL (q = 0.00081); featured at the curators' request (2026-12-04)
 SAMHD1	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, 2026-12-04) in MCL (q = 0.092); featured at the curators' request (2026-12-04)
 TRAF2	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, 2026-12-04) in MCL (q = 0.031); featured at the curators' request (2026-12-04)
+BRD2	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, GRCh38 run, 2026-12-05) in DLBCL (q = 0.0012; truncating mutations, q = 0.0043); featured at the curators' request (2026-12-05)
+CDC42	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, GRCh38 run, 2026-12-05) in DLBCL (q = 0.071; missense mutations, q = 0.012); featured at the curators' request (2026-12-05)
+ELAVL1	Not in the LLMPP gene lists; significant in GAMBL dN/dS (dNdScv, GRCh38 run, 2026-12-05) in DLBCL (q = 0.073; truncating mutations, q = 0.026); featured at the curators' request (2026-12-05)
