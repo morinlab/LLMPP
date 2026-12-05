@@ -18,6 +18,7 @@ CCND3	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	2288569
 CD58	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	22137796	challa-malladiCombinedGeneticInactivation2011	TRUE	lohrDiscoveryPrioritizationSomatic2012
 CD70	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	36471481	nieDualRoleCD702022	TRUE	lohrDiscoveryPrioritizationSomatic2012
 CD79B	1	FALSE	NA		davisChronicActiveBcellreceptor2010	20054396	GOF	20054396	davisChronicActiveBcellreceptor2010	TRUE	morinFrequentMutationHistonemodifying2011
+CD79A	1	FALSE	NA		davisChronicActiveBcellreceptor2010	20054396	GOF	20054396	davisChronicActiveBcellreceptor2010	FALSE	renGeneticLandscapeHepatitis2018
 CD83	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601				TRUE	morinMutationalStructuralAnalysis2013
 CDKN2A	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	19260062	kannengiesserFunctionalStructuralGenetic2009	TRUE	reddyGeneticFunctionalDrivers2017
 CIITA	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	26549456	mottokGenomicAlterationsCIITA2015	TRUE	lohrDiscoveryPrioritizationSomatic2012
@@ -225,7 +226,7 @@ KLHL21	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE
 KRTAP5-5	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 LAMA5	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
 FBXO31	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
-LAPTM5	2	TRUE	PASS	4	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
+LAPTM5	2	TRUE	NA	NA	shaMolecularHighGradeBCell2018	30523719				FALSE	
 LPP	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
 LRP12	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 LYN	2	FALSE	PASS	4	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
@@ -365,7 +366,7 @@ APC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 APMAP	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 APOA5	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 APP	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-ARID1B	3	FALSE	FAIL	2	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+ARID1B	2	FALSE	NA	NA	rivas-delgadoMutationalLandscapeTumor2020	33122345				FALSE	
 ATIC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP10A	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP1A2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
