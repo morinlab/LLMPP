@@ -1,0 +1,30 @@
+pathway	slug	module	position	gene	citekey	pmid	notes
+Histone modification	histone-modification	H3K27 acetylation	1	CREBBP			
+Histone modification	histone-modification	H3K27 acetylation	2	EP300			
+Histone modification	histone-modification	Other histone acetylation	3	KAT6A			
+Histone modification	histone-modification	Histone deacetylation (NCoR/SMRT complex)	4	NCOR2			
+Histone modification	histone-modification	Histone deacetylation (NCoR/SMRT complex)	5	TBL1XR1			Core NCoR/SMRT subunit; its lymphoma mutations also act through other routes
+Histone modification	histone-modification	Histone deacetylation (NCoR/SMRT complex)	6	HDAC7			
+Histone modification	histone-modification	H3K4 methylation (COMPASS-like)	7	KMT2D			
+Histone modification	histone-modification	H3K4 methylation (COMPASS-like)	8	KMT2C			
+Histone modification	histone-modification	H3K4 methylation (COMPASS-like)	9	SETD1B			
+Histone modification	histone-modification	H3K27 demethylation	10	KDM6A			
+Histone modification	histone-modification	H3K27 methylation (PRC2)	11	EZH2			
+Histone modification	histone-modification	H3K27 methylation (PRC2)	12	EZH1			
+Histone modification	histone-modification	H2AK119 ubiquitination (PRC1.1)	13	BCOR			
+Histone modification	histone-modification	H2AK119 ubiquitination (PRC1.1)	14	KDM2B			PRC1.1 subunit; also an H3K36 demethylase
+Histone modification	histone-modification	H3K36 methylation	15	SETD2			
+Histone modification	histone-modification	H3K36 methylation	16	NSD2			
+Histone modification	histone-modification	H3K9 methylation	17	SETDB1			
+Histone modification	histone-modification	Linker histones (H1)	18	HIST1H1B			
+Histone modification	histone-modification	Linker histones (H1)	19	HIST1H1C			
+Histone modification	histone-modification	Linker histones (H1)	20	HIST1H1D			
+Histone modification	histone-modification	Linker histones (H1)	21	HIST1H1E			
+Histone modification	histone-modification	Core histones	22	HIST1H2AC			
+Histone modification	histone-modification	Core histones	23	HIST1H2AG			
+Histone modification	histone-modification	Core histones	24	HIST1H2AM			
+Histone modification	histone-modification	Core histones	25	HIST1H2BC			
+Histone modification	histone-modification	Core histones	26	HIST1H2BG			
+Histone modification	histone-modification	Core histones	27	HIST1H2BK			
+Histone modification	histone-modification	Core histones	28	HIST1H3B			
+Histone modification	histone-modification	Core histones	29	HIST2H2BE			

@@ -360,7 +360,7 @@ in the main table.
 | Column | Meaning |
 |:--|:--|
 | `gene` | HGNC symbol. Empty for an event recorded only as a region, because no gene in it is attributed yet. |
-| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, with PMBL covering the mediastinal spectrum (cHL and gray-zone copy-number evidence count under PMBL; the gene lists are now separate, see above), and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
+| `entity` | DLBCL, FL, BL, PMBCL, MCL, MZL, …, with PMBCL covering the mediastinal spectrum (cHL and gray-zone copy-number evidence count under PMBCL; the gene lists are now separate, see above), and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
 | `region` | Cytoband of the recurrent event, e.g. `9p24.1`. |
 | `direction` | `gain` or `loss`. |
 | `cn_level` | The level that counts: `amplification` or `gain` for gains, `deep_loss` (homozygous deletion) or `loss` for losses. Use the level the evidence supports. For example, only amplification raises PD-L1 in DLBCL, so 9p24.1 is recorded as `amplification`. |
@@ -395,6 +395,25 @@ Rules:
 | `notes` | Caveats. |
 
 Only published literature counts, never GAMBL's own calls.
+
+### Pathways
+
+[`pathways.tsv`](pathways.tsv) assigns genes to pathways and, within each pathway, to modules (e.g. the PRC2 complex within histone modification), for pathway figures on Lymphopedia. One row per gene and pathway; a gene can be in several pathways.
+
+| Column | Meaning |
+|:--|:--|
+| `pathway` | Pathway name as displayed, e.g. `Histone modification`. |
+| `slug` | Short identifier, e.g. `histone-modification`. |
+| `module` | The gene's complex or activity within the pathway, e.g. `H3K27 methylation (PRC2)`. Modules are drawn in order of first appearance. |
+| `position` | Order of the gene within the pathway. |
+| `gene` | Symbol as used in the gene lists. |
+| `citekey`, `pmid` | Optional: a study establishing the gene's function in the module, where it isn't textbook biochemistry. |
+| `notes` | Caveats, e.g. a gene with a second activity. |
+
+Rules:
+- **Membership is by function**, not by how often the gene is mutated or its tier. Whether a gene is counted in an entity, and which of its alterations count, comes from the gene lists and the copy-number and rearrangement driver tables, not from this file.
+- **Only genes on a curated list at tier 1 or 2** (any entity), or curated copy-number or rearrangement drivers, are added. Add others when they are promoted.
+- **Roles (loss or gain of function) aren't recorded here.** They come from the curated mutation effect and the driver tables.
 
 ## How to contribute
 
