@@ -16,9 +16,9 @@ EPHA7	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE
 EZH2	1	31292115	mottokIntegrativeGenomicAnalysis2019	chapuyGenomicAnalysesPMBL2019	TRUE			
 GCSAM	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE			
 GNA13	1	26819451	duboisNextGenerationSequencingDiffuse2016	mansouriFrequentNFKBIEDeletions2016	TRUE			
-HIST1H1B	2	31292115	mottokIntegrativeGenomicAnalysis2019		TRUE			
-HIST1H1C	2	31292115	mottokIntegrativeGenomicAnalysis2019		TRUE			
-HIST1H1E	2	31697821	chapuyGenomicAnalysesPMBL2019		TRUE			
+HIST1H1B	2	31292115	mottokIntegrativeGenomicAnalysis2019		TRUE	LOF	33299181	yusufovaHistoneH1Loss2021
+HIST1H1C	2	31292115	mottokIntegrativeGenomicAnalysis2019		TRUE	LOF	33299181	yusufovaHistoneH1Loss2021
+HIST1H1E	2	31697821	chapuyGenomicAnalysesPMBL2019		TRUE	LOF	33299181	yusufovaHistoneH1Loss2021
 HIST1H2BC	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE			
 HIST1H4E	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE			
 HIST1H4J	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE			

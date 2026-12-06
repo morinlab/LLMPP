@@ -13,7 +13,7 @@ FBXO11	1				richterRecurrentMutationID32012	23143595	LOF	22113614	duanFBXO11Targ
 FOXO1	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	23460611	trinhAnalysisFOXO1Mutations	grandeGenomewideDiscoverySomatic2019
 GNA13	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	26616858	ohayreInactivatingMutationsGNA132016	loveGeneticLandscapeMutations2012
 GNAI2	1				grandeGenomewideDiscoverySomatic2019	30617194				thomasGeneticSubgroupsInform2023
-HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194				paneaWholeGenomeLandscape2019
+HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	33299181	yusufovaHistoneH1Loss2021	paneaWholeGenomeLandscape2019
 HNRNPU	1	TRUE			paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
 ID3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	22885699	schmitzBurkittLymphomaPathogenesis2012	loveGeneticLandscapeMutations2012
 KMT2D	1				grandeGenomewideDiscoverySomatic2019	30617194	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	paneaWholeGenomeLandscape2019
@@ -49,7 +49,7 @@ CD79A	2				burkhardtClinicalRelevanceMolecular2022	35794096
 CDC27	2				maSubtypespecificCooccurringGenetic2022	33792219				
 CD83	2	TRUE	PASS	3	paneaWholeGenomeLandscape2019	31558468				
 CDC73	2		PASS	3	loveGeneticLandscapeMutations2012	23143597				
-HIST1H1B	2				maSubtypespecificCooccurringGenetic2022	33792219				
+HIST1H1B	2				maSubtypespecificCooccurringGenetic2022	33792219	LOF	33299181	yusufovaHistoneH1Loss2021	
 CDKN2A	2				grandeGenomewideDiscoverySomatic2019	30617194				
 CDKN2C	2				thomasGeneticSubgroupsInform2023	36201743				
 CHD4	2				burkhardtClinicalRelevanceMolecular2022	35794096				
@@ -76,7 +76,7 @@ IKZF3	2	TRUE	PASS	3	paneaWholeGenomeLandscape2019	31558468
 IRF8	2	TRUE	PASS	4	paneaWholeGenomeLandscape2019	31558468				
 KANK2	2				schmitzBurkittLymphomaPathogenesis2012	22885699				
 KLHL26	2				burkhardtClinicalRelevanceMolecular2022	35794096				
-KMT2C	2				zhouSporadicEndemicBurkitt2019	31300419				
+KMT2C	2				zhouSporadicEndemicBurkitt2019	31300419	LOF	24794707	chenMLL3Haploinsufficient7q2014	
 MCL1	2		PASS	4	paneaWholeGenomeLandscape2019	31558468				
 MIR142	2	TRUE			grandeGenomewideDiscoverySomatic2019	30617194				
 MKI67	2				schmitzBurkittLymphomaPathogenesis2012	22885699				
@@ -139,7 +139,7 @@ FGFR3	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597
 FTCD	3		FAIL	Germline	loveGeneticLandscapeMutations2012	23143597				
 FZD3	3		FAIL	1	paneaWholeGenomeLandscape2019	31558468				
 GRIK5	3		FAIL	1	loveGeneticLandscapeMutations2012	23143597				
-HIST1H1C	3	TRUE	FAIL	2	paneaWholeGenomeLandscape2019	31558468				
+HIST1H1C	3	TRUE	FAIL	2	paneaWholeGenomeLandscape2019	31558468	LOF	33299181	yusufovaHistoneH1Loss2021	
 HIST1H2AG	3	TRUE	FAIL	2	paneaWholeGenomeLandscape2019	31558468				
 HIST1H2AM	3	TRUE	FAIL	0	paneaWholeGenomeLandscape2019	31558468				
 HIST1H2BK	3	TRUE	FAIL	1	paneaWholeGenomeLandscape2019	31558468				

@@ -22,10 +22,10 @@ FAS	1				morinFrequentMutationHistonemodifying2011	21796119	LOF	20935634	wangFas
 FOXO1	1				morinFrequentMutationHistonemodifying2011	21796119	GOF	23460611	trinhAnalysisFOXO1Mutations	crouchMolecularSubclustersFollicular2022	
 GNA13	1				morinFrequentMutationHistonemodifying2011	21796119	LOF	26616858	ohayreInactivatingMutationsGNA132016	crouchMolecularSubclustersFollicular2022	
 GNAI2	1				drevalGeneticSubdivisionsFollicular2023	37084389				kalmbachNovelInsightsPathogenesis2023	
-HIST1H1B	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
-HIST1H1C	1	TRUE			morinFrequentMutationHistonemodifying2011	21796119				crouchMolecularSubclustersFollicular2022	
-HIST1H1D	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
-HIST1H1E	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
+HIST1H1B	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239	LOF	33299181	yusufovaHistoneH1Loss2021	crouchMolecularSubclustersFollicular2022	
+HIST1H1C	1	TRUE			morinFrequentMutationHistonemodifying2011	21796119	LOF	33299181	yusufovaHistoneH1Loss2021	crouchMolecularSubclustersFollicular2022	
+HIST1H1D	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239	LOF	33299181	yusufovaHistoneH1Loss2021	crouchMolecularSubclustersFollicular2022	
+HIST1H1E	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239	LOF	33299181	yusufovaHistoneH1Loss2021	crouchMolecularSubclustersFollicular2022	
 HIST1H2AC	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
 HIST1H2AG	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	
 HIST1H2AM	1	TRUE			krysiakRecurrentSomaticMutations2017	28064239				crouchMolecularSubclustersFollicular2022	

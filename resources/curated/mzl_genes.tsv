@@ -4,20 +4,20 @@ KLHL6	TRUE	1	FALSE	TRUE			ganapathiGeneticLandscapeDural2016
 ARHGAP20	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 ARHGEF15	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 ARHGEF17	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
-BCOR	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
+BCOR	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017		LOF	28262675	lefebureGenomicCharacterisationEmMyc2017
 CCND3	TRUE	1	TRUE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 DNAH5	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 DNAH7	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 DNAI1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 DOCK6	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 DTX3L	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
-EZH1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
-HIST1H1D	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
+EZH1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017		GOF	27500488	calebiroRecurrentEZH1Mutations2016
+HIST1H1D	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017		LOF	33299181	yusufovaHistoneH1Loss2021
 HIST1H2AD	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 HIST4H4	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 HRAS	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 KAT6A	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
-KDM6A	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
+KDM6A	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017		LOF	30006524	liUTXEscapeXinactivation2018
 KIF26A	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 KLF2	TRUE	1	TRUE	TRUE		28751561	jalladesExomeSequencingIdentifies2017				
 MGA	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
@@ -106,8 +106,8 @@ DSP	FALSE	2	FALSE	FALSE
 DTNB	FALSE	2	FALSE	FALSE							
 EZH2	TRUE	1	FALSE	TRUE							
 FOXO1	TRUE	1	FALSE	TRUE							
-HIST1H1E	TRUE	1	FALSE	TRUE							
-HIST1H1B	TRUE	1	FALSE	TRUE							
+HIST1H1E	TRUE	1	FALSE	TRUE					LOF	33299181	yusufovaHistoneH1Loss2021
+HIST1H1B	TRUE	1	FALSE	TRUE					LOF	33299181	yusufovaHistoneH1Loss2021
 MPEG1	TRUE	1	FALSE	TRUE							
 PCLO	TRUE	1	FALSE	TRUE							
 POU2AF1	TRUE	1	FALSE	TRUE							

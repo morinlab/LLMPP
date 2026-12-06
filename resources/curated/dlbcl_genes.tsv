@@ -41,10 +41,10 @@ GNA13	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	2527430
 GNAI2	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	GOF	25274307	muppidiLossSignalingGa132014	FALSE	chapuyMolecularSubtypesDiffuse2018
 GRB2	1	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	chapuyMolecularSubtypesDiffuse2018
 GRHPR	1	TRUE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	arthurGenomewideDiscoverySomatic2018
-HIST1H1B	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	NA
-HIST1H1C	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	lohrDiscoveryPrioritizationSomatic2012
-HIST1H1D	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	chapuyMolecularSubtypesDiffuse2018
-HIST1H1E	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	morinMutationalStructuralAnalysis2013
+HIST1H1B	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087	LOF	33299181	yusufovaHistoneH1Loss2021	FALSE	NA
+HIST1H1C	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	33299181	yusufovaHistoneH1Loss2021	FALSE	lohrDiscoveryPrioritizationSomatic2012
+HIST1H1D	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	33299181	yusufovaHistoneH1Loss2021	FALSE	chapuyMolecularSubtypesDiffuse2018
+HIST1H1E	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	33299181	yusufovaHistoneH1Loss2021	FALSE	morinMutationalStructuralAnalysis2013
 HIST1H2AC	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	chapuyMolecularSubtypesDiffuse2018
 HIST1H2AM	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	NA
 HIST1H2BC	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	reddyGeneticFunctionalDrivers2017
@@ -66,7 +66,7 @@ JUNB	1	FALSE	PASS	3	lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	redd
 KLF2	1	TRUE	NA		pasqualucciAnalysisCodingGenome2011	21804550				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 KLHL14	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	32127472	choiRegulationCellReceptordependent2020	TRUE	morinMutationalStructuralAnalysis2013
 KLHL6	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	29695787	choiLossKLHL6Promotes2018	FALSE	lohrDiscoveryPrioritizationSomatic2012
-KMT2C	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	reddyGeneticFunctionalDrivers2017
+KMT2C	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	24794707	chenMLL3Haploinsufficient7q2014	FALSE	reddyGeneticFunctionalDrivers2017
 KMT2D	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	TRUE	pasqualucciAnalysisCodingGenome2011
 KRAS	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	GOF	9219684	scheffzekRasRasGAPComplexStructural1997	FALSE	reddyGeneticFunctionalDrivers2017
 LRRN3	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	morinMutationalStructuralAnalysis2013
@@ -100,7 +100,7 @@ RFX7	1	FALSE	NA	NA	arthurGenomewideDiscoverySomatic2018	30275490	LOF	30926791	we
 RHOA	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	26616858	ohayreInactivatingMutationsGNA132016	FALSE	
 RRAGC	1	FALSE	NA		okosunRecurrentMTORC1activatingRRAGC2016	26691987	GOF	26691987	okosunRecurrentMTORC1activatingRRAGC2016	FALSE	
 S1PR2	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	25274307	muppidiLossSignalingGa132014	TRUE	
-SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945				TRUE	
+SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	39235528	portelinhaSETD1BMutationsConfer2024	TRUE	
 SF3B1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 SGK1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33988691	gaoSGK1MutationsDLBCL2021	TRUE	
 SIN3A	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
@@ -277,7 +277,7 @@ SDK2	2	FALSE	NA		novakWholeexomeAnalysisReveals2015
 SEC14L5	2	FALSE	NA		novakWholeexomeAnalysisReveals2015						
 SEL1L3	2	TRUE	NA	NA	schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
 SERPINA9	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
-SETD2	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
+SETD2	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	35443279	leungSETD2HaploinsufficiencyEnhances2022	FALSE	
 SETD5	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 SIAH2	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 SLC34A2	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
@@ -366,7 +366,7 @@ APC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 APMAP	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 APOA5	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 APP	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-ARID1B	2	FALSE	NA	NA	rivas-delgadoMutationalLandscapeTumor2020	33122345				FALSE	
+ARID1B	2	FALSE	NA	NA	rivas-delgadoMutationalLandscapeTumor2020	33122345	LOF	23202128	sausenIntegratedGenomicAnalyses2013	FALSE	
 ATIC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP10A	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP1A2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
@@ -579,7 +579,7 @@ NPY2R	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 NR2F2	3	FALSE	FAIL	2	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 NRXN2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 NSD1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-NSD2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
+NSD2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	GOF	23823660	oyerPointMutationE1099K2014	FALSE	
 NUP153	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 ONECUT1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PABPC1	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	

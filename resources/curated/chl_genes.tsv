@@ -6,7 +6,7 @@ ARIH2	2	25488972	reichelFlowSortingExome2015		FALSE
 B2M	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE			
 BCL2	2	41615883	aokiMultidimensionalCharacterizationTumor2026		FALSE			
 BCL7A	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE			
-BCOR	2	34957890	giefingLossFunctionMutations2022		FALSE			
+BCOR	2	34957890	giefingLossFunctionMutations2022		FALSE	LOF	34957890	giefingLossFunctionMutations2022
 BTG1	1	31431735	deschGenotypingCirculatingTumor2020	gomezUltraDeepSequencingReveals2023	TRUE			
 BTK	2	29340061	mataAnalysisMutationalLandscape2017		FALSE			
 CARD11	1	31431735	deschGenotypingCirculatingTumor2020	fernandezCirculatingTumorDNA2024	FALSE			
@@ -17,7 +17,7 @@ CD83	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE
 CDH2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
 CDH5	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
 CDKN2A	2	35590205	sobeskyIndepthCellfreeDNA2021		TRUE			
-CHD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+CHD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	LOF	26031915	rodriguezMutationsCHD2Cause2015
 CIITA	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
 CISH	1	36723991	mauraMolecularEvolutionClassic2023	aligDistinctHodgkinLymphoma2024	FALSE			
 CREBBP	1	30858359	mataGenomicAnalysesMicrodissected2019	aligDistinctHodgkinLymphoma2024	TRUE			
@@ -40,8 +40,8 @@ GPR126	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE
 GRIN2A	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 HECW2	2	25488972	reichelFlowSortingExome2015		FALSE			
 HELLS	2	25488972	reichelFlowSortingExome2015		FALSE			
-HIST1H1B	1	37910143	gomezUltraDeepSequencingReveals2023	aligDistinctHodgkinLymphoma2024	FALSE			
-HIST1H1E	1	25488972	reichelFlowSortingExome2015	sobeskyIndepthCellfreeDNA2021	FALSE			
+HIST1H1B	1	37910143	gomezUltraDeepSequencingReveals2023	aligDistinctHodgkinLymphoma2024	FALSE	LOF	33299181	yusufovaHistoneH1Loss2021
+HIST1H1E	1	25488972	reichelFlowSortingExome2015	sobeskyIndepthCellfreeDNA2021	FALSE	LOF	33299181	yusufovaHistoneH1Loss2021
 HIST1H2AM	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 HIST1H3B	2	25488972	reichelFlowSortingExome2015		FALSE			
 HIST1H4C	2	25488972	reichelFlowSortingExome2015		FALSE			
@@ -60,7 +60,7 @@ ITPKB	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE
 JAK2	2	39992429	witteMutationalLandscapeIts2025		FALSE			
 JMJD1C	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 KLF2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
-KMT2C	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+KMT2C	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	LOF	24794707	chenMLL3Haploinsufficient7q2014
 KMT2D	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE			
 LIMD2	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
 LTB	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	TRUE			
@@ -77,9 +77,9 @@ NFKBIE	1	27670424	mansouriFrequentNFKBIEDeletions2016	tiacciPervasiveMutationsJA
 NONO	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
 NOTCH1	2	38473705	santisteban-espejoPathogenicVariantsAssociated2024		FALSE			
 NOTCH2	1	38473705	santisteban-espejoPathogenicVariantsAssociated2024	veltmaatMolecularProfilingCellfree2025	FALSE			
-NSD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+NSD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	GOF	23823660	oyerPointMutationE1099K2014
 P2RY8	1	36723991	mauraMolecularEvolutionClassic2023	gomezUltraDeepSequencingReveals2023	TRUE			
-PBRM1	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+PBRM1	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE	LOF	21248752	varelaExomeSequencingIdentifies2011
 PCBP1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
 PCDH7	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
 PCLO	2	32304999	shiCirculatingTumorDNA2020		TRUE			
@@ -97,7 +97,7 @@ SAMHD1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE
 SENP7	2	25488972	reichelFlowSortingExome2015		FALSE			
 SETDB1	2	25488972	reichelFlowSortingExome2015		FALSE			
 SIAH2	2	25488972	reichelFlowSortingExome2015		FALSE			
-SMARCA4	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+SMARCA4	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	LOF	38458188	dengSMARCA4HaploinsufficientCell2024
 SOCS1	1	16532038	wenigerMutationsTumorSuppressor2006	reichelFlowSortingExome2015	TRUE			
 SPEN	2	31431735	deschGenotypingCirculatingTumor2020		TRUE			
 STAT6	1	29340061	mataAnalysisMutationalLandscape2017	spinaCirculatingTumorDNA2018	TRUE			
