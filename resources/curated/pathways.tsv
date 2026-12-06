@@ -28,3 +28,17 @@ Histone modification	histone-modification	Core histones	26	HIST1H2BG
 Histone modification	histone-modification	Core histones	27	HIST1H2BK			
 Histone modification	histone-modification	Core histones	28	HIST1H3B			
 Histone modification	histone-modification	Core histones	29	HIST2H2BE			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	1	ARID1A			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	2	SMARCA4			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	3	BCL7A			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	4	ARID1B			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	5	SMARCB1			
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	6	PBRM1			PBAF-specific subunit
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	7	ACTB			Actin subunit of the BAF and INO80 complexes; its lymphoma mutations may act through the cytoskeleton instead
+Nucleosome remodeling	nucleosome-remodeling	SWI/SNF (BAF/PBAF)	8	BCL11A			BAF subunit; best known as a transcription factor
+Nucleosome remodeling	nucleosome-remodeling	CHD remodellers	9	CHD8			
+Nucleosome remodeling	nucleosome-remodeling	CHD remodellers	10	CHD4			NuRD ATPase
+Nucleosome remodeling	nucleosome-remodeling	CHD remodellers	11	CHD2			
+Nucleosome remodeling	nucleosome-remodeling	ISWI	12	SMARCA1			
+Nucleosome remodeling	nucleosome-remodeling	INO80	13	INO80			
+Nucleosome remodeling	nucleosome-remodeling	Other SNF2-family remodellers	14	HELLS			
