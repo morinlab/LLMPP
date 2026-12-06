@@ -42,3 +42,42 @@ Nucleosome remodeling	nucleosome-remodeling	CHD remodellers	11	CHD2
 Nucleosome remodeling	nucleosome-remodeling	ISWI	12	SMARCA1			
 Nucleosome remodeling	nucleosome-remodeling	INO80	13	INO80			
 Nucleosome remodeling	nucleosome-remodeling	Other SNF2-family remodellers	14	HELLS			
+NF-κB signalling	nf-kb-signalling	BCR proximal	1	CD79B			
+NF-κB signalling	nf-kb-signalling	BCR proximal	2	CD79A			
+NF-κB signalling	nf-kb-signalling	BCR proximal	3	LYN			Also a negative regulator of BCR signalling
+NF-κB signalling	nf-kb-signalling	BCR proximal	4	BTK			Kinase-domain mutations arise mainly as ibrutinib resistance in CLL
+NF-κB signalling	nf-kb-signalling	BCR proximal	5	PRKCB			
+NF-κB signalling	nf-kb-signalling	BCR proximal	6	PLCG2			
+NF-κB signalling	nf-kb-signalling	BCR inhibitory	7	PTPN6			SHP-1; also negatively regulates JAK-STAT signalling
+NF-κB signalling	nf-kb-signalling	CBM complex	8	CARD11			
+NF-κB signalling	nf-kb-signalling	CBM complex	9	BCL10			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	10	MYD88			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	11	TLR2			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	12	TRAF6			E3 ligase shared by the TLR and CBM branches
+NF-κB signalling	nf-kb-signalling	IKK	13	IKBKB			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	14	TNFAIP3			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	15	NFKBIA			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	16	NFKBIE			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	17	TNIP1			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	18	TNIP2			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
+NF-κB signalling	nf-kb-signalling	Non-canonical	20	TRAF3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	21	BIRC3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	22	MAP3K14			
+NF-κB signalling	nf-kb-signalling	Non-canonical	23	NFKB2			
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	24	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	25	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
+JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	1	IL4R			
+JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	2	IL13RA1			
+JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	3	CSF2RB			
+JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	4	IFNGR1			Loss blunts IFN-γ signalling (immune escape)
+JAK-STAT signalling	jak-stat-signalling	JAK kinases	5	JAK1			
+JAK-STAT signalling	jak-stat-signalling	JAK kinases	6	JAK2			
+JAK-STAT signalling	jak-stat-signalling	JAK kinases	7	JAK3			
+JAK-STAT signalling	jak-stat-signalling	STATs	8	STAT6			
+JAK-STAT signalling	jak-stat-signalling	STATs	9	STAT3			
+JAK-STAT signalling	jak-stat-signalling	STATs	10	STAT5B			
+JAK-STAT signalling	jak-stat-signalling	Negative regulators	11	SOCS1			
+JAK-STAT signalling	jak-stat-signalling	Negative regulators	12	CISH			
+JAK-STAT signalling	jak-stat-signalling	Negative regulators	13	PTPN1			
+JAK-STAT signalling	jak-stat-signalling	Negative regulators	14	PTPN6			SHP-1; also negatively regulates BCR signalling
