@@ -24,7 +24,7 @@ MGA	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017
 MYC	FALSE	2	FALSE	FALSE							
 MYLK	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 NCOA6	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
-NRAS	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
+NRAS	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017		GOF	9219684	scheffzekRasRasGAPComplexStructural1997
 RAF1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 ROCK1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
 TBK1	FALSE	2	FALSE	FALSE		28751561	jalladesExomeSequencingIdentifies2017				
