@@ -6,10 +6,10 @@ ATM	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	11756177	camachoA
 B2M	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	22137796	challa-malladiCombinedGeneticInactivation2011	FALSE	lohrDiscoveryPrioritizationSomatic2012
 BCL10	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	35658124	xiaBCL10MutationsDefine2022	TRUE	morinMutationalStructuralAnalysis2013
 BCL2	1	TRUE	NA		tanakaFrequentIncidenceSomatic1992	1339299				TRUE	morinFrequentMutationHistonemodifying2011
-BCL6	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	12504096	masclePointMutationsBCL62003	TRUE	zhangGeneticHeterogeneityDiffuse2013
+BCL6	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	zhangGeneticHeterogeneityDiffuse2013
 BCL7A	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	32576963	balinas-gaviraFrequentMutationsAminoterminal2020	FALSE	zhangGeneticHeterogeneityDiffuse2013
 BIRC6	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	NA
-BRAF	1	FALSE	NA		tiacciBRAFMutationsHairycell2011	21663470	LOF	15035987	wanMechanismActivationRAFERK2004	FALSE	lohrDiscoveryPrioritizationSomatic2012
+BRAF	1	FALSE	NA		tiacciBRAFMutationsHairycell2011	21663470	GOF	15035987	wanMechanismActivationRAFERK2004	FALSE	lohrDiscoveryPrioritizationSomatic2012
 BTG1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	33021411	almasmoumFrequentLossBTG12021	TRUE	lohrDiscoveryPrioritizationSomatic2012
 BTG2	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	reddyGeneticFunctionalDrivers2017
 BTK	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	33419778	huFollicularLymphomaassociatedBTK2021	FALSE	reddyGeneticFunctionalDrivers2017
@@ -258,7 +258,7 @@ PCDHB6	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE
 PCLO	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 PDGFC	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 PDS5B	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
-PIK3CD	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
+PIK3CD	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	GOF	24136356	anguloPhosphoinositide3kinaseD2013	FALSE	
 PIK3R1	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PNPO	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 PRKCB	1	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	chapuyMolecularSubtypesDiffuse2018

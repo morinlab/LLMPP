@@ -46,7 +46,7 @@ NFKB2	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE
 NFKBIA	1	35885481	rivas-delgadoCellFreeDNAGenomic2022	leeman-neillPrimaryMediastinalLarge2026	TRUE			
 NFKBIE	1	27670424	mansouriFrequentNFKBIEDeletions2016	mottokIntegrativeGenomicAnalysis2019	TRUE			
 PAX5	2	31697821	chapuyGenomicAnalysesPMBL2019		FALSE			
-PIK3CD	2	27670424	mansouriFrequentNFKBIEDeletions2016		FALSE			
+PIK3CD	2	27670424	mansouriFrequentNFKBIEDeletions2016		FALSE	GOF	24136356	anguloPhosphoinositide3kinaseD2013
 PTPN1	1	24531327	gunawardanaRecurrentSomaticMutations2014	mansouriFrequentNFKBIEDeletions2016	TRUE	LOF	24531327	gunawardanaRecurrentSomaticMutations2014
 RGS1	2	31292115	mottokIntegrativeGenomicAnalysis2019		FALSE			
 SGK1	2	27670424	mansouriFrequentNFKBIEDeletions2016		TRUE			

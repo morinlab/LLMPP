@@ -49,24 +49,25 @@ NF-κB signalling	nf-kb-signalling	BCR proximal	4	BTK			Kinase-domain mutations 
 NF-κB signalling	nf-kb-signalling	BCR proximal	5	PRKCB			
 NF-κB signalling	nf-kb-signalling	BCR proximal	6	PLCG2			
 NF-κB signalling	nf-kb-signalling	BCR inhibitory	7	PTPN6			SHP-1; also negatively regulates JAK-STAT signalling
-NF-κB signalling	nf-kb-signalling	CBM complex	8	CARD11			
-NF-κB signalling	nf-kb-signalling	CBM complex	9	BCL10			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	10	MYD88			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	11	TLR2			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	12	TRAF6			E3 ligase shared by the TLR and CBM branches
-NF-κB signalling	nf-kb-signalling	IKK	13	IKBKB			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	14	TNFAIP3			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	15	NFKBIA			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	16	NFKBIE			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	17	TNIP1			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	18	TNIP2			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
-NF-κB signalling	nf-kb-signalling	Non-canonical	20	TRAF3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	21	BIRC3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	22	MAP3K14			
-NF-κB signalling	nf-kb-signalling	Non-canonical	23	NFKB2			
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	24	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	25	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
+NF-κB signalling	nf-kb-signalling	BCR inhibitory	8	CD22			Inhibitory co-receptor; recruits SHP-1 (PTPN6) to dampen BCR signalling
+NF-κB signalling	nf-kb-signalling	CBM complex	9	CARD11			
+NF-κB signalling	nf-kb-signalling	CBM complex	10	BCL10			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	11	MYD88			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	12	TLR2			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	13	TRAF6			E3 ligase shared by the TLR and CBM branches
+NF-κB signalling	nf-kb-signalling	IKK	14	IKBKB			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	15	TNFAIP3			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	16	NFKBIA			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	17	NFKBIE			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	18	TNIP1			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	TNIP2			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	20	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
+NF-κB signalling	nf-kb-signalling	Non-canonical	21	TRAF3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	22	BIRC3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	23	MAP3K14			
+NF-κB signalling	nf-kb-signalling	Non-canonical	24	NFKB2			
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	25	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	26	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	1	IL4R			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	2	IL13RA1			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	3	CSF2RB			
@@ -81,3 +82,15 @@ JAK-STAT signalling	jak-stat-signalling	Negative regulators	11	SOCS1
 JAK-STAT signalling	jak-stat-signalling	Negative regulators	12	CISH			
 JAK-STAT signalling	jak-stat-signalling	Negative regulators	13	PTPN1			
 JAK-STAT signalling	jak-stat-signalling	Negative regulators	14	PTPN6			SHP-1; also negatively regulates BCR signalling
+PI3K/mTOR signalling	pi3k-mtor-signalling	PI3K	1	PIK3CD			
+PI3K/mTOR signalling	pi3k-mtor-signalling	PI3K	2	PIK3R1			p85α regulatory subunit
+PI3K/mTOR signalling	pi3k-mtor-signalling	PI3K negative regulator	3	PTEN			Also a copy number driver (10q23.31 loss)
+PI3K/mTOR signalling	pi3k-mtor-signalling	AKT/SGK effectors	4	FOXO1			N-terminal mutations block AKT phosphorylation and keep FOXO1 nuclear, opposing this pathway's output
+PI3K/mTOR signalling	pi3k-mtor-signalling	AKT/SGK effectors	5	SGK1			mTORC2/PDK1 target kinase; aSHM target
+PI3K/mTOR signalling	pi3k-mtor-signalling	mTORC1	6	MTOR			
+PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	7	RRAGC			
+PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	8	ATP6AP1			V-ATPase accessory subunit
+PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	9	ATP6V1B2			V-ATPase V1 subunit; hotspot mutations are hypomorphic yet keep mTOR active
+TCF3-ID3	tcf3-id3	TCF3 activity	1	TCF3			E-protein transcription factor; also augments tonic BCR signalling to PI3K
+TCF3-ID3	tcf3-id3	TCF3 activity	2	ID3			Inhibitor of DNA binding; sequesters TCF3
+TCF3-ID3	tcf3-id3	TCF3 targets	3	CCND3	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target; also acts in the cell cycle
