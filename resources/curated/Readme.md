@@ -298,6 +298,13 @@ The master curated list for BL including DLBCL genes that have been scrutinized 
 
 The master curated list for FL including DLBCL genes that have been scrutinized within BL is can be found in `fl_genes.tsv` (or [here](fl_genes.tsv)).
 
+### Primary mediastinal large B-cell lymphoma and classic Hodgkin lymphoma
+
+`pmbl_genes.tsv` (PMBCL) and `chl_genes.tsv` (cHL) were one mediastinal list until December 2026; they are now separate, and each gene's evidence must come from its own entity.
+
+- **PMBCL** (`pmbl_genes.tsv`): only studies of PMBCL patient tumours (or PMBCL ctDNA) count. `citekey`/`earliest_description` is the first study presenting the gene as recurrently mutated in PMBCL, and `Additional_Support` the first later study from another group (or a study with functional data on the mutations) that makes it Tier 1. Gray-zone lymphoma (Sarkozy 2021) and DLBCL with a PMBL-like expression signature (Duns 2021) are not PMBCL evidence. `PMBL_De_Leval` marks genes in the de Leval 2022 review (not a study; never an origin or a confirmer).
+- **cHL** (`chl_genes.tsv`): tiers are provisional, derived from the cHL study columns (`CHL_Wienand`, `CHL_Gomez`, `CHL_Alig`, `CHL_Desch`) and the first cHL study: Tier 1 when a study from another group also lists the gene. These study columns haven't been re-checked against the papers, and genes with `citekey` NA are listed only in the de Leval 2022 review. A full cHL tier review is still to do.
+
 ### aSHM regions
 
 We provide two (somewhat redundant) files that each represent the coordinates of genomic regions we have identified as being targets of aberrant somatic hypermutation (aSHM) from our analysis of DLBCL genomes. Use the bed file if you need that format, otherwise refer to the txt file for more complete details about the regions. _Contributors willing to help fill in regions you think need to be added to this list are encouraged to submit a GitHub issue and we'll review the data we have to determine if this is warranted._ 
@@ -353,7 +360,7 @@ in the main table.
 | Column | Meaning |
 |:--|:--|
 | `gene` | HGNC symbol. Empty for an event recorded only as a region, because no gene in it is attributed yet. |
-| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, with PMBL covering the mediastinal spectrum (cHL and gray-zone evidence count under PMBL, as in the PMBL gene list), and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
+| `entity` | DLBCL, FL, BL, PMBL, MCL, MZL, …, with PMBL covering the mediastinal spectrum (cHL and gray-zone copy-number evidence count under PMBL; the gene lists are now separate, see above), and transformations tracked separately where the evidence is specific to them: `tFL` (transformed FL), `Richter` (Richter transformation of CLL). |
 | `region` | Cytoband of the recurrent event, e.g. `9p24.1`. |
 | `direction` | `gain` or `loss`. |
 | `cn_level` | The level that counts: `amplification` or `gain` for gains, `deep_loss` (homozygous deletion) or `loss` for losses. Use the level the evidence supports. For example, only amplification raises PD-L1 in DLBCL, so 9p24.1 is recorded as `amplification`. |
