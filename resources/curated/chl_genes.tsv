@@ -1,122 +1,121 @@
-Gene	Tier	earliest_description	citekey	Additional_Support	CHL_De_Leval	CHL_Wienand	CHL_Gomez	CHL_Alig	CHL_Desch	MutationEffect	Mutation-PMID	Effect-CiteKey
-ACTB	1	31816062	wienandGenomicAnalysesFlowsorted2019	gomezUltraDeepSequencingReveals2023	TRUE	TRUE	TRUE	FALSE	FALSE			
-ACTG1	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	TRUE			
-AKAP6	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-ARID1A	1	31431735	deschGenotypingCirculatingTumor2020	wienandGenomicAnalysesFlowsorted2019	TRUE	TRUE	FALSE	TRUE	TRUE			
-ARIH2	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-AXDND1	1	37910143	gomezUltraDeepSequencingReveals2023	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	TRUE	TRUE	FALSE			
-B2M	1	25488972	reichelFlowSortingExome2015	deschGenotypingCirculatingTumor2020	TRUE	TRUE	TRUE	TRUE	TRUE			
-BCL7A	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE	FALSE	TRUE	TRUE	FALSE			
-BTG1	1	31431735	deschGenotypingCirculatingTumor2020	gomezUltraDeepSequencingReveals2023	TRUE	FALSE	TRUE	FALSE	TRUE			
-CCND3	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	FALSE	TRUE	TRUE			
-CD58	2	26194173	schneiderAlterationsCD58Gene2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-CD83	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-CDH2	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	FALSE	TRUE	FALSE			
-CDH5	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-CDKN2A	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-CHD8	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-CIITA	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	TRUE			
-CISH	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-CREBBP	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-CSF2RB	1	25488972	reichelFlowSortingExome2015	wienandGenomicAnalysesFlowsorted2019	FALSE	TRUE	FALSE	TRUE	FALSE			
-DDX3X	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	TRUE	FALSE	FALSE	TRUE	TRUE			
-DGKB	2	29650799	tiacciPervasiveMutationsJAKSTAT2018		FALSE	FALSE	FALSE	FALSE	FALSE			
-DMD	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-DNAH12	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE	TRUE	FALSE	FALSE	FALSE			
-DTX1	2	37910143	gomezUltraDeepSequencingReveals2023		TRUE	FALSE	FALSE	FALSE	FALSE			
-DUSP2	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-EBF1	2	25488972	reichelFlowSortingExome2015		TRUE	FALSE	FALSE	FALSE	FALSE			
-EEF1A1	1	25488972	reichelFlowSortingExome2015	wienandGenomicAnalysesFlowsorted2019	FALSE	TRUE	FALSE	FALSE	FALSE			
-EGR1	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE	FALSE	TRUE	FALSE	FALSE			
-EWSR1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-EZH2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-EZR	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	FALSE			
-FAS	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-FAT1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-FAT4	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-GNA13	1	25488972	reichelFlowSortingExome2015	deschGenotypingCirculatingTumor2020	TRUE	TRUE	TRUE	TRUE	TRUE			
-GPR126	1	16532038	wenigerMutationsTumorSuppressor2006	wienandGenomicAnalysesFlowsorted2019	FALSE	TRUE	FALSE	FALSE	FALSE			
-HECW2	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-HELLS	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-HIST1H1B	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-HIST1H1C	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-HIST1H1D	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-HIST1H1E	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-HIST1H3B	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-HIST1H4C	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-HLA-A	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	TRUE			
-HLA-B	2	31816062	wienandGenomicAnalysesFlowsorted2019		TRUE	TRUE	FALSE	FALSE	FALSE			
-HLA-C	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-IGLL5	1	31431735	deschGenotypingCirculatingTumor2020	gomezUltraDeepSequencingReveals2023	FALSE	FALSE	TRUE	FALSE	TRUE			
-IKBKB	1	31816062	wienandGenomicAnalysesFlowsorted2019	gomezUltraDeepSequencingReveals2023	FALSE	TRUE	TRUE	FALSE	FALSE			
-IL4R	1	37910143	gomezUltraDeepSequencingReveals2023	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	TRUE	TRUE	FALSE			
-IRF4	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-ITGB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-ITPKB	1	25488972	reichelFlowSortingExome2015	deschGenotypingCirculatingTumor2020	TRUE	FALSE	FALSE	TRUE	TRUE			
-ITPR3	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-JAK1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-KLF2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	TRUE			
-KMT2D	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	FALSE	TRUE	TRUE			
-LIMD2	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-LTB	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	TRUE	FALSE	FALSE	TRUE	FALSE			
-MPDZ	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-MYB	2	31431735	deschGenotypingCirculatingTumor2020		FALSE	FALSE	FALSE	FALSE	TRUE			
-NEK1	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-NFKB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-NFKBIA	1	31431735	deschGenotypingCirculatingTumor2020	wienandGenomicAnalysesFlowsorted2019	TRUE	FALSE	FALSE	TRUE	TRUE			
-NFKBIE	1	27670424	mansouriFrequentNFKBIEDeletions2016	deschGenotypingCirculatingTumor2020	TRUE	TRUE	FALSE	TRUE	TRUE			
-NSD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-NUP214	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-OR13C2	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-OSBPL10	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-P2RY8	2	37910143	gomezUltraDeepSequencingReveals2023		TRUE	FALSE	TRUE	FALSE	FALSE			
-PCBP1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-PCDH7	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-PCLO	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-PIM1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-PIM2	2	25488972	reichelFlowSortingExome2015		TRUE	FALSE	FALSE	FALSE	FALSE			
-PRKDC	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-PRUNE2	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-PTPN1	1	24531327	gunawardanaRecurrentSomaticMutations2014	deschGenotypingCirculatingTumor2020	TRUE	FALSE	FALSE	TRUE	TRUE	LOF	24531327	gunawardanaRecurrentSomaticMutations2014
-RANBP2	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-RBM38	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE	TRUE	FALSE	FALSE	FALSE			
-RDH12	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-RHOA	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-S1PR2	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-SCN9A	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-SENP7	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-SETD5	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-SETDB1	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-SIAH2	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-SIN3A	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-SMAD3	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-SMARCA2	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-SMARCA4	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE	FALSE	FALSE	TRUE	FALSE			
-SOCS1	1	16532038	wenigerMutationsTumorSuppressor2006	deschGenotypingCirculatingTumor2020	TRUE	TRUE	TRUE	TRUE	TRUE			
-SPEN	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-STAT3	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-STAT5B	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-STAT6	1	31431735	deschGenotypingCirculatingTumor2020	wienandGenomicAnalysesFlowsorted2019	TRUE	TRUE	TRUE	FALSE	TRUE			
-STRAP	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE	FALSE	TRUE	FALSE	FALSE			
-TAP1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TBC1D15	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-TBL1XR1	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TCF3	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TET3	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TICRR	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-TMSB4X	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TNFAIP3	1	19380639	schmitzTNFAIP3A20Tumor2009	deschGenotypingCirculatingTumor2020	TRUE	TRUE	TRUE	TRUE	TRUE			
-TNFRSF1B	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-TNIP1	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-TP53	1	29650799	tiacciPervasiveMutationsJAKSTAT2018	deschGenotypingCirculatingTumor2020	TRUE	FALSE	TRUE	TRUE	TRUE			
-TRAF3	1	22469134	ottoGeneticLesionsTRAF32012	aligDistinctHodgkinLymphoma2024	FALSE	FALSE	FALSE	TRUE	FALSE			
-TRIP11	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
-UBE2A	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	TRUE	FALSE	TRUE	TRUE	FALSE			
-UBR5	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-UNC5C	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-VPS13B	2	NA	NA		TRUE	FALSE	FALSE	FALSE	FALSE			
-WEE1	2	25488972	reichelFlowSortingExome2015		TRUE	FALSE	FALSE	FALSE	FALSE			
-XPO1	1	27312795	jardinRecurrentMutationsExportin2016	deschGenotypingCirculatingTumor2020	TRUE	TRUE	TRUE	TRUE	TRUE			
-ZCCHC11	2	29650799	tiacciPervasiveMutationsJAKSTAT2018									
-ZFP36L1	2	25488972	reichelFlowSortingExome2015		TRUE	FALSE	FALSE	FALSE	FALSE			
-ZNF217	2	25488972	reichelFlowSortingExome2015		FALSE	FALSE	FALSE	FALSE	FALSE			
+Gene	Tier	earliest_description	citekey	Additional_Support	CHL_De_Leval	MutationEffect	Mutation-PMID	Effect-CiteKey
+ACTB	1	31816062	wienandGenomicAnalysesFlowsorted2019	gomezUltraDeepSequencingReveals2023	TRUE			
+ACTG1	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+ARID1A	1	31431735	deschGenotypingCirculatingTumor2020	wienandGenomicAnalysesFlowsorted2019	TRUE			
+ARIH2	2	25488972	reichelFlowSortingExome2015		FALSE			
+B2M	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE			
+BCL2	2	41615883	aokiMultidimensionalCharacterizationTumorImmune2026		FALSE			
+BCL7A	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE			
+BCOR	2	34957890	giefingLossFunctionMutations2022		FALSE			
+BTG1	1	31431735	deschGenotypingCirculatingTumor2020	gomezUltraDeepSequencingReveals2023	TRUE			
+BTK	2	29340061	mataAnalysisMutationalLandscape2017		FALSE			
+CARD11	1	31431735	deschGenotypingCirculatingTumor2020	fernandezCirculatingTumorDNA2024	FALSE			
+CCND3	1	31431735	deschGenotypingCirculatingTumor2020	mauraMolecularEvolutionClassic2023	FALSE			
+CD70	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+CD74	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+CD83	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
+CDH2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+CDH5	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
+CDKN2A	2	35590205	sobeskyIndepthCellfreeDNA2021		TRUE			
+CHD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+CIITA	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+CISH	1	36723991	mauraMolecularEvolutionClassic2023	aligDistinctHodgkinLymphoma2024	FALSE			
+CREBBP	1	30858359	mataGenomicAnalysesMicrodissected2019	aligDistinctHodgkinLymphoma2024	TRUE			
+CSF2RB	1	25488972	reichelFlowSortingExome2015	mataAnalysisMutationalLandscape2017	FALSE			
+DDX3X	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	TRUE			
+DMD	2	25488972	reichelFlowSortingExome2015		FALSE			
+DNAH12	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE			
+DUSP2	2	31431735	deschGenotypingCirculatingTumor2020		TRUE			
+EBF1	2	25488972	reichelFlowSortingExome2015		TRUE			
+EEF1A1	1	25488972	reichelFlowSortingExome2015	wienandGenomicAnalysesFlowsorted2019	FALSE			
+EGR1	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE			
+EP300	2	29340061	mataAnalysisMutationalLandscape2017		FALSE			
+EZH2	1	35590205	sobeskyIndepthCellfreeDNA2021	mauraMolecularEvolutionClassic2023	FALSE			
+EZR	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+FAS	1	11059754	muschenSomaticMutationsCD952000	sobeskyIndepthCellfreeDNA2021	TRUE			
+FBXO11	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+GNA13	1	25488972	reichelFlowSortingExome2015	tiacciPervasiveMutationsJAKSTAT2018	TRUE			
+GNAI2	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+GPR126	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE			
+GRIN2A	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+HECW2	2	25488972	reichelFlowSortingExome2015		FALSE			
+HELLS	2	25488972	reichelFlowSortingExome2015		FALSE			
+HIST1H1B	1	37910143	gomezUltraDeepSequencingReveals2023	aligDistinctHodgkinLymphoma2024	FALSE			
+HIST1H1E	1	25488972	reichelFlowSortingExome2015	sobeskyIndepthCellfreeDNA2021	FALSE			
+HIST1H2AM	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+HIST1H3B	2	25488972	reichelFlowSortingExome2015		FALSE			
+HIST1H4C	2	25488972	reichelFlowSortingExome2015		FALSE			
+HLA-A	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+HLA-B	2	31816062	wienandGenomicAnalysesFlowsorted2019		TRUE			
+HLA-C	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
+HVCN1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+IGLL5	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+IKBKB	1	31816062	wienandGenomicAnalysesFlowsorted2019	sobeskyIndepthCellfreeDNA2021	FALSE			
+IKZF3	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+IL4R	1	35590205	sobeskyIndepthCellfreeDNA2021	mauraMolecularEvolutionClassic2023	FALSE			
+IRF4	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE			
+IRF8	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+ITGB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+ITPKB	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE			
+JAK2	2	39992429	witteMutationalLandscapeLongitudinal2025		FALSE			
+JMJD1C	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+KLF2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+KMT2C	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+KMT2D	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE			
+LIMD2	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
+LTB	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	TRUE			
+MAL2	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
+MFHAS1	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
+MPDZ	2	25488972	reichelFlowSortingExome2015		FALSE			
+MSL2	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
+MYB	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+MYCN	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+NEK1	2	25488972	reichelFlowSortingExome2015		FALSE			
+NFKB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+NFKBIA	1	10340377	cabannesMutationsIkBaGene1999	emmerichOverexpressionIKappa1999	TRUE			
+NFKBIE	1	27670424	mansouriFrequentNFKBIEDeletions2016	tiacciPervasiveMutationsJAKSTAT2018	TRUE			
+NONO	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
+NOTCH1	2	38473705	santisteban-espejoPathogenicVariantsAssociated2024		FALSE			
+NOTCH2	1	38473705	santisteban-espejoPathogenicVariantsAssociated2024	veltmaatMolecularProfilingCellfree2025	FALSE			
+NSD2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+P2RY8	1	36723991	mauraMolecularEvolutionClassic2023	gomezUltraDeepSequencingReveals2023	TRUE			
+PBRM1	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+PCBP1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+PCDH7	2	37910143	gomezUltraDeepSequencingReveals2023		FALSE			
+PCLO	2	32304999	shiCirculatingTumorDNA2020		TRUE			
+PIM2	2	25488972	reichelFlowSortingExome2015		TRUE			
+PLCE1	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+PTPN1	1	24531327	gunawardanaRecurrentSomaticMutations2014	deschGenotypingCirculatingTumor2020	TRUE	LOF	24531327	gunawardanaRecurrentSomaticMutations2014
+PTPN11	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+PTPN6	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+PTPRD	2	38473705	santisteban-espejoPathogenicVariantsAssociated2024		FALSE			
+RAB19	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
+RANBP2	2	25488972	reichelFlowSortingExome2015		FALSE			
+RBM38	2	31816062	wienandGenomicAnalysesFlowsorted2019		FALSE			
+SALL3	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
+SAMHD1	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+SENP7	2	25488972	reichelFlowSortingExome2015		FALSE			
+SETDB1	2	25488972	reichelFlowSortingExome2015		FALSE			
+SIAH2	2	25488972	reichelFlowSortingExome2015		FALSE			
+SMARCA4	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+SOCS1	1	16532038	wenigerMutationsTumorSuppressor2006	reichelFlowSortingExome2015	TRUE			
+SPEN	2	31431735	deschGenotypingCirculatingTumor2020		TRUE			
+STAT6	1	29340061	mataAnalysisMutationalLandscape2017	spinaCirculatingTumorDNA2018	TRUE			
+TBC1D15	2	25488972	reichelFlowSortingExome2015		FALSE			
+TBL1XR1	1	31431735	deschGenotypingCirculatingTumor2020	aokiMultidimensionalCharacterizationTumorImmune2026	TRUE			
+TCF3	2	35590205	sobeskyIndepthCellfreeDNA2021		TRUE			
+TICRR	2	25488972	reichelFlowSortingExome2015		FALSE			
+TMSB4X	2	36723991	mauraMolecularEvolutionClassic2023		TRUE			
+TNFAIP3	1	19412163	katoFrequentInactivationA202009	schmitzTNFAIP3A20Tumor2009	TRUE			
+TNFRSF14	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+TNIP1	2	29650799	tiacciPervasiveMutationsJAKSTAT2018					
+TNRC6B	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
+TOX	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
+TP53	1	8874383	chenP53MutationsHodgkin1996	maggioTP53GeneMutations2001	TRUE			
+TRAF3	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE			
+TRIP11	2	25488972	reichelFlowSortingExome2015		FALSE			
+UBE2A	1	25488972	reichelFlowSortingExome2015	sobeskyIndepthCellfreeDNA2021	TRUE			
+WEE1	2	25488972	reichelFlowSortingExome2015		TRUE			
+XPO1	1	27312795	jardinRecurrentMutationsExportin2016	tiacciPervasiveMutationsJAKSTAT2018	TRUE			
+ZFP36L1	2	25488972	reichelFlowSortingExome2015		TRUE			
+ZNF217	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE			
