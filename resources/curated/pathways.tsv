@@ -50,24 +50,28 @@ NF-κB signalling	nf-kb-signalling	BCR proximal	5	PRKCB
 NF-κB signalling	nf-kb-signalling	BCR proximal	6	PLCG2			
 NF-κB signalling	nf-kb-signalling	BCR inhibitory	7	PTPN6			SHP-1; also negatively regulates JAK-STAT signalling
 NF-κB signalling	nf-kb-signalling	BCR inhibitory	8	CD22			Inhibitory co-receptor; recruits SHP-1 (PTPN6) to dampen BCR signalling
-NF-κB signalling	nf-kb-signalling	CBM complex	9	CARD11			
-NF-κB signalling	nf-kb-signalling	CBM complex	10	BCL10			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	11	MYD88			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	12	TLR2			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	13	TRAF6			E3 ligase shared by the TLR and CBM branches
-NF-κB signalling	nf-kb-signalling	IKK	14	IKBKB			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	15	TNFAIP3			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	16	NFKBIA			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	17	NFKBIE			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	18	TNIP1			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	TNIP2			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	20	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
-NF-κB signalling	nf-kb-signalling	Non-canonical	21	TRAF3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	22	BIRC3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	23	MAP3K14			
-NF-κB signalling	nf-kb-signalling	Non-canonical	24	NFKB2			
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	25	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	26	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
+NF-κB signalling	nf-kb-signalling	BCR inhibitory	9	FCGR2B			Inhibitory Fc receptor; copy number gain and rearrangement driver (FL, DLBCL)
+NF-κB signalling	nf-kb-signalling	BCR turnover	10	KLHL6	merirantaDisruptionKLHL6Fuels2024	38630892	CUL3 adaptor that targets CD79A/CD79B for degradation (BTB-domain mutants raise surface BCR; Kelch-domain mutants have the opposite effect); also degrades roquin2, which otherwise speeds TNFAIP3 mRNA decay (Choi 2018)
+NF-κB signalling	nf-kb-signalling	BCR turnover	11	KLHL14	choiRegulationCellReceptordependent2020	32127472	CUL3 adaptor that promotes turnover of immature BCR subunits in the ER; loss favours MYD88-TLR9-BCR supercomplex assembly
+NF-κB signalling	nf-kb-signalling	CBM complex	12	CARD11			
+NF-κB signalling	nf-kb-signalling	CBM complex	13	BCL10			
+NF-κB signalling	nf-kb-signalling	CBM complex	14	MALT1			Rearrangement driver (BIRC3-MALT1 fusion, MZL)
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	15	MYD88			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	16	TLR2			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	17	TRAF6			E3 ligase shared by the TLR and CBM branches
+NF-κB signalling	nf-kb-signalling	IKK	18	IKBKB			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	TNFAIP3			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	20	NFKBIA			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	21	NFKBIE			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	22	TNIP1			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	23	TNIP2			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	24	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
+NF-κB signalling	nf-kb-signalling	Non-canonical	25	TRAF3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	26	BIRC3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	27	MAP3K14			
+NF-κB signalling	nf-kb-signalling	Non-canonical	28	NFKB2			
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	29	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	30	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	1	IL4R			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	2	IL13RA1			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	3	CSF2RB			
@@ -94,3 +98,102 @@ PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	9	ATP6V1B2			V-ATPa
 TCF3-ID3	tcf3-id3	TCF3 activity	1	TCF3			E-protein transcription factor; also augments tonic BCR signalling to PI3K
 TCF3-ID3	tcf3-id3	TCF3 activity	2	ID3			Inhibitor of DNA binding; sequesters TCF3
 TCF3-ID3	tcf3-id3	TCF3 targets	3	CCND3	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target; also acts in the cell cycle
+Gα13 signalling	galpha13-signalling	Gα13-coupled receptors	1	S1PR2			
+Gα13 signalling	galpha13-signalling	Gα13-coupled receptors	2	P2RY8			
+Gα13 signalling	galpha13-signalling	Gα13 and effectors	3	GNA13			
+Gα13 signalling	galpha13-signalling	Gα13 and effectors	4	ARHGEF1			RhoGEF (p115-RhoGEF) activated by Gα13
+Gα13 signalling	galpha13-signalling	Gα13 and effectors	5	RHOA			
+Gα13 signalling	galpha13-signalling	Gα13 and effectors	6	ROCK1			RHOA effector kinase
+Gα13 signalling	galpha13-signalling	Gαi-coupled migration	7	GNAI2			Opposing arm: Gαi couples chemokine and egress receptors
+Gα13 signalling	galpha13-signalling	Gαi-coupled migration	8	CXCR4			
+Gα13 signalling	galpha13-signalling	Gαi-coupled migration	9	CXCR5			
+Gα13 signalling	galpha13-signalling	Gαi-coupled migration	10	S1PR1			Egress receptor
+Gα13 signalling	galpha13-signalling	Gαi-coupled migration	11	KLF2			Transcription factor driving S1PR1 expression
+Immune evasion	immune-evasion	MHC-I presentation	1	B2M			
+Immune evasion	immune-evasion	MHC-I presentation	2	HLA-A			
+Immune evasion	immune-evasion	MHC-I presentation	3	HLA-B			
+Immune evasion	immune-evasion	MHC-I presentation	4	HLA-C			
+Immune evasion	immune-evasion	MHC-I presentation	5	TAP1			
+Immune evasion	immune-evasion	MHC-I presentation	6	ERAP1			
+Immune evasion	immune-evasion	MHC-I presentation	7	ERAP2			
+Immune evasion	immune-evasion	MHC-II presentation	8	CIITA			
+Immune evasion	immune-evasion	MHC-II presentation	9	HLA-DMA			
+Immune evasion	immune-evasion	MHC-II presentation	10	HLA-DMB			
+Immune evasion	immune-evasion	MHC-II presentation	11	HLA-DQB1			
+Immune evasion	immune-evasion	MHC-II presentation	12	CD83			Stabilises surface MHC-II by blocking MARCH1-mediated ubiquitination
+Immune evasion	immune-evasion	MHC-II presentation	13	CTSS			Cathepsin S; processes the invariant chain for MHC-II loading
+Immune evasion	immune-evasion	T/NK recognition	14	CD58			
+Immune evasion	immune-evasion	T/NK recognition	15	CD70			
+Immune evasion	immune-evasion	T/NK recognition	16	TNFRSF14			HVEM; ligand for BTLA
+Immune evasion	immune-evasion	Checkpoint ligands	17	CD274			Copy number and rearrangement driver (9p24.1)
+Immune evasion	immune-evasion	Checkpoint ligands	18	PDCD1LG2			Copy number and rearrangement driver (9p24.1); not on the gene lists
+Immune evasion	immune-evasion	Death receptor	19	FAS			
+NOTCH signalling	notch-signalling	Receptors	1	NOTCH1			
+NOTCH signalling	notch-signalling	Receptors	2	NOTCH2			
+NOTCH signalling	notch-signalling	Receptors	3	NOTCH4			
+NOTCH signalling	notch-signalling	Negative regulators	4	SPEN			
+NOTCH signalling	notch-signalling	Negative regulators	5	FBXW7			Degrades the NOTCH intracellular domain
+NOTCH signalling	notch-signalling	Targets	6	DTX1			aSHM target
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	p53 axis	1	TP53			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	p53 axis	2	USP7			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	DNA damage and telomeres	3	ATM			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	DNA damage and telomeres	4	ATR			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	DNA damage and telomeres	5	POT1			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	6	CDKN2A			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	7	CDKN2C			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	8	CDKN1B			Copy number driver (loss); not on the gene lists
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	9	RB1			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	10	CCND1			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	11	CCND3			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	12	CDK4			Copy number driver (gain, MCL); not on the gene lists
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	13	BMI1			Copy number driver (gain, MCL); represses CDKN2A; not on the gene lists
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	14	E2F2			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	Apoptosis	15	BCL2			
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	Apoptosis	16	MCL1			
+B-cell transcription factors	b-cell-transcription-factors	GC programme	1	BCL6			
+B-cell transcription factors	b-cell-transcription-factors	GC programme	2	MEF2B			
+B-cell transcription factors	b-cell-transcription-factors	GC programme	3	IRF8			
+B-cell transcription factors	b-cell-transcription-factors	GC programme	4	BACH2			
+B-cell transcription factors	b-cell-transcription-factors	Plasma-cell differentiation	5	IRF4			
+B-cell transcription factors	b-cell-transcription-factors	Plasma-cell differentiation	6	PRDM1			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	7	PAX5			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	8	EBF1			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	9	POU2AF1			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	10	POU2F2			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	11	SPIB			Copy number driver (gain); not on the gene lists
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	12	ETS1			
+B-cell transcription factors	b-cell-transcription-factors	B-cell identity	13	IKZF3			
+B-cell transcription factors	b-cell-transcription-factors	Other	14	FOXP1			
+B-cell transcription factors	b-cell-transcription-factors	Other	15	TCF4			Copy number driver (gain); not on the gene lists
+B-cell transcription factors	b-cell-transcription-factors	Other	16	ETV6			
+B-cell transcription factors	b-cell-transcription-factors	Other	17	ZEB2			
+B-cell transcription factors	b-cell-transcription-factors	Other	18	TOX			
+B-cell transcription factors	b-cell-transcription-factors	Other	19	LCOR			Ligand-dependent corepressor
+RNA processing and translation	rna-processing-translation	Splicing	1	SF3B1			
+RNA processing and translation	rna-processing-translation	Splicing	2	HNRNPH1			
+RNA processing and translation	rna-processing-translation	Splicing	3	HNRNPU			
+RNA processing and translation	rna-processing-translation	Splicing	4	PCBP1			Poly(C)-binding protein; also regulates mRNA stability and translation
+RNA processing and translation	rna-processing-translation	Translation	5	DDX3X			
+RNA processing and translation	rna-processing-translation	Translation	6	EIF4A1			
+RNA processing and translation	rna-processing-translation	Translation	7	EIF2AK3			PERK; eIF2α kinase of the integrated stress response
+RNA processing and translation	rna-processing-translation	Nuclear export	8	XPO1			
+RNA processing and translation	rna-processing-translation	mRNA decay	9	ZFP36L1			
+RNA processing and translation	rna-processing-translation	mRNA decay	10	BTG1	rouaultInteractionBTG1P53regulated1998	9712883	CCR4-NOT deadenylase cofactor
+RNA processing and translation	rna-processing-translation	mRNA decay	11	BTG2	rouaultInteractionBTG1P53regulated1998	9712883	CCR4-NOT deadenylase cofactor; no functional study of lymphoma BTG2 mutations
+RNA processing and translation	rna-processing-translation	mRNA decay	12	CNOT2			Core CCR4-NOT deadenylase subunit, through which BTG1/BTG2 act
+RNA processing and translation	rna-processing-translation	mRNA decay	13	HNRNPD			AUF1; AU-rich element mRNA decay
+RNA processing and translation	rna-processing-translation	mRNA decay	14	ZC3H12A			Regnase-1; RNase that degrades inflammatory mRNAs (also in NF-κB)
+MYC network	myc-network	MYC	1	MYC			
+MYC network	myc-network	MYC antagonists	2	MGA			
+MYC network	myc-network	MYC antagonists	3	TFAP4			
+MYC network	myc-network	MYC regulators	4	BTG1	mlynarczykBTG1MutationYields2023	36656933	Binds MYC mRNA and restrains its translation; Q36H loses binding (partially dominant-negative), speeding MYC induction
+MYC network	myc-network	MYC targets	5	MIR17HG			Copy number driver (gain); miR-17~92 represses BIM and PTEN; not on the gene lists
+RAS/MAPK signalling	ras-mapk-signalling	RAS	1	KRAS			
+RAS/MAPK signalling	ras-mapk-signalling	RAS	2	NRAS			
+RAS/MAPK signalling	ras-mapk-signalling	RAS	3	HRAS			
+RAS/MAPK signalling	ras-mapk-signalling	RAF/MEK	4	BRAF			
+RAS/MAPK signalling	ras-mapk-signalling	RAF/MEK	5	RAF1			
+RAS/MAPK signalling	ras-mapk-signalling	RAF/MEK	6	MAP2K1			
+RAS/MAPK signalling	ras-mapk-signalling	Regulators	7	NF1			
+RAS/MAPK signalling	ras-mapk-signalling	Regulators	8	PTPN11			SHP2; positive regulator of RAS activation
+RAS/MAPK signalling	ras-mapk-signalling	Regulators	9	DUSP2			ERK phosphatase; aSHM target
