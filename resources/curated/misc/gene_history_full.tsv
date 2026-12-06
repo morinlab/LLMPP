@@ -106,7 +106,7 @@ BCL11A	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
 BCL2	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 BCL2	1992	tanakaFrequentIncidenceSomatic1992	DLBCL	1
 BCL2	2011	morinFrequentMutationHistonemodifying2011	FL	1
-BCL2	2026	aokiMultidimensionalCharacterizationTumorImmune2026	cHL	2
+BCL2	2026	aokiMultidimensionalCharacterizationTumor2026	cHL	2
 BCL2L10	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 BCL6	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 BCL6	2023	drevalGeneticSubdivisionsFollicular2023	FL	1
@@ -659,7 +659,7 @@ ITPR3	2012	loveGeneticLandscapeMutations2012	BL	3
 JAG1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 JAK1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 JAK1	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
-JAK2	2025	witteMutationalLandscapeLongitudinal2025	cHL	2
+JAK2	2025	witteMutationalLandscapeIts2025	cHL	2
 JAK3	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 JAKMIP2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 JMJD1C	2021	sobeskyIndepthCellfreeDNA2021	cHL	2
@@ -1253,7 +1253,7 @@ TP53	2013	beaLandscapeSomaticMutations2013	MCL	1
 TP53	2012	rossiCodingGenomeSplenic2012	MZL	1
 TP53	2004	wildaInactivationARFMDM2p53Pathway2004	BL	1
 TP53	2016	mansouriFrequentNFKBIEDeletions2016	PMBL	1
-TP53	1996	chenP53MutationsHodgkin1996	cHL	1
+TP53	1996	chenP53MutationsHodgkins1996	cHL	1
 TPP1	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 TPR	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 TPRKB	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3

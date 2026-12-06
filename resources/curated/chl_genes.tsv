@@ -4,7 +4,7 @@ ACTG1	2	31431735	deschGenotypingCirculatingTumor2020		FALSE
 ARID1A	1	31431735	deschGenotypingCirculatingTumor2020	wienandGenomicAnalysesFlowsorted2019	TRUE			
 ARIH2	2	25488972	reichelFlowSortingExome2015		FALSE			
 B2M	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE			
-BCL2	2	41615883	aokiMultidimensionalCharacterizationTumorImmune2026		FALSE			
+BCL2	2	41615883	aokiMultidimensionalCharacterizationTumor2026		FALSE			
 BCL7A	1	25488972	reichelFlowSortingExome2015	gomezUltraDeepSequencingReveals2023	FALSE			
 BCOR	2	34957890	giefingLossFunctionMutations2022		FALSE			
 BTG1	1	31431735	deschGenotypingCirculatingTumor2020	gomezUltraDeepSequencingReveals2023	TRUE			
@@ -57,7 +57,7 @@ IRF4	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2
 IRF8	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
 ITGB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
 ITPKB	1	25488972	reichelFlowSortingExome2015	spinaCirculatingTumorDNA2018	TRUE			
-JAK2	2	39992429	witteMutationalLandscapeLongitudinal2025		FALSE			
+JAK2	2	39992429	witteMutationalLandscapeIts2025		FALSE			
 JMJD1C	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 KLF2	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
 KMT2C	2	31431735	deschGenotypingCirculatingTumor2020		FALSE			
@@ -72,7 +72,7 @@ MYB	2	31431735	deschGenotypingCirculatingTumor2020		FALSE
 MYCN	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 NEK1	2	25488972	reichelFlowSortingExome2015		FALSE			
 NFKB2	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
-NFKBIA	1	10340377	cabannesMutationsIkBaGene1999	emmerichOverexpressionIKappa1999	TRUE			
+NFKBIA	1	10340377	cabannesMutationsIkBaGene1999	emmerichOverexpressionKappaAlpha1999	TRUE			
 NFKBIE	1	27670424	mansouriFrequentNFKBIEDeletions2016	tiacciPervasiveMutationsJAKSTAT2018	TRUE			
 NONO	2	36723991	mauraMolecularEvolutionClassic2023		FALSE			
 NOTCH1	2	38473705	santisteban-espejoPathogenicVariantsAssociated2024		FALSE			
@@ -102,7 +102,7 @@ SOCS1	1	16532038	wenigerMutationsTumorSuppressor2006	reichelFlowSortingExome2015
 SPEN	2	31431735	deschGenotypingCirculatingTumor2020		TRUE			
 STAT6	1	29340061	mataAnalysisMutationalLandscape2017	spinaCirculatingTumorDNA2018	TRUE			
 TBC1D15	2	25488972	reichelFlowSortingExome2015		FALSE			
-TBL1XR1	1	31431735	deschGenotypingCirculatingTumor2020	aokiMultidimensionalCharacterizationTumorImmune2026	TRUE			
+TBL1XR1	1	31431735	deschGenotypingCirculatingTumor2020	aokiMultidimensionalCharacterizationTumor2026	TRUE			
 TCF3	2	35590205	sobeskyIndepthCellfreeDNA2021		TRUE			
 TICRR	2	25488972	reichelFlowSortingExome2015		FALSE			
 TMSB4X	2	36723991	mauraMolecularEvolutionClassic2023		TRUE			
@@ -111,7 +111,7 @@ TNFRSF14	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE
 TNIP1	2	29650799	tiacciPervasiveMutationsJAKSTAT2018					
 TNRC6B	2	35590205	sobeskyIndepthCellfreeDNA2021		FALSE			
 TOX	2	38081297	aligDistinctHodgkinLymphoma2024		FALSE			
-TP53	1	8874383	chenP53MutationsHodgkin1996	maggioTP53GeneMutations2001	TRUE			
+TP53	1	8874383	chenP53MutationsHodgkins1996	maggioTP53GeneMutations2001	TRUE			
 TRAF3	1	31431735	deschGenotypingCirculatingTumor2020	aligDistinctHodgkinLymphoma2024	FALSE			
 TRIP11	2	25488972	reichelFlowSortingExome2015		FALSE			
 UBE2A	1	25488972	reichelFlowSortingExome2015	sobeskyIndepthCellfreeDNA2021	TRUE			
