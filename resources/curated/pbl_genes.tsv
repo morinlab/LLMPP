@@ -1,0 +1,33 @@
+Gene	Tier	earliest_description	citekey	Additional_Support	MutationEffect	Mutation-PMID	Effect-CiteKey
+ATM	1	34465776	frontzekMolecularFunctionalProfiling2021	witteIntegrativeGenomicTranscriptomic2022			
+BRAF	1	32273478	garcia-reyeroGeneticLesionsMYC2021	liuGenomicCharacterizationHIVassociated2020			
+EP300	1	32273478	garcia-reyeroGeneticLesionsMYC2021	ramis-zaldivarMAPKJAKSTATPathways2021			
+KMT2A	1	33297669	leeman-neillPhenogenomicHeterogeneityPosttransplant2022	frontzekMolecularFunctionalProfiling2021			
+KMT2D	1	33297669	leeman-neillPhenogenomicHeterogeneityPosttransplant2022	frontzekMolecularFunctionalProfiling2021			
+KRAS	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+MAP2K1	1	33225311	liuGenomicCharacterizationHIVassociated2020	ramis-zaldivarMAPKJAKSTATPathways2021			
+NOTCH1	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+NRAS	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+SPEN	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+STAT3	1	32273478	garcia-reyeroGeneticLesionsMYC2021	liuGenomicCharacterizationHIVassociated2020			
+TET2	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+TP53	1	33225311	liuGenomicCharacterizationHIVassociated2020	leeman-neillPhenogenomicHeterogeneityPosttransplant2022			
+CARD11	2	33951889	ramis-zaldivarMAPKJAKSTATPathways2021				
+DTX1	2	34465776	frontzekMolecularFunctionalProfiling2021				
+FAS	2	33297669	leeman-neillPhenogenomicHeterogeneityPosttransplant2022				
+HIST1H1E	2	34714908	witteIntegrativeGenomicTranscriptomic2022				
+HRAS	2	34465776	frontzekMolecularFunctionalProfiling2021				
+IRS4	2	34714908	witteIntegrativeGenomicTranscriptomic2022				
+JAK1	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+JAK2	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+KLHL6	2	34465776	frontzekMolecularFunctionalProfiling2021				
+KMT2C	2	33297669	leeman-neillPhenogenomicHeterogeneityPosttransplant2022				
+MYC	2	32273478	garcia-reyeroGeneticLesionsMYC2021				
+NCOR2	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+NOTCH4	2	34465776	frontzekMolecularFunctionalProfiling2021				
+NPHP4	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+PIM1	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+SGK1	2	32273478	garcia-reyeroGeneticLesionsMYC2021				
+SOCS1	2	33225311	liuGenomicCharacterizationHIVassociated2020				
+SOCS3	2	34465776	frontzekMolecularFunctionalProfiling2021				
+STAT6	2	33297669	leeman-neillPhenogenomicHeterogeneityPosttransplant2022				
