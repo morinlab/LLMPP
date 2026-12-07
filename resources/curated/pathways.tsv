@@ -42,36 +42,28 @@ Nucleosome remodeling	nucleosome-remodeling	CHD remodellers	11	CHD2
 Nucleosome remodeling	nucleosome-remodeling	ISWI	12	SMARCA1			
 Nucleosome remodeling	nucleosome-remodeling	INO80	13	INO80			
 Nucleosome remodeling	nucleosome-remodeling	Other SNF2-family remodellers	14	HELLS			
-NF-κB signalling	nf-kb-signalling	BCR proximal	1	CD79B			
-NF-κB signalling	nf-kb-signalling	BCR proximal	2	CD79A			
-NF-κB signalling	nf-kb-signalling	BCR proximal	3	LYN			Also a negative regulator of BCR signalling
-NF-κB signalling	nf-kb-signalling	BCR proximal	4	BTK			Kinase-domain mutations arise mainly as ibrutinib resistance in CLL
-NF-κB signalling	nf-kb-signalling	BCR proximal	5	PRKCB			
-NF-κB signalling	nf-kb-signalling	BCR proximal	6	PLCG2			
-NF-κB signalling	nf-kb-signalling	BCR inhibitory	7	PTPN6			SHP-1; also negatively regulates JAK-STAT signalling
-NF-κB signalling	nf-kb-signalling	BCR inhibitory	8	CD22			Inhibitory co-receptor; recruits SHP-1 (PTPN6) to dampen BCR signalling
-NF-κB signalling	nf-kb-signalling	BCR inhibitory	9	FCGR2B			Inhibitory Fc receptor; copy number gain and rearrangement driver (FL, DLBCL)
-NF-κB signalling	nf-kb-signalling	BCR turnover	10	KLHL6	merirantaDisruptionKLHL6Fuels2024	38630892	CUL3 adaptor that targets CD79A/CD79B for degradation (BTB-domain mutants raise surface BCR; Kelch-domain mutants have the opposite effect); also degrades roquin2, which otherwise speeds TNFAIP3 mRNA decay (Choi 2018)
-NF-κB signalling	nf-kb-signalling	BCR turnover	11	KLHL14	choiRegulationCellReceptordependent2020	32127472	CUL3 adaptor that promotes turnover of immature BCR subunits in the ER; loss favours MYD88-TLR9-BCR supercomplex assembly
-NF-κB signalling	nf-kb-signalling	CBM complex	12	CARD11			
-NF-κB signalling	nf-kb-signalling	CBM complex	13	BCL10			
-NF-κB signalling	nf-kb-signalling	CBM complex	14	MALT1			Rearrangement driver (BIRC3-MALT1 fusion, MZL)
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	15	MYD88			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	16	TLR2			
-NF-κB signalling	nf-kb-signalling	TLR/MYD88	17	TRAF6			E3 ligase shared by the TLR and CBM branches
-NF-κB signalling	nf-kb-signalling	IKK	18	IKBKB			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	19	TNFAIP3			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	20	NFKBIA			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	21	NFKBIE			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	22	TNIP1			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	23	TNIP2			
-NF-κB signalling	nf-kb-signalling	Canonical negative regulators	24	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
-NF-κB signalling	nf-kb-signalling	Non-canonical	25	TRAF3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	26	BIRC3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	27	MAP3K14			
-NF-κB signalling	nf-kb-signalling	Non-canonical	28	NFKB2			
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	29	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	30	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
+NF-κB signalling	nf-kb-signalling	CBM complex	1	CARD11			
+NF-κB signalling	nf-kb-signalling	CBM complex	2	BCL10			
+NF-κB signalling	nf-kb-signalling	CBM complex	3	MALT1			Rearrangement driver (BIRC3-MALT1 fusion, MZL)
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	4	MYD88			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	5	TLR2			
+NF-κB signalling	nf-kb-signalling	TLR/MYD88	6	TRAF6			E3 ligase shared by the TLR and CBM branches
+NF-κB signalling	nf-kb-signalling	IKK	7	IKBKB			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	8	TNFAIP3			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	9	NFKBIA			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	10	NFKBIE			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	11	TNIP1			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	12	TNIP2			
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	13	ZC3H12A			Regnase-1, a MALT1 substrate that degrades inflammatory mRNAs
+NF-κB signalling	nf-kb-signalling	Canonical negative regulators	14	KLHL6	choiLossKLHL6Promotes2018	29695787	Degrades roquin2 (RC3H2), which otherwise speeds TNFAIP3 mRNA decay; also targets CD79A/CD79B (BCR signalling)
+NF-κB signalling	nf-kb-signalling	Roquin mRNA decay	15	RC3H1	murakawaRC3H1PosttranscriptionallyRegulates2015	26170170	Roquin-1: binds 3' UTR stem-loops and recruits CCR4-NOT; targets include TNFAIP3 and NFKBIZ; cleaved by MALT1
+NF-κB signalling	nf-kb-signalling	Roquin mRNA decay	16	RC3H2	choiLossKLHL6Promotes2018	29695787	Roquin-2: KLHL6 substrate (roquin-1 is not); redundant with roquin-1 for many targets; cleaved by MALT1
+NF-κB signalling	nf-kb-signalling	Non-canonical	17	TRAF3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	18	BIRC3			
+NF-κB signalling	nf-kb-signalling	Non-canonical	19	MAP3K14			
+NF-κB signalling	nf-kb-signalling	Non-canonical	20	NFKB2			
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	21	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	22	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	1	IL4R			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	2	IL13RA1			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	3	CSF2RB			
@@ -218,7 +210,7 @@ BCR signalling	bcr-signalling	BCR complex	1	CD79A
 BCR signalling	bcr-signalling	BCR complex	2	CD79B			
 BCR signalling	bcr-signalling	Proximal kinases	3	LYN			Also phosphorylates inhibitory co-receptor ITIMs (CD22, FCGR2B)
 BCR signalling	bcr-signalling	Proximal kinases	4	SYK			Signalling hub; not on a curated list at tier 1-2
-BCR signalling	bcr-signalling	Proximal kinases	5	BTK			
+BCR signalling	bcr-signalling	Proximal kinases	5	BTK			Kinase-domain mutations arise mainly as ibrutinib resistance in CLL
 BCR signalling	bcr-signalling	Effectors	6	PLCG2			
 BCR signalling	bcr-signalling	Effectors	7	PRKCB			
 BCR signalling	bcr-signalling	PI3K arm	8	PIK3CD			
@@ -226,9 +218,11 @@ BCR signalling	bcr-signalling	PI3K arm	9	PIK3R1			Regulatory subunit: stabilises
 BCR signalling	bcr-signalling	PI3K arm	10	TCL1A			AKT co-activator
 BCR signalling	bcr-signalling	PI3K arm	11	AKT1			Output of the PI3K arm; not on a curated list
 BCR signalling	bcr-signalling	Positive modulators	12	HVCN1			
-BCR signalling	bcr-signalling	Negative regulators	13	CD22			
-BCR signalling	bcr-signalling	Negative regulators	14	FCGR2B			
-BCR signalling	bcr-signalling	Negative regulators	15	PTPN6			
+BCR signalling	bcr-signalling	Negative regulators	13	CD22			Inhibitory co-receptor; recruits SHP-1 (PTPN6) to dampen BCR signalling
+BCR signalling	bcr-signalling	Negative regulators	14	FCGR2B			Inhibitory Fc receptor; copy number gain and rearrangement driver (FL, DLBCL)
+BCR signalling	bcr-signalling	Negative regulators	15	PTPN6			SHP-1; also negatively regulates JAK-STAT signalling
 BCR signalling	bcr-signalling	Negative regulators	16	ITPKB			
 BCR signalling	bcr-signalling	Negative regulators	17	GRB2			
 BCR signalling	bcr-signalling	Negative regulators	18	TMEM30A			Flippase subunit; its loss raises BCR mobility and signalling
+BCR signalling	bcr-signalling	BCR turnover	19	KLHL6	merirantaDisruptionKLHL6Fuels2024	38630892	CUL3 adaptor that targets CD79A/CD79B for degradation (BTB-domain mutants raise surface BCR; Kelch-domain mutants have the opposite effect); also degrades roquin2 (see NF-κB signalling)
+BCR signalling	bcr-signalling	BCR turnover	20	KLHL14	choiRegulationCellReceptordependent2020	32127472	CUL3 adaptor that promotes turnover of immature BCR subunits in the ER; loss favours MYD88-TLR9-BCR supercomplex assembly
