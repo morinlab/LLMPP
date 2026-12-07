@@ -411,6 +411,7 @@ Only published literature counts, never GAMBL's own calls.
 | `module` | The gene's complex or activity within the pathway, e.g. `H3K27 methylation (PRC2)`. Modules are drawn in order of first appearance. |
 | `position` | Order of the gene within the pathway. |
 | `gene` | Symbol as used in the gene lists. |
+| `protein` | Optional: the protein's common name where it differs from the symbol (e.g. `p50` for NFKB1, `A20` for TNFAIP3), shown beside the symbol in pathway figures. The same in every row of a gene. |
 | `citekey`, `pmid` | Optional: a study establishing the gene's function in the module, where it isn't textbook biochemistry. |
 | `notes` | Caveats, e.g. a gene with a second activity. |
 
