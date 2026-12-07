@@ -82,7 +82,7 @@ MYC	1	TRUE	NA		pasqualucciHypermutationMultipleProtooncogenes2001	11460166	GOF	3
 MYD88	1	FALSE	NA		ngoOncogenicallyActiveMYD882011	21179087	GOF	21179087	ngoOncogenicallyActiveMYD882011	TRUE	
 NFKBIA	1	FALSE	NA		thomasMutationalAnalysisIkappaBalpha2004	15198731	LOF	10637284	jungnickelClonalDeleteriousMutations2000	TRUE	
 NFKBIE	1	FALSE	NA		mansouriFunctionalLossIkBe2015	25987724	LOF	25987724	mansouriFunctionalLossIkBe2015	FALSE	
-NFKBIZ	1	TRUE	NA		morinGeneticLandscapesRelapsed2016	26647218	GOF	302754900	arthurGenomewideDiscoverySomatic2018	FALSE	
+NFKBIZ	1	TRUE	NA		morinGeneticLandscapesRelapsed2016	26647218	GOF	30275490	arthurGenomewideDiscoverySomatic2018	FALSE	
 NOL9	1	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	
 NOTCH1	1	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550	GOF	29045844	ryanCellRegulomeLinks2017	TRUE	
 NOTCH2	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	GOF	19445024	leeGainoffunctionMutationsCopy2009	TRUE	
