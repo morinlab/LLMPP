@@ -97,7 +97,24 @@ PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	8	ATP6AP1			V-ATPas
 PI3K/mTOR signalling	pi3k-mtor-signalling	Amino-acid sensing	9	ATP6V1B2			V-ATPase V1 subunit; hotspot mutations are hypomorphic yet keep mTOR active
 TCF3-ID3	tcf3-id3	TCF3 activity	1	TCF3			E-protein transcription factor; also augments tonic BCR signalling to PI3K
 TCF3-ID3	tcf3-id3	TCF3 activity	2	ID3			Inhibitor of DNA binding; sequesters TCF3
-TCF3-ID3	tcf3-id3	TCF3 targets	3	CCND3	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target; also acts in the cell cycle
+TCF3-ID3	tcf3-id3	TCF3 targets	3	BMP7	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	4	CCND3	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv); also acts in the cell cycle
+TCF3-ID3	tcf3-id3	TCF3 targets	5	CXCR4	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	6	KLHL6	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	7	POU2AF1	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	8	PRDM1	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	9	CBFA2T3	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	10	CDC42BPB	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	11	DNMT3B	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	12	E2F2	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	13	KANK2	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	14	MYBPC2	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	15	EWSR1	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	16	KLF2	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	17	KLHL14	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	18	PTPN6	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	19	PIK3CD	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
+TCF3-ID3	tcf3-id3	TCF3 targets	20	SAMHD1	schmitzBurkittLymphomaPathogenesis2012	22885699	Direct TCF3 target in BL (see pathway_edges.tsv)
 Gα13 signalling	galpha13-signalling	Gα13-coupled receptors	1	S1PR2			
 Gα13 signalling	galpha13-signalling	Gα13-coupled receptors	2	P2RY8			
 Gα13 signalling	galpha13-signalling	Gα13 and effectors	3	GNA13			

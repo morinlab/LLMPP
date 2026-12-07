@@ -419,6 +419,22 @@ Rules:
 - **Only genes on a curated list at tier 1 or 2** (any entity), or curated copy-number or rearrangement drivers, are added. Add others when they are promoted.
 - **Roles (loss or gain of function) aren't recorded here.** They come from the curated mutation effect and the driver tables.
 
+### Pathway edges
+
+[`pathway_edges.tsv`](pathway_edges.tsv) records directed relationships between members of a pathway, for drawing pathway maps. One row per relationship; a gene pair can have several rows (e.g. a feedback loop, or two mechanisms). Pathways can have members without any edges.
+
+| Column | Meaning |
+|:--|:--|
+| `edge_id` | Stable identifier, `<slug>_e<n>`, for later tables that refer to edges. |
+| `pathway` | Pathway name, as in `pathways.tsv`. |
+| `source`, `target` | Gene symbols, both members of the pathway in `pathways.tsv`. |
+| `effect` | What the source does to the target: `activates`, `inhibits`, or `binds` (interaction with no known sign). |
+| `mechanism` | How: e.g. `transcriptional`, `sequestration`, `phosphorylation`, `ubiquitination`. |
+| `context_entities` | Entities in which the relationship was shown (e.g. `BL`); empty if general. Provenance only: it does not restrict where genes are counted. |
+| `evidence` | Kind of evidence: e.g. `cell line`, `primary tumour`, `mouse`, `biochemistry`. |
+| `citekey`, `pmid` | The study establishing the relationship. |
+| `notes` | Details, and mutations shown to change the edge, written as `Abolished by: ...; escaped by: ...; enhanced by: ...`. |
+
 ## How to contribute
 
 These lists may be incomplete and may contain errors. If you believe a gene is missing, is mis-attributed, etc please let us know. _Contributors willing to help fill in missing data (genes, citations, hot spots) are encouraged to submit a GitHub issue._ 
