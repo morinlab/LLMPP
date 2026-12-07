@@ -214,3 +214,21 @@ RAS/MAPK signalling	ras-mapk-signalling	RAF/MEK	6	MAP2K1
 RAS/MAPK signalling	ras-mapk-signalling	Regulators	7	NF1			
 RAS/MAPK signalling	ras-mapk-signalling	Regulators	8	PTPN11			SHP2; positive regulator of RAS activation
 RAS/MAPK signalling	ras-mapk-signalling	Regulators	9	DUSP2			ERK phosphatase; aSHM target
+BCR signalling	bcr-signalling	BCR complex	1	CD79A			
+BCR signalling	bcr-signalling	BCR complex	2	CD79B			
+BCR signalling	bcr-signalling	Proximal kinases	3	LYN			Also phosphorylates inhibitory co-receptor ITIMs (CD22, FCGR2B)
+BCR signalling	bcr-signalling	Proximal kinases	4	SYK			Signalling hub; not on a curated list at tier 1-2
+BCR signalling	bcr-signalling	Proximal kinases	5	BTK			
+BCR signalling	bcr-signalling	Effectors	6	PLCG2			
+BCR signalling	bcr-signalling	Effectors	7	PRKCB			
+BCR signalling	bcr-signalling	PI3K arm	8	PIK3CD			
+BCR signalling	bcr-signalling	PI3K arm	9	PIK3R1			Regulatory subunit: stabilises and restrains p110
+BCR signalling	bcr-signalling	PI3K arm	10	TCL1A			AKT co-activator
+BCR signalling	bcr-signalling	PI3K arm	11	AKT1			Output of the PI3K arm; not on a curated list
+BCR signalling	bcr-signalling	Positive modulators	12	HVCN1			
+BCR signalling	bcr-signalling	Negative regulators	13	CD22			
+BCR signalling	bcr-signalling	Negative regulators	14	FCGR2B			
+BCR signalling	bcr-signalling	Negative regulators	15	PTPN6			
+BCR signalling	bcr-signalling	Negative regulators	16	ITPKB			
+BCR signalling	bcr-signalling	Negative regulators	17	GRB2			
+BCR signalling	bcr-signalling	Negative regulators	18	TMEM30A			Flippase subunit; its loss raises BCR mobility and signalling

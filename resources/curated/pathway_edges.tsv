@@ -18,3 +18,24 @@ tcf3-id3_e16	TCF3-ID3	TCF3	KLHL14	inhibits	transcriptional	BL	cell line	schmitzB
 tcf3-id3_e17	TCF3-ID3	TCF3	PTPN6	inhibits	transcriptional	BL	cell line	schmitzBurkittLymphomaPathogenesis2012	22885699	TCF3-bound (Supp. Table 5); increased on TCF3 knockdown or ID3 re-expression (Supp. Fig. 6a)
 tcf3-id3_e18	TCF3-ID3	TCF3	PIK3CD	inhibits	transcriptional	BL	cell line	schmitzBurkittLymphomaPathogenesis2012	22885699	TCF3-bound (Supp. Table 5); increased on TCF3 knockdown or ID3 re-expression (Supp. Fig. 6a)
 tcf3-id3_e19	TCF3-ID3	TCF3	SAMHD1	inhibits	transcriptional	BL	cell line	schmitzBurkittLymphomaPathogenesis2012	22885699	TCF3-bound (Supp. Table 5); increased on TCF3 knockdown or ID3 re-expression (Supp. Fig. 6a)
+bcr-signalling_e1	BCR signalling	LYN	CD79A	activates	phosphorylation			nishizumiDoubleedgedKinaseLyn1998	9547345	ITAM phosphorylation
+bcr-signalling_e2	BCR signalling	LYN	CD79B	activates	phosphorylation			nishizumiDoubleedgedKinaseLyn1998	9547345	ITAM phosphorylation. Enhanced by: CD79B ITAM mutations (Y196), which raise surface BCR and blunt LYN negative feedback (Davis 2010, PMID 20054396)
+bcr-signalling_e3	BCR signalling	CD79A	SYK	activates	binding		textbook			Phospho-ITAM recruits SYK (textbook)
+bcr-signalling_e4	BCR signalling	CD79B	SYK	activates	binding		textbook			Phospho-ITAM recruits SYK (textbook)
+bcr-signalling_e5	BCR signalling	SYK	BTK	activates	phosphorylation			ishiaiBLNKRequiredCoupling1999	10023776	Via the BLNK scaffold
+bcr-signalling_e6	BCR signalling	BTK	PLCG2	activates	phosphorylation			rodriguezTyrosineResiduesPhospholipase2001	11606584	
+bcr-signalling_e7	BCR signalling	PLCG2	PRKCB	activates	second messenger		textbook			DAG (textbook)
+bcr-signalling_e8	BCR signalling	PRKCB	CARD11	activates	phosphorylation			shinoharaPKCBetaRegulates2005	16301747	Exit to NF-kB (CBM complex). Escaped by: CARD11 coiled-coil mutations (constitutive; Lenz 2008, PMID 18323416)
+bcr-signalling_e9	BCR signalling	SYK	PIK3CD	activates	phosphorylation			okadaBCAPTyrosineKinase2000	11163197	Via BCAP/CD19 adaptors
+bcr-signalling_e10	BCR signalling	PIK3R1	PIK3CD	inhibits	binding			yuRegulationP85p110Phosphatidylinositol1998	9488453	p85 stabilises and restrains p110 (shown for p110alpha)
+bcr-signalling_e11	BCR signalling	PIK3CD	AKT1	activates	second messenger		textbook			PIP3 (textbook)
+bcr-signalling_e12	BCR signalling	TCL1A	AKT1	activates	binding			laineProtooncogeneTCL1Akt2000	10983986	AKT co-activator; also Pekarsky 2000 (PMID 10716693)
+bcr-signalling_e13	BCR signalling	ITPKB	AKT1	inhibits	second messenger			marechalInositol1345tetrakisphosphateControls2007	17709751	IP4 competes with PIP3 for PH-domain binding
+bcr-signalling_e14	BCR signalling	LYN	CD22	activates	phosphorylation			nishizumiDoubleedgedKinaseLyn1998	9547345	ITIM phosphorylation (negative arm of LYN)
+bcr-signalling_e15	BCR signalling	CD22	PTPN6	activates	binding			doodyRoleCellActivation1995	7618087	Phospho-ITIM recruits SHP-1
+bcr-signalling_e16	BCR signalling	PTPN6	SYK	inhibits	dephosphorylation			doodyRoleCellActivation1995	7618087	
+bcr-signalling_e17	BCR signalling	FCGR2B	BTK	inhibits	second messenger			onoRoleInositolPhosphatase1996	8805703	Recruits SHIP1, which hydrolyses PIP3 and blunts BTK/calcium signalling
+bcr-signalling_e18	BCR signalling	GRB2	PLCG2	inhibits	binding			ackermannGrb2RegulatesBcell2011	21427701	Adaptor; restrains BCR calcium signalling
+bcr-signalling_e19	BCR signalling	HVCN1	SYK	activates	reactive oxygen species			capassoHVCN1ModulatesBCR2010	20139987	BCR-induced ROS sustain SYK and AKT phosphorylation
+bcr-signalling_e20	BCR signalling	TMEM30A	CD79A	inhibits	membrane			ennishiTMEM30ALossoffunctionMutations2020	32094924	Phosphatidylserine asymmetry restrains BCR lateral mobility and signalling
+bcr-signalling_e21	BCR signalling	TMEM30A	CD79B	inhibits	membrane			ennishiTMEM30ALossoffunctionMutations2020	32094924	Phosphatidylserine asymmetry restrains BCR lateral mobility and signalling

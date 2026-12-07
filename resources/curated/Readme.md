@@ -416,7 +416,7 @@ Only published literature counts, never GAMBL's own calls.
 
 Rules:
 - **Membership is by function**, not by how often the gene is mutated or its tier. Whether a gene is counted in an entity, and which of its alterations count, comes from the gene lists and the copy-number and rearrangement driver tables, not from this file.
-- **Only genes on a curated list at tier 1 or 2** (any entity), or curated copy-number or rearrangement drivers, are added. Add others when they are promoted.
+- **Any gene with a cited role in the pathway can be a member**, whatever its tier (e.g. SYK in BCR signalling). Figures apply their own rules (tier, whether the gene is loaded) when they are built.
 - **Roles (loss or gain of function) aren't recorded here.** They come from the curated mutation effect and the driver tables.
 
 ### Pathway edges
@@ -427,7 +427,7 @@ Rules:
 |:--|:--|
 | `edge_id` | Stable identifier, `<slug>_e<n>`, for later tables that refer to edges. |
 | `pathway` | Pathway name, as in `pathways.tsv`. |
-| `source`, `target` | Gene symbols, both members of the pathway in `pathways.tsv`. |
+| `source`, `target` | Gene symbols. Usually both are members of the pathway in `pathways.tsv`; an endpoint that isn't is a **context node** (e.g. CARD11 as BCR signalling's exit to NF-kB): drawn for orientation, never counted in the pathway. |
 | `effect` | What the source does to the target: `activates`, `inhibits`, or `binds` (interaction with no known sign). |
 | `mechanism` | How: e.g. `transcriptional`, `sequestration`, `phosphorylation`, `ubiquitination`. |
 | `context_entities` | Entities in which the relationship was shown (e.g. `BL`); empty if general. Provenance only: it does not restrict where genes are counted. |
