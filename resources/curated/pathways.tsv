@@ -60,10 +60,15 @@ NF-κB signalling	nf-kb-signalling	Roquin mRNA decay	15	RC3H1	murakawaRC3H1Postt
 NF-κB signalling	nf-kb-signalling	Roquin mRNA decay	16	RC3H2	choiLossKLHL6Promotes2018	29695787	Roquin-2: KLHL6 substrate (roquin-1 is not); redundant with roquin-1 for many targets; cleaved by MALT1
 NF-κB signalling	nf-kb-signalling	Non-canonical	17	TRAF3			
 NF-κB signalling	nf-kb-signalling	Non-canonical	18	BIRC3			
-NF-κB signalling	nf-kb-signalling	Non-canonical	19	MAP3K14			
-NF-κB signalling	nf-kb-signalling	Non-canonical	20	NFKB2			
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	21	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
-NF-κB signalling	nf-kb-signalling	NF-κB transcription	22	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
+NF-κB signalling	nf-kb-signalling	Non-canonical	19	TRAF2	rahalPharmacologicalGenomicProfiling2014	24362935	TRAF2-TRAF3-cIAP complex that ubiquitinates NIK for degradation; TRAF2 or BIRC3 mutated in 15% of MCL, with NIK dependence (Rahal 2014)
+NF-κB signalling	nf-kb-signalling	Non-canonical	20	BIRC2	zarnegarNoncanonicalNFkBActivation2008	18997794	cIAP1; E3 ligase in the TRAF3 complex, redundant with cIAP2 (BIRC3), its neighbour at 11q22
+NF-κB signalling	nf-kb-signalling	Non-canonical	21	MAP3K14			
+NF-κB signalling	nf-kb-signalling	Non-canonical	22	NFKB2			
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	23	REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	24	RELA			p65; canonical transactivating subunit, mostly with p50
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	25	NFKB1	yamamotoRegulationTollIL1receptormediated2004	15241416	p105/p50; partner of RELA and c-REL; IκBζ (NFKBIZ) binds p50
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	26	RELB			Non-canonical transactivating subunit, with p52 (NFKB2); MALT1 cleaves it in lymphoma cells (Hailfinger 2011)
+NF-κB signalling	nf-kb-signalling	NF-κB transcription	27	NFKBIZ			IκBζ, a nuclear co-activator of a subset of NF-κB targets; its 3′UTR mutations and gains raise expression
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	1	IL4R			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	2	IL13RA1			
 JAK-STAT signalling	jak-stat-signalling	Cytokine receptors	3	CSF2RB			
