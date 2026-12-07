@@ -83,3 +83,22 @@ nf-kb-signalling_e37	NF-κB signalling	NFKBIA	RELA	inhibits	binding		textbook			
 nf-kb-signalling_e38	NF-κB signalling	NFKBIE	RELA	inhibits	binding		textbook			Cytoplasmic sequestration of RELA dimers (textbook)
 nf-kb-signalling_e39	NF-κB signalling	NFKBIZ	NFKB1	activates	binding			yamamotoRegulationTollIL1receptormediated2004	15241416	IkBzeta associates specifically with p50 and co-activates a subset of NF-kB targets; needed for ABC DLBCL survival (Nogai 2013, PMID 23869088)
 nf-kb-signalling_e40	NF-κB signalling	MALT1	RELB	inhibits	cleavage	ABC DLBCL	cell line	hailfingerMalt1dependentRelBCleavage2011	21873235	RELB restrains canonical NF-kB in lymphocytes; MALT1 cleavage removes this brake (also in ABC DLBCL lines)
+jak-stat-signalling_e1	JAK-STAT signalling	IL4R	JAK1	activates	binding		textbook			IL-4Ralpha carries JAK1 (textbook)
+jak-stat-signalling_e2	JAK-STAT signalling	IL4R	STAT6	activates	binding			viganoSomaticIL4RMutations2018	29467182	Phospho-IL-4Ralpha docks STAT6. Enhanced by: IL4R I242N (PMBCL), which signals without ligand (Vigano 2018)
+jak-stat-signalling_e3	JAK-STAT signalling	IL13RA1	JAK2	activates	binding		textbook			Type II IL-4/IL-13 receptor chain; associates with TYK2 and JAK2 (textbook)
+jak-stat-signalling_e4	JAK-STAT signalling	CSF2RB	JAK2	activates	binding		textbook			Common beta chain of the GM-CSF/IL-3/IL-5 receptors (textbook)
+jak-stat-signalling_e5	JAK-STAT signalling	IFNGR1	JAK1	activates	binding		textbook			IFN-gamma receptor chain 1 carries JAK1 (textbook)
+jak-stat-signalling_e6	JAK-STAT signalling	JAK1	STAT6	activates	phosphorylation		textbook			Enhanced by: STAT6 DNA-binding-domain mutations (D419; FL, PMBCL), which raise target activation (Yildiz 2015, PMID 25428220)
+jak-stat-signalling_e7	JAK-STAT signalling	JAK1	STAT3	activates	phosphorylation	ABC DLBCL	cell line	lamCooperativeSignalingSignal2008	18160665	Autocrine IL-6/IL-10 drive JAK1-STAT3 in ABC DLBCL, cooperating with NF-kB
+jak-stat-signalling_e8	JAK-STAT signalling	JAK1	STAT1	activates	phosphorylation		textbook			IFN-gamma output; STAT1 is a context node here (not a pathway member) (textbook)
+jak-stat-signalling_e9	JAK-STAT signalling	JAK2	STAT5B	activates	phosphorylation		textbook			(textbook)
+jak-stat-signalling_e10	JAK-STAT signalling	JAK2	STAT3	activates	phosphorylation		textbook			(textbook). Enhanced by: 9p24.1 (JAK2) gain in cHL and PMBCL
+jak-stat-signalling_e11	JAK-STAT signalling	JAK3	STAT5B	activates	phosphorylation		textbook			Common gamma chain cytokines (textbook)
+jak-stat-signalling_e12	JAK-STAT signalling	SOCS1	JAK1	inhibits	binding			yasukawaJAKbindingProteinJAB1999	10064597	Kinase inhibitory region binds the JAK activation loop
+jak-stat-signalling_e13	JAK-STAT signalling	SOCS1	JAK2	inhibits	degradation	PMBCL	cell line	melznerBiallelicMutationSOCS12005	15572583	Abolished by: biallelic SOCS1 mutation (MedB-1, PMBL), which sustains phospho-JAK2
+jak-stat-signalling_e14	JAK-STAT signalling	CISH	STAT5B	inhibits	binding			matsumotoCISCytokineInducible1997	9129017	Competes with STAT5 for receptor docking sites
+jak-stat-signalling_e15	JAK-STAT signalling	PTPN1	JAK2	inhibits	dephosphorylation			myersTYK2JAK2Are2001	11694501	Also TYK2. Abolished by: PTPN1 mutations in PMBCL and cHL (Gunawardana 2014, PMID 24531327)
+jak-stat-signalling_e16	JAK-STAT signalling	PTPN6	JAK2	inhibits	dephosphorylation			klingmullerSpecificRecruitmentSHPTP11995	7889566	SHP-1 recruited to cytokine receptors (shown for the EPO receptor)
+jak-stat-signalling_e17	JAK-STAT signalling	STAT5B	CISH	activates	transcriptional			matsumotoCISCytokineInducible1997	9129017	Negative feedback: STAT5 induces CIS
+jak-stat-signalling_e18	JAK-STAT signalling	STAT6	SOCS1	activates	transcriptional		textbook			Negative feedback: IL-4/STAT6 induces SOCS1 (textbook)
+jak-stat-signalling_e19	JAK-STAT signalling	STAT1	SOCS1	activates	transcriptional		textbook			Negative feedback: IFN-gamma/STAT1 induces SOCS1 (textbook)
