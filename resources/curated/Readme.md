@@ -311,15 +311,11 @@ The master curated list for FL including DLBCL genes that have been scrutinized 
 
 ### aSHM regions
 
-We provide two (somewhat redundant) files that each represent the coordinates of genomic regions we have identified as being targets of aberrant somatic hypermutation (aSHM) from our analysis of DLBCL genomes. Use the bed file if you need that format, otherwise refer to the txt file for more complete details about the regions. _Contributors willing to help fill in regions you think need to be added to this list are encouraged to submit a GitHub issue and we'll review the data we have to determine if this is warranted._ 
+The curated aSHM regions are in `aSHM/somatic_hypermutation_locations_GRCh37.txt` and `aSHM/somatic_hypermutation_locations_hg38.txt` (one row per region: chromosome, start, end, gene, region name, regulatory comment). These two files are the single source of the catalogue: the Lymphopedia reference database, GAMBLR.chat and the GAMBLR.data package (its `somatic_hypermutation_locations` and `*_ashm_regions` objects) are all built from them, so changes are made here and nowhere else. `aSHM/somatic_hypermutation_locations_GRCh37.bed` is the same GRCh37 regions in BED format, regenerated from the txt file whenever it changes. _Contributors willing to help fill in regions you think need to be added to this list are encouraged to submit a GitHub issue and we'll review the data we have to determine if this is warranted._
 
-The following three files are semi-redundant representations of the same information. This is the coordinates for regions of the genome commonly affected by aSHM in DLBCL. [This version](somatic_hypermutation_locations_with_DLBCL_frequencies.tsv) includes additional columns tracking the number and percentage of DLBCL genomes with mutations in each region based on our meta-analysis. 
+Gene names follow the symbols used in GAMBL's MAF files, which can differ from current HGNC symbols (e.g. KIAA0226L, now RUBCNL), so regions match the mutations annotated to them.
 
-`somatic_hypermutation_locations_GRCh37.txt`
-
-`somatic_hypermutation_locations_with_DLBCL_frequencies.tsv`
-
-`somatic_hypermutation_locations_GRCh37.bed`
+`aSHM/somatic_hypermutation_locations_with_DLBCL_frequencies_*.tsv` are an older snapshot (the number and percentage of DLBCL, FL, CLL and BL genomes mutated in each region, from `scripts/count_ashm_freq.R`) and don't track later changes to the catalogue; current frequencies are on Lymphopedia's aSHM pages.
 
 ### Published outcome associations
 
