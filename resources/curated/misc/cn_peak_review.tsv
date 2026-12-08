@@ -42,11 +42,11 @@ DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p13.2	loss	0.0052	chr12:10959115-13366459	c
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	loss	0.007	chr3:187003729-198022430	chr3:189028252-189690736	TP63	curated	TP63 T2	Batch 9: TP63 tier 2 (sole gene in Monti peak; fusion-footprint caveat).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q42.12	loss	0.0082	chr1:217783703-249250621	chr1:225755034-226829722	ITPKB	curated	region T2	Batch 9: region only; ITPKB only at the edge of a ~1 Mb feature region in a ~31 Mb wide peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q25.1	loss	0.013	chr17:73094205-73497204	chr17:73282463-73482014	GRB2	curated	region T2	Batch 12: region only; GRB2 candidate, not clearly strongest.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	4q35.1	loss	0.022	chr4:146076595-191154276	chr4:184366753-186382256		to_review		
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p31.1	loss	0.00034	chr1:78470900-84348731	chr1:78479019-79101096		to_review		
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	17p11.2	loss	0.047	chr17:12649313-16285565			to_review	related: TP53 T1 (17p13.1)	Weak (q 0.047).
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	9q21.13	loss	0.053	chr9:37948692-103064528	chr9:74361187-74561973		to_review		Weak (q 0.053).
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	19q13.32	loss	0.092	chr19:45495575-45716469	chr19:45572483-45716469		to_review		Weak (q 0.092).
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q24.1	loss	0.085	chr17:62885835-64783236			to_review		Weak (q 0.085).
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	5q33.3	loss	0.084	chr5:147207638-167719215			to_review		Weak (q 0.084).
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	4q35.1	loss	0.022	chr4:146076595-191154276	chr4:184366753-186382256		curated	region T2	Batch 13: region only; 29 expression-tracking genes, none clearly strongest.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p31.1	loss	0.00034	chr1:78470900-84348731	chr1:78479019-79101096		curated	region T2	Batch 13: region only; no expression effect.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	17p11.2	loss	0.047	chr17:12649313-16285565			curated	related: TP53 T1 (17p13.1); region T2	Batch 13: region only; NCOR1 one of four expression-tracking genes, no mutation effect.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	9q21.13	loss	0.053	chr9:37948692-103064528	chr9:74361187-74561973		curated	region T2	Batch 13: region only; no in-peak expression effect.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	19q13.32	loss	0.092	chr19:45495575-45716469	chr19:45572483-45716469		curated	region T2	Batch 13: region only; Scholtysik 19q13.32 is a different locus.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q24.1	loss	0.085	chr17:62885835-64783236		GNA13	curated	GNA13 T2	Batch 13: GNA13 by mutation (LOF); Karube biallelic cases may confirm (Fig 2c/Supp Table 8 not checked).
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	5q33.3	loss	0.084	chr5:147207638-167719215		EBF1	curated	EBF1 T1	Batch 13: EBF1 by mutation (LOF); Karube 2018 minimal region confirms; DLBclass peak 20 Mb.
 DLBCL	Hilton 2019 (PMID 31527075)	8q24.21	loss				PVT1	curated	PVT1 T1	Batch 9: PVT1 tier 1 by functional evidence (Iyer 2025), nominated without a significance test.
