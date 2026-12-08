@@ -1,20 +1,20 @@
 entity	source	cytoband	direction	q_value	wide_peak_hg19	feature_region_hg19	representative_gene	status	cn_drivers	notes
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	2p16.1	gain	2.5e-46	chr2:61021878-61175247	chr2:58468401-62115577	REL	curated	REL T1	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	11q23.3	gain	1.8e-07	chr11:117403164-117948017	chr11:117712724-117864039	TMPRSS13	to_review		DLBClass representative TMPRSS13; distinct from the 11q24.3 gain region (tier 2).
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	7q22.1	gain	1.1e-05	chr7:95864172-105205812	chr7:99792969-99818231		to_review		Wide peak includes CDK6 (Monti 2012 names CDK6 gain); feature region is elsewhere in the band.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q21.32	gain	1.2e-07	chr18:52604127-59157908	chr18:56383183-56819841	MALT1	to_review	related: BCL2 T1 (18q21.33), TCF4 T1 (18q21.2)	DLBClass representative MALT1; Jain 2019 18q21.2 peak excludes MALT1.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	11q23.3	gain	1.8e-07	chr11:117403164-117948017	chr11:117712724-117864039	TMPRSS13	curated	IL10RA T1	Batch 10: IL10RA tier 1 (Scholtysik nominates, Chapuy confirms). DLBClass representative TMPRSS13. Distinct from the 11q24.3 gain region.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	7q22.1	gain	1.1e-05	chr7:95864172-105205812	chr7:99792969-99818231		curated	region T2	Batch 10: region only. CDK6 is at 7q21.2, 3.4 Mb outside the wide peak (earlier note was wrong).
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q21.32	gain	1.2e-07	chr18:52604127-59157908	chr18:56383183-56819841	MALT1	curated	MALT1 T1	Batch 10: MALT1 tier 1 (DLBclass nominates, Dierlamm 2008 FISH confirms); not a Chapuy peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	8q24.22	gain	4.6e-05	chr8:133879279-134237728	chr8:133919039-134108532		to_review	related: MYC T2 (8q24.21)	Peak over TG/SLA/WISP1, about 5 Mb from MYC; likely region only. DLBClass feature retired (include FALSE).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	19q13.42	gain	0.00012	chr19:53770466-58189902	chr19:55435174-55530048		curated	region 19q13.33-q13.43 T1; SPIB T2	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	13q31.3	gain	0.00073	chr13:80122496-115169878			curated	MIR17HG T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	9p24.1	gain	0.00075	chr9:3932415-5720251	chr9:4844603-5569955	CD274	curated	CD274 T1, PDCD1LG2 T1	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	gain	0.0025	chr3:187003729-189038510	chr3:187447324-189028250	BCL6	to_review		DLBClass representative BCL6.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p12.1	gain	0.0069	chr12:23999022-25299985			to_review		Wide peak includes KRAS.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	gain	0.0025	chr3:187003729-189038510	chr3:187447324-189028250	BCL6	curated	BCL6 T2	Batch 10: BCL6 tier 2 (curator hold: possible rearrangement footprint).
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p12.1	gain	0.0069	chr12:23999022-25299985			curated	region T2	Batch 10: region only. KRAS starts 58 kb distal of the wide peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q23.3	gain	0.00012	chr1:120510150-174721470	chr1:161336260-161721713	FCGR2B	curated	FCGR2B T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q32.1	gain	0.0062	chr1:192545935-215777557	chr1:200014642-200528517		to_review		
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q24.3	gain	0.02	chr17:67040690-67247946	chr17:67082818-67133537		to_review		
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	21q22.3	gain	0.031	chr21:43231151-43338273			to_review		
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	6p21.1	gain	0.049	chr6:37446241-43416690	chr6:41309831-42023316	CCND3	curated	CCND3 T2, CNPY3 T2	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q22.2	gain	6.1e-06	chr18:52604127-78077248	chr18:67531613-67795686		to_review		
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q22.2	gain	6.1e-06	chr18:52604127-78077248	chr18:67531613-67795686		rejected		Batch 10: Chapuy 2018 Amplification Peak 20 (labelled 18Q21.33(BCL2)), the 25-Mb 18q peak reused by DLBclass; covered by the BCL2 18q21.33 row. Narrow peak (CD226, RTTN) has no attribution and lies where Scholtysik and Monti report deletions.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	9p13.2	gain	0.075	chr9:36607621-37489353			to_review		Weak (q 0.075).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p36.32	loss	1.4e-24	chr1:1-3774223	chr1:3428183-5924020	TP73	curated	region T1; TNFRSF14 T2	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	6p21.33	loss	1.6e-18	chr6:31118570-32917525	chr6:31118570-32917110	HLA-B	curated	HLA-B T1, HLA-C T1	
