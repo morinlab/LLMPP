@@ -384,6 +384,9 @@ Rules:
   - A study doesn't count as self-confirmation just because one author also wrote the nominating paper.
   - The nominating group, the same cohort reanalysed, and the high false-positive sources (Duke: Zhang 2013, Reddy 2017; Fan 2020) can't confirm.
 - **Evidence:** only published literature counts, never GAMBL's own calls.
+- **Curator rulings** can hold a row at tier 2 when the evidence conflicts, as for MYC gain in DLBCL; the notes say why.
+
+[`misc/cn_peak_review.tsv`](misc/cn_peak_review.tsv) tracks which significant copy-number peaks have been reviewed, so curation works through a defined list. One row per DLBclass 2025 GISTIC peak with q < 0.1 (DLBCL), plus candidates from elsewhere: its `status` is `curated` (rows in `cn_drivers.tsv`, listed in `cn_drivers`), `in_review`, `to_review` or `rejected` (reason in `notes`). Other entities get rows as their peak tables are added.
 
 ### Driver rearrangements
 
