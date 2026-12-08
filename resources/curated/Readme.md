@@ -377,12 +377,16 @@ in the main table.
 Rules:
 - **Region-only rows** (`gene` empty) record recurrent events whose target isn't attributed; `tier` 1 then means the region was reproduced by an independent study.
 - **Tier 2 (nomination):** a study reports a significant recurrent focal event in the entity (e.g. GISTIC q < 0.1, at least 3% of tumours) that contains the gene, in a direction that fits a known or plausible role.
+  - Without a significance test, a focal event seen in more than one tumour of a published cohort of the entity can also be nominated when functional evidence (below) shows that the dosage change is relevant, as for PVT1 promoter deletions in DLBCL.
 - **Naming a gene:** at least one `attribution` type is needed. Otherwise the event is recorded as a region (`gene` empty).
 - **Arm-level events** are never attributed to a gene.
-- **Tier 1:** the event over the gene is reproduced in the entity by a study from a different group and cohort, and the gene has attribution evidence.
-  - Gene-specific FISH or qPCR can confirm.
-  - A study doesn't count as self-confirmation just because one author also wrote the nominating paper.
-  - The nominating group, the same cohort reanalysed, and the high false-positive sources (Duke: Zhang 2013, Reddy 2017; Fan 2020) can't confirm.
+- **Tier 1:** the gene has attribution evidence and either:
+  - the event over the gene is reproduced in the entity by a study from a different group and cohort; or
+  - functional evidence shows that changing the gene's dosage in the direction of the event drives a relevant phenotype in an appropriate model, as functional data on the mutations do for the gene lists (Coyle et al. 2025). For a gain: over-expression in B cells or lymphoma cells, or knockdown that is toxic in cell lines carrying the gain. For a loss: knockdown, knockout or silencing of the deleted element. Showing that cell lines depend on the gene, without linking that to its copy number, doesn't count; nor do pooled CRISPR screens. Such rows have `functional` attribution and may leave `confirmed_by_pmid` empty.
+  - For reproduction:
+    - Gene-specific FISH or qPCR can confirm.
+    - A study doesn't count as self-confirmation just because one author also wrote the nominating paper.
+    - The nominating group, the same cohort reanalysed, and the high false-positive sources (Duke: Zhang 2013, Reddy 2017; Fan 2020) can't confirm. Partly overlapping cohorts from different groups can (DLBclass and Chapuy 2018 confirm Scholtysik 2015 despite shared German trial cases).
 - **Evidence:** only published literature counts, never GAMBL's own calls.
 - **Curator rulings** can hold a row at tier 2 when the evidence conflicts, as for MYC gain in DLBCL; the notes say why.
 

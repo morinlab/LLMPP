@@ -18,11 +18,11 @@ DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q22.2	gain	6.1e-06	chr18:52604127-78077248	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	9p13.2	gain	0.075	chr9:36607621-37489353			to_review		Weak (q 0.075).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p36.32	loss	1.4e-24	chr1:1-3774223	chr1:3428183-5924020	TP73	curated	region T1; TNFRSF14 T2	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	6p21.33	loss	1.6e-18	chr6:31118570-32917525	chr6:31118570-32917110	HLA-B	curated	HLA-B T1, HLA-C T1	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	15q15.3	loss	9.3e-16	chr15:40861840-45387210	chr15:41387833-44120362	MGA	in_review	related: B2M T1 (15q21.1, inside the wide peak)	Batch 9: TP53BP1 (LymphGen A53 feature). DLBClass representative MGA, feature excluded.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	15q15.3	loss	9.3e-16	chr15:40861840-45387210	chr15:41387833-44120362	MGA	curated	MGA T1; TP53BP1 T2	Batch 9: MGA tier 1 (Scholtysik nominates, DLBclass confirms); TP53BP1 tier 2 (DLBclass nominates). Related: B2M T1 (15q21.1).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	6q23.3	loss	2.4e-20	chr6:137527359-138539327			curated	TNFAIP3 T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	19p13.3	loss	3.5e-12	chr19:6422399-7119525	chr19:6495704-6667440	CD70	curated	CD70 T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	18q23	loss	2.5e-10	chr18:74700467-78077248	chr18:77105807-78077248	NFATC1	to_review		DLBClass representative NFATC1, although NFATC1 gain is the reported adverse event (Ennishi 2020); check before proposing.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	3p21.31	loss	8.6e-08	chr3:47315095-50127874	chr3:49215943-49311526	RHOA	in_review		Batch 9: RHOA.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	3p21.31	loss	8.6e-08	chr3:47315095-50127874	chr3:49215943-49311526	RHOA	curated	RHOA T1	Batch 9: RHOA tier 1 (Jain 2022 confirms).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	2q22.2	loss	1.8e-07	chr2:143746425-148693171	chr2:143798112-144710373		to_review		Feature region 143.8-144.7 Mb (hg19) is proximal to ZEB2 (2q22.3).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	14q32.31	loss	2e-07	chr14:102822170-103592910	chr14:102963982-103174859	TRAF3	curated	TRAF3 T1 (14q32.32)	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	10q23.31	loss	4.7e-07	chr10:88854304-91099150	chr10:90771797-90983512	FAS	curated	PTEN T1, FAS T1	
@@ -36,11 +36,11 @@ DLBCL	DLBclass 2025 GISTIC (q<0.1)	4q21.22	loss	0.00025	chr4:75316173-94750608	c
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	6q14.1	loss	2.4e-12	chr6:74519802-76532532	chr6:75902000-75969133	TMEM30A	curated	TMEM30A T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	13q14.2	loss	0.00031	chr13:47315880-51915354	chr13:49089800-49796343	RB1	curated	RB1 T2	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p13.1	loss	2.8e-05	chr1:113650298-118166077	chr1:117150759-117303137	CD58	curated	CD58 T1	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p36.11	loss	3.9e-05	chr1:26163975-28099876	chr1:27224004-27339026	ARID1A	in_review		Batch 9: ARID1A.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p36.11	loss	3.9e-05	chr1:26163975-28099876	chr1:27224004-27339026	ARID1A	curated	region T2	Batch 9: region only; ARID1A outside every narrow peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	13q34	loss	0.0026	chr13:100201448-115169878	chr13:109831936-111274636		curated	region T1	ING1 lies outside the feature region.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p13.2	loss	0.0052	chr12:10959115-13366459	chr12:12264928-12496135	ETV6	curated	ETV6 T2, CDKN1B T2	
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	loss	0.007	chr3:187003729-198022430	chr3:189028252-189690736	TP63	in_review		Batch 9: TP63.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q42.12	loss	0.0082	chr1:217783703-249250621	chr1:225755034-226829722	ITPKB	in_review		Batch 9: ITPKB.
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	loss	0.007	chr3:187003729-198022430	chr3:189028252-189690736	TP63	curated	TP63 T2	Batch 9: TP63 tier 2 (sole gene in Monti peak; fusion-footprint caveat).
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q42.12	loss	0.0082	chr1:217783703-249250621	chr1:225755034-226829722	ITPKB	curated	region T2	Batch 9: region only; ITPKB only at the edge of a ~1 Mb feature region in a ~31 Mb wide peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q25.1	loss	0.013	chr17:73094205-73497204	chr17:73282463-73482014	GRB2	to_review		DLBClass representative GRB2.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	4q35.1	loss	0.022	chr4:146076595-191154276	chr4:184366753-186382256		to_review		
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p31.1	loss	0.00034	chr1:78470900-84348731	chr1:78479019-79101096		to_review		
@@ -49,4 +49,4 @@ DLBCL	DLBclass 2025 GISTIC (q<0.1)	9q21.13	loss	0.053	chr9:37948692-103064528	ch
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	19q13.32	loss	0.092	chr19:45495575-45716469	chr19:45572483-45716469		to_review		Weak (q 0.092).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q24.1	loss	0.085	chr17:62885835-64783236			to_review		Weak (q 0.085).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	5q33.3	loss	0.084	chr5:147207638-167719215			to_review		Weak (q 0.084).
-DLBCL	Hilton 2019 (PMID 31527075)	8q24.21	loss				PVT1	in_review	related: MYC gain T2 (8q24.21)	Batch 9: focal PVT1 promoter deletions in DHITsig-positive tumours without MYC rearrangement; not a DLBclass GISTIC peak.
+DLBCL	Hilton 2019 (PMID 31527075)	8q24.21	loss				PVT1	curated	PVT1 T1	Batch 9: PVT1 tier 1 by functional evidence (Iyer 2025), nominated without a significance test.
