@@ -375,6 +375,7 @@ Rules:
 - **Tier 2 (nomination):** a study reports a significant recurrent focal event in the entity (e.g. GISTIC q < 0.1, at least 3% of tumours) that contains the gene, in a direction that fits a known or plausible role.
   - Without a significance test, a focal event seen in more than one tumour of a published cohort of the entity can also be nominated when functional evidence (below) shows that the dosage change is relevant, as for PVT1 promoter deletions in DLBCL.
 - **Naming a gene:** at least one `attribution` type is needed. Otherwise the event is recorded as a region (`gene` empty).
+  - Expression alone (`cis_expression` with no other type) names a gene only when it is the only, or clearly the strongest, gene in the minimal region whose expression tracks the copy-number change, and it is also a mutation driver in the same entity (any tier). Otherwise the row is a region and the candidate is given in `notes`.
 - **Arm-level events** are never attributed to a gene.
 - **Tier 1:** the gene has attribution evidence and either:
   - the event over the gene is reproduced in the entity by a study from a different group and cohort; or
