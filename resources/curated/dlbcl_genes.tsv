@@ -172,7 +172,7 @@ COQ7	2	FALSE	PASS	3	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE
 CPS1	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 CRIP1	2	FALSE	PASS	3	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 CXCR5	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
-DAZAP1	2	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292				FALSE	
+DAZAP1	1	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292				FALSE	wrightProbabilisticClassificationTool2020
 DDX10	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 DIAPH2	2	FALSE	NA		novakWholeexomeAnalysisReveals2015	26314988					
 DHX16	2	FALSE	PASS	4	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
