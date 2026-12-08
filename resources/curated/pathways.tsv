@@ -155,7 +155,7 @@ Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	DNA damage 
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	DNA damage and telomeres	5	POT1				
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	6	CDKN2A	p16/ARF			
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	7	CDKN2C	p18			
-Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	8	CDKN1B	p27			Copy number driver (loss); not on the gene lists
+Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	8	CDKN1B	p27			Expression candidate in the DLBCL 12p13.2 loss (see the ETV6 CN row); not on the gene or CN driver lists
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	9	RB1	pRB			
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	10	CCND1	cyclin D1			
 Cell cycle, DNA damage and apoptosis	cell-cycle-dna-damage-apoptosis	G1/S	11	CCND3	cyclin D3			

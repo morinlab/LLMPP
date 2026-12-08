@@ -38,7 +38,7 @@ DLBCL	DLBclass 2025 GISTIC (q<0.1)	13q14.2	loss	0.00031	chr13:47315880-51915354	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p13.1	loss	2.8e-05	chr1:113650298-118166077	chr1:117150759-117303137	CD58	curated	CD58 T1	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1p36.11	loss	3.9e-05	chr1:26163975-28099876	chr1:27224004-27339026	ARID1A	curated	region T2	Batch 9: region only; ARID1A outside every narrow peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	13q34	loss	0.0026	chr13:100201448-115169878	chr13:109831936-111274636		curated	region T1	ING1 lies outside the feature region.
-DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p13.2	loss	0.0052	chr12:10959115-13366459	chr12:12264928-12496135	ETV6	curated	ETV6 T2, CDKN1B T2	
+DLBCL	DLBclass 2025 GISTIC (q<0.1)	12p13.2	loss	0.0052	chr12:10959115-13366459	chr12:12264928-12496135	ETV6	curated	ETV6 T1; CDKN1B expression candidate only (in ETV6 notes)	
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	3q28	loss	0.007	chr3:187003729-198022430	chr3:189028252-189690736	TP63	curated	TP63 T2	Batch 9: TP63 tier 2 (sole gene in Monti peak; fusion-footprint caveat).
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	1q42.12	loss	0.0082	chr1:217783703-249250621	chr1:225755034-226829722	ITPKB	curated	region T2	Batch 9: region only; ITPKB only at the edge of a ~1 Mb feature region in a ~31 Mb wide peak.
 DLBCL	DLBclass 2025 GISTIC (q<0.1)	17q25.1	loss	0.013	chr17:73094205-73497204	chr17:73282463-73482014	GRB2	to_review		DLBClass representative GRB2.
