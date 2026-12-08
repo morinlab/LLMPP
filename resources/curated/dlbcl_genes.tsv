@@ -392,7 +392,7 @@ APC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 APMAP	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 APOA5	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 APP	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-ARID1B	2	FALSE	NA	NA	rivas-delgadoMutationalLandscapeTumor2020	33122345	LOF	23202128	sausenIntegratedGenomicAnalyses2013	FALSE	
+ARID1B	2	FALSE	NA	NA	rivas-delgadoMutationalLandscapeTumor2021	33122345	LOF	23202128	sausenIntegratedGenomicAnalyses2013	FALSE	
 ATIC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP10A	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 ATP1A2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
