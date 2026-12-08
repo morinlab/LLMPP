@@ -1,13 +1,16 @@
 Gene	Tier	aSHM	QC	Mean variant quality	citekey	PMID	MutationEffect	Mutation-PMID	MutationEffect-citekey	LymphGen	Additional_Support
 ACTB	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	albuquerqueEnhancingKnowledgeDiscovery2017
 ACTG1	1	TRUE	NA		renGeneticLandscapeHepatitis2018	29545328				FALSE	wrightProbabilisticClassificationTool2020
+ALDH18A1	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 ARID1A	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	38458187	barisicARID1AOrchestratesSWI2024	TRUE	reddyGeneticFunctionalDrivers2017
 ATM	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	11756177	camachoATMGeneInactivation2002	FALSE	fanComprehensiveCharacterizationDriver2020
 B2M	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	22137796	challa-malladiCombinedGeneticInactivation2011	FALSE	lohrDiscoveryPrioritizationSomatic2012
 BCL10	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	35658124	xiaBCL10MutationsDefine2022	TRUE	morinMutationalStructuralAnalysis2013
 BCL2	1	TRUE	NA		tanakaFrequentIncidenceSomatic1992	1339299				TRUE	morinFrequentMutationHistonemodifying2011
+BCL2L1	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 BCL6	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	zhangGeneticHeterogeneityDiffuse2013
 BCL7A	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	32576963	balinas-gaviraFrequentMutationsAminoterminal2020	FALSE	zhangGeneticHeterogeneityDiffuse2013
+BCOR	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
 BIRC6	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	NA
 BRAF	1	FALSE	NA		tiacciBRAFMutationsHairycell2011	21663470	GOF	15035987	wanMechanismActivationRAFERK2004	FALSE	lohrDiscoveryPrioritizationSomatic2012
 BTG1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	33021411	almasmoumFrequentLossBTG12021	TRUE	lohrDiscoveryPrioritizationSomatic2012
@@ -22,14 +25,19 @@ CD79A	1	FALSE	NA		davisChronicActiveBcellreceptor2010	20054396	GOF	20054396	davi
 CD83	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601				TRUE	morinMutationalStructuralAnalysis2013
 CDKN2A	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	19260062	kannengiesserFunctionalStructuralGenetic2009	TRUE	reddyGeneticFunctionalDrivers2017
 CIITA	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	26549456	mottokGenomicAlterationsCIITA2015	TRUE	lohrDiscoveryPrioritizationSomatic2012
+CLTC	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 CREBBP	1	FALSE	NA		pasqualucciInactivatingMutationsAcetyltransferase2011	21390126	LOF	21390126	pasqualucciInactivatingMutationsAcetyltransferase2011	TRUE	morinFrequentMutationHistonemodifying2011
 CXCR4	1	TRUE	NA		khodabakhshiRecurrentTargetsAberrant2012	23131835	LOF	36089616	zmajkovicovaGenotypephenotypeCorrelationsWHIM2022	FALSE	reddyGeneticFunctionalDrivers2017
 DDX3X	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	34437837	gongSequentialInverseDysregulation2021	TRUE	schmitzGeneticsPathogenesisDiffuse2018
+DOCK8	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 DTX1	1	TRUE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 DUSP2	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	morinMutationalStructuralAnalysis2013
 EBF1	1	TRUE	NA		bohleRoleEarlyBcell2013	23174882	LOF	28692033	ramirez-komoSpontaneousLossLineage2017	FALSE	reddyGeneticFunctionalDrivers2017
+EDRF1	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 EEF1A1	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	hubschmannMutationalMechanismsShaping2021
+EIF4A2	1	FALSE	NA		renGeneticLandscapeHepatitis2018	29545328				FALSE	wrightProbabilisticClassificationTool2020
 EP300	1	FALSE	NA		pasqualucciInactivatingMutationsAcetyltransferase2011	21390126	LOF	21390126	pasqualucciInactivatingMutationsAcetyltransferase2011	TRUE	morinFrequentMutationHistonemodifying2011
+EPB41	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 ETS1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	morinMutationalStructuralAnalysis2013
 ETV6	1	TRUE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	24997145	wangETV6MutationCohort2014	TRUE	reddyGeneticFunctionalDrivers2017
 EZH2	1	FALSE	NA	NA	morinSomaticMutationsAltering2010	20081860	GOF	21078963	sneeringerCoordinatedActivitiesWildtype2010	TRUE	lohrDiscoveryPrioritizationSomatic2012
@@ -58,19 +66,23 @@ HLA-DMB	1	FALSE	NA		hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 HNRNPU	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	NA
 HVCN1	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	arthurGenomewideDiscoverySomatic2018
 IKZF3	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33689703	lazarianHotspotMutationTranscription2021	FALSE	morinMutationalStructuralAnalysis2013
+IL10RA	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
 IL4R	1	TRUE	NA		dunsCharacterizationDLBCLPMBL2021	33684939	GOF	29467182	viganoSomaticIL4RMutations2018	FALSE	arthurGenomewideDiscoverySomatic2018
+IRF2BP2	1	FALSE	NA		brunoMutationalAnalysisPrimary2014	24970810				FALSE	schmitzGeneticsPathogenesisDiffuse2018
 IRF4	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	morinMutationalStructuralAnalysis2013
 IRF8	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	38996030	qiuIRF8mutantCellLymphoma2024	TRUE	zhangGeneticHeterogeneityDiffuse2013
 ITPKB	1	TRUE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966	LOF	29650799	tiacciPervasiveMutationsJAKSTAT2018	TRUE	NA
 JUNB	1	FALSE	PASS	3	lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	reddyGeneticFunctionalDrivers2017
 KLF2	1	TRUE	NA		pasqualucciAnalysisCodingGenome2011	21804550				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 KLHL14	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	32127472	choiRegulationCellReceptordependent2020	TRUE	morinMutationalStructuralAnalysis2013
+KLHL42	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
 KLHL6	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	29695787	choiLossKLHL6Promotes2018	FALSE	lohrDiscoveryPrioritizationSomatic2012
 KMT2C	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	LOF	24794707	chenMLL3Haploinsufficient7q2014	FALSE	reddyGeneticFunctionalDrivers2017
 KMT2D	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	TRUE	pasqualucciAnalysisCodingGenome2011
 KRAS	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	GOF	9219684	scheffzekRasRasGAPComplexStructural1997	FALSE	reddyGeneticFunctionalDrivers2017
 LRRN3	1	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	morinMutationalStructuralAnalysis2013
 LTB	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	NA
+MED16	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 MEF2B	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	NEO	23974956; 26245647	ponMEF2BMutationsNonHodgkin2015	TRUE	
 MEF2C	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	
 MGA	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	23039309	depaoliMGASuppressorMYC2013	FALSE	
@@ -92,7 +104,9 @@ PIM1	1	TRUE	NA		pasqualucciHypermutationMultipleProtooncogenes2001	11460166	GOF	
 PIM2	1	TRUE	NA		reddyGeneticFunctionalDrivers2017	28985567				TRUE	
 POU2AF1	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087	LOF	30802265	gonzalez-rinconUnravelingTransformationFollicular2019	FALSE	
 POU2F2	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	NEO	26993806	hodsonRegulationNormalBcell2016	FALSE	
+PPP1R9B	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 PRDM1	1	FALSE	NA		pasqualucciInactivationPRDM1BLIMP12006	NA	LOF	16492805	pasqualucciInactivationPRDM1BLIMP12006	TRUE	
+PRRC2C	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 PTEN	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	23840064	pfeiferPTENLossDefines2013	FALSE	
 PTPN6	1	FALSE	PASS	3	demosthenousLossFunctionMutations2015	26565811	LOF	26565811	demosthenousLossFunctionMutations2015	FALSE	
 RB1	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601				FALSE	
@@ -100,10 +114,12 @@ RFX7	1	FALSE	NA	NA	arthurGenomewideDiscoverySomatic2018	30275490	LOF	30926791	we
 RHOA	1	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	26616858	ohayreInactivatingMutationsGNA132016	FALSE	
 RRAGC	1	FALSE	NA		okosunRecurrentMTORC1activatingRRAGC2016	26691987	GOF	26691987	okosunRecurrentMTORC1activatingRRAGC2016	FALSE	
 S1PR2	1	TRUE	NA		morinMutationalStructuralAnalysis2013	23699601	LOF	25274307	muppidiLossSignalingGa132014	TRUE	
+SEC24C	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 SETD1B	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945	LOF	39235528	portelinhaSETD1BMutationsConfer2024	TRUE	
 SF3B1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 SGK1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33988691	gaoSGK1MutationsDLBCL2021	TRUE	
 SIN3A	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
+SLC1A5	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 SMARCA4	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	33144586	fernandoFunctionalCharacterizationSMARCA42020	FALSE	
 SOCS1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	15572583	melznerBiallelicMutationSOCS12005	TRUE	
 SPEN	1	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945				TRUE	
@@ -116,14 +132,24 @@ TMEM30A	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	32094
 TMSB4X	1	TRUE	NA		demirandaExomeSequencingReveals2014	25171927				FALSE	
 TNFAIP3	1	FALSE	NA		compagnoMutationsMultipleGenes2009	19412164	LOF	19412164	compagnoMutationsMultipleGenes2009	TRUE	
 TNFRSF14	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	TBD		TRUE	
+TNRC18	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 TOX	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				TRUE	
 TP53	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	LOF	12826609	katoUnderstandingFunctionstructureFunctionmutation2003	TRUE	
+TP53BP1	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
+TP63	1	FALSE	NA		renGeneticLandscapeHepatitis2018	29545328				FALSE	wrightProbabilisticClassificationTool2020
+TP73	1	FALSE	NA		renGeneticLandscapeHepatitis2018	29545328				FALSE	wrightProbabilisticClassificationTool2020
+TRIP12	1	FALSE	NA		parkWholeexomeTranscriptomeSequencing2016	27835906				FALSE	wrightProbabilisticClassificationTool2020
 UBE2A	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				TRUE	
+VMP1	1	FALSE	NA		renGeneticLandscapeHepatitis2018	29545328				FALSE	wrightProbabilisticClassificationTool2020
+WDR24	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 WEE1	1	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	
+XBP1	2	TRUE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 XPO1	1	FALSE	NA		mareschalWholeExomeSequencing2016	26608593	NEO	33007990	miloudiXPO1E571KMutationModifies2020	FALSE	
 ZC3H12A	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087	LOF	19747262	skalniakRegulatoryFeedbackLoop2009	FALSE	
+ZC3H12D	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 ZFP36L1	1	TRUE	NA		morinFrequentMutationHistonemodifying2011	21796119				TRUE	
 ZNF292	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+ZNF516	2	FALSE	NA		wrightProbabilisticClassificationTool2020	32289277				FALSE	
 ZNF608	1	FALSE	NA	NA	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 LCOR	1	FALSE	NA		novakWholeexomeAnalysisReveals2015	26314988				FALSE	
 ARAP2	2	FALSE	NA		morinMutationalStructuralAnalysis2013	23699601					
@@ -145,11 +171,11 @@ ADAMTS1	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FAL
 AICDA	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
 ANKRD12	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
 ANKRD17	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-ARID5B	2	FALSE	PASS	4	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+ARID5B	1	FALSE	PASS	4	reddyGeneticFunctionalDrivers2017	28985567				FALSE	wrightProbabilisticClassificationTool2020
 ASXL3	2	FALSE	NA		albuquerqueEnhancingKnowledgeDiscovery2017	28327945				FALSE	
 ATR	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 BAI1	2	FALSE	NA		novakWholeexomeAnalysisReveals2015	26314988					
-BCL11A	2	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
+BCL11A	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	wrightProbabilisticClassificationTool2020
 BCR	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
 BIRC3	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
 BRINP3	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
@@ -212,9 +238,9 @@ HNRNPH1	2	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292				FALSE
 ID3	1	FALSE	NA		duboisNextGenerationSequencingDiffuse2016	26819451				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 IFNGR1	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 IGLL5	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
-IKBKB	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+IKBKB	1	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	wrightProbabilisticClassificationTool2020
 IKBKE	2	FALSE	PASS	4	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
-IL16	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+IL16	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	wrightProbabilisticClassificationTool2020
 IL6	2	FALSE	PASS	3	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 INO80	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 IRF1	2	TRUE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
@@ -232,7 +258,7 @@ LRP12	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE
 LYN	2	FALSE	PASS	4	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 MAGT1	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MALAT1	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
-MAP2K1	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+MAP2K1	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	wrightProbabilisticClassificationTool2020
 MCL1	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MECOM	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
 MET	2	FALSE	PASS	3	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
@@ -265,9 +291,9 @@ PRKCB	1	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	cha
 PRKDC	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				TRUE	
 PRPS1	2	FALSE	PASS	4	chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 PTPRD	2	FALSE	NA	NA	drevalGeneticSubdivisionsFollicular2023	37084389				FALSE	
-RAC2	2	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	
+RAC2	1	FALSE	PASS	3	hubschmannMutationalMechanismsShaping2021	33953289				FALSE	wrightProbabilisticClassificationTool2020
 RAPGEF1	2	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119				FALSE	
-RFTN1	2	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
+RFTN1	1	TRUE	NA		arthurGenomewideDiscoverySomatic2018	30275490				FALSE	wrightProbabilisticClassificationTool2020
 RHEX	2	TRUE	NA	NA	arthurGenomewideDiscoverySomatic2018	30275490				FALSE	
 RHOH	2	TRUE	NA		pasqualucciHypermutationMultipleProtooncogenes2001	11460166				FALSE	
 S1PR1	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE	
@@ -407,7 +433,7 @@ CHD8	3	FALSE			reddyGeneticFunctionalDrivers2017	28985567				FALSE
 CHD3	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 CHEK2	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 CHRM5	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-CHST2	3	FALSE	FAIL	2	reddyGeneticFunctionalDrivers2017	28985567				FALSE	
+CHST2	2	FALSE	FAIL	2	reddyGeneticFunctionalDrivers2017	28985567				FALSE	wrightProbabilisticClassificationTool2020
 CIC	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 CNGA4	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 CNOT6	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
@@ -582,7 +608,7 @@ NSD1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE
 NSD2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937	GOF	23823660	oyerPointMutationE1099K2014	FALSE	
 NUP153	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
 ONECUT1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-PABPC1	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	
+PABPC1	2	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	wrightProbabilisticClassificationTool2020
 PADI1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PAPPA2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 PBX1	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
@@ -691,7 +717,7 @@ TPR	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE
 TPRKB	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 TRIM37	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 TRIP11	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
-TRRAP	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
+TRRAP	2	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	wrightProbabilisticClassificationTool2020
 TSC2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 TSHZ2	3	FALSE	NA		zhangGeneticHeterogeneityDiffuse2013	23292937				FALSE	
 TYRO3	3	FALSE	NA		fanComprehensiveCharacterizationDriver2020	32565964				FALSE	

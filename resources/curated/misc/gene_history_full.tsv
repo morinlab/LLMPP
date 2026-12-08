@@ -38,6 +38,7 @@ AICDA	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 AKAP8	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 AKAP9	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 ALAS1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+ALDH18A1	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 ALDH1L2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 ALDH3A2	2015	novakWholeexomeAnalysisReveals2015	DLBCL	2
 ALPK2	2019	paneaWholeGenomeLandscape2019	BL	3
@@ -72,7 +73,7 @@ ARID1A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	1
 ARID1A	2023	donzelMolecularCharacterizationPrimary2023	PMBL	1
 ARID1A	2019	deschGenotypingCirculatingTumor2020	cHL	1
 ARID1B	2020	rivas-delgadoMutationalLandscapeTumor2020	DLBCL	2
-ARID5B	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
+ARID5B	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
 ARIH2	2015	reichelFlowSortingExome2015	cHL	2
 ASXL3	2017	albuquerqueEnhancingKnowledgeDiscovery2017	DLBCL	2
 ATIC	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -102,11 +103,12 @@ BCAT2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 BCL10	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 BCL10	2023	russler-germainMutationsAssociatedProgression2023	FL	1
 BCL10	2016	spinaGeneticsNodalMarginal2016	MZL	1
-BCL11A	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
+BCL11A	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	1
 BCL2	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 BCL2	1992	tanakaFrequentIncidenceSomatic1992	DLBCL	1
 BCL2	2011	morinFrequentMutationHistonemodifying2011	FL	1
 BCL2	2026	aokiMultidimensionalCharacterizationTumor2026	cHL	2
+BCL2L1	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 BCL2L10	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 BCL6	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 BCL6	2023	drevalGeneticSubdivisionsFollicular2023	FL	1
@@ -118,6 +120,7 @@ BCL7A	2015	reichelFlowSortingExome2015	cHL	1
 BCOR	2017	jalladesExomeSequencingIdentifies2017	MZL	2
 BCOR	2020	nadeuGenomicEpigenomicInsights2020	MCL	2
 BCOR	2022	giefingLossFunctionMutations2022	cHL	2
+BCOR	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 BCR	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 BIRC3	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 BIRC3	2013	beaLandscapeSomaticMutations2013	MCL	1
@@ -241,7 +244,7 @@ CHD8	2017	reddyGeneticFunctionalDrivers2017	DLBCL	3
 CHEK2	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 CHMP4C	2013	beaLandscapeSomaticMutations2013	MCL	2
 CHRM5	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
-CHST2	2017	reddyGeneticFunctionalDrivers2017	DLBCL	3
+CHST2	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 CIC	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 CIITA	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 CIITA	2015	mottokGenomicAlterationsCIITA2015	PMBL	1
@@ -250,6 +253,7 @@ CILP	2023	russler-germainMutationsAssociatedProgression2023	FL	2
 CISH	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 CISH	2023	mauraMolecularEvolutionClassic2023	cHL	1
 CLGN	2016	spinaGeneticsNodalMarginal2016	MZL	2
+CLTC	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 CNBP	2016	spinaGeneticsNodalMarginal2016	MZL	2
 CNGA4	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 CNKSR2	2016	spinaGeneticsNodalMarginal2016	MZL	2
@@ -342,6 +346,7 @@ DOCK1	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
 DOCK2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 DOCK5	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 DOCK6	2017	jalladesExomeSequencingIdentifies2017	MZL	2
+DOCK8	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 DOLK	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 DPYD	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 DSC2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -373,6 +378,7 @@ EBF1	2015	reichelFlowSortingExome2015	cHL	2
 ECGF1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 ECT2L	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 EDNRB	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
+EDRF1	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 EEF1A1	2015	greenMutationsEarlyFollicular2015	FL	1
 EEF1A1	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	1
 EEF1A1	2015	reichelFlowSortingExome2015	cHL	1
@@ -386,6 +392,7 @@ EIF2AK3	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 EIF2AK4	2014	zhangGenomicLandscapeMantle2014	MCL	2
 EIF2C4	2012	loveGeneticLandscapeMutations2012	BL	3
 EIF4A1	2019	paneaWholeGenomeLandscape2019	BL	2
+EIF4A2	2018	renGeneticLandscapeHepatitis2018	DLBCL	1
 ELP2	2012	schmitzBurkittLymphomaPathogenesis2012	BL	2
 EML2	2012	loveGeneticLandscapeMutations2012	BL	3
 ENTPD3	2012	loveGeneticLandscapeMutations2012	BL	3
@@ -393,6 +400,7 @@ EP300	2011	pasqualucciInactivatingMutationsAcetyltransferase2011	DLBCL	1
 EP300	2011	pasqualucciInactivatingMutationsAcetyltransferase2011	FL	1
 EP300	2012	rossiCodingGenomeSplenic2012	MZL	1
 EP300	2017	mataAnalysisMutationalLandscape2017	cHL	2
+EPB41	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 EPHA3	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 EPHA5	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 EPHA7	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -613,7 +621,7 @@ IGLL5	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	1
 IGLL5	2026	camusInterimAssessmentCirculating2026	PMBL	2
 IGLL5	2019	deschGenotypingCirculatingTumor2020	cHL	2
 IKBKB	2011	rossiAlterationBIRC3Multiple2011	MZL	2
-IKBKB	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
+IKBKB	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
 IKBKB	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 IKBKB	2019	wienandGenomicAnalysesFlowsorted2019	cHL	1
 IKBKE	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	2
@@ -621,8 +629,9 @@ IKZF3	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 IKZF3	2019	paneaWholeGenomeLandscape2019	BL	2
 IKZF3	2019	chapuyGenomicAnalysesPMBL2019	PMBL	2
 IKZF3	2024	aligDistinctHodgkinLymphoma2024	cHL	2
+IL10RA	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 IL13RA1	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
-IL16	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
+IL16	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
 IL1RAPL2	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
 IL4R	2021	dunsCharacterizationDLBCLPMBL2021	DLBCL	1
 IL4R	2018	viganoSomaticIL4RMutations2018	PMBL	1
@@ -636,6 +645,7 @@ IQGAP1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 IQUB	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 IRF1	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	2
 IRF2BP2	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	1
+IRF2BP2	2014	brunoMutationalAnalysisPrimary2014	DLBCL	1
 IRF4	2023	drevalGeneticSubdivisionsFollicular2023	FL	2
 IRF4	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 IRF4	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	1
@@ -698,6 +708,7 @@ KLF4	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 KLHL14	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	1
 KLHL21	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 KLHL26	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
+KLHL42	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 KLHL6	2016	ganapathiGeneticLandscapeDural2016	MZL	1
 KLHL6	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 KLHL6	2011	morinFrequentMutationHistonemodifying2011	FL	1
@@ -752,7 +763,7 @@ MAGT1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 MAL2	2023	mauraMolecularEvolutionClassic2023	cHL	2
 MALAT1	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 MAP2K1	2016	louissaintPediatrictypeNodalFollicular2016	FL	1
-MAP2K1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
+MAP2K1	2017	reddyGeneticFunctionalDrivers2017	DLBCL	1
 MAP2K3	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 MAP3K14	2011	rossiAlterationBIRC3Multiple2011	MZL	1
 MAP3K6	2012	loveGeneticLandscapeMutations2012	BL	3
@@ -768,6 +779,7 @@ MCRS1	2012	rossiCodingGenomeSplenic2012	MZL	2
 MECOM	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 MED12L	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 MED13L	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+MED16	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 MEF2B	2013	beaLandscapeSomaticMutations2013	MCL	1
 MEF2B	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 MEF2B	2011	morinFrequentMutationHistonemodifying2011	FL	1
@@ -899,7 +911,7 @@ P2RY8	2014	muppidiLossSignalingGa132014	BL	1
 P2RY8	2023	drevalGeneticSubdivisionsFollicular2023	FL	2
 P2RY8	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	1
 P2RY8	2023	mauraMolecularEvolutionClassic2023	cHL	1
-PABPC1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
+PABPC1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	2
 PABPC4L	2019	paneaWholeGenomeLandscape2019	BL	3
 PACRG	2016	spinaGeneticsNodalMarginal2016	MZL	2
 PADI1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -983,6 +995,7 @@ POU2AF1	2017	krysiakRecurrentSomaticMutations2017	FL	1
 POU2F2	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	1
 POU2F2	2017	krysiakRecurrentSomaticMutations2017	FL	1
 PPARGC1A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+PPP1R9B	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 PPP2R2B	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 PPP2R5A	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 PPP4C	2021	hubschmannMutationalMechanismsShaping2021	FL	2
@@ -999,6 +1012,7 @@ PRKDC	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 PRKDC	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 PROS1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 PRPS1	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
+PRRC2C	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 PRSS22	2012	loveGeneticLandscapeMutations2012	BL	3
 PRSS7	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 PTCH1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
@@ -1025,7 +1039,7 @@ PXK	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 PZP	2023	russler-germainMutationsAssociatedProgression2023	FL	2
 RAB19	2023	mauraMolecularEvolutionClassic2023	cHL	2
 RAB3GAP1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
-RAC2	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	2
+RAC2	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	1
 RAD9A	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	3
 RAF1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 RAF1	2017	jalladesExomeSequencingIdentifies2017	MZL	2
@@ -1050,7 +1064,7 @@ RET	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 RET	2012	loveGeneticLandscapeMutations2012	BL	3
 REV3L	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 RFC1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
-RFTN1	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
+RFTN1	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	1
 RFX7	2019	grandeGenomewideDiscoverySomatic2019	BL	1
 RFX7	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	1
 RGAG1	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
@@ -1098,6 +1112,7 @@ SCG3	2016	spinaGeneticsNodalMarginal2016	MZL	2
 SCYL1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 SDK2	2015	novakWholeexomeAnalysisReveals2015	DLBCL	2
 SEC14L5	2015	novakWholeexomeAnalysisReveals2015	DLBCL	2
+SEC24C	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 SEL1L3	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	2
 SEMA3A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 SEMA3D	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -1129,6 +1144,7 @@ SIN3A	2019	grandeGenomewideDiscoverySomatic2019	BL	1
 SLC16A7	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 SLC16A8	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 SLC17A6	2013	beaLandscapeSomaticMutations2013	MCL	2
+SLC1A5	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 SLC29A2	2012	loveGeneticLandscapeMutations2012	BL	3
 SLC34A2	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	2
 SLC38A8	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
@@ -1242,6 +1258,7 @@ TNFRSF14	2024	aligDistinctHodgkinLymphoma2024	cHL	2
 TNIP1	2018	tiacciPervasiveMutationsJAKSTAT2018	cHL	2
 TNIP2	2017	vandenbrandRecurrentMutationsGenes2017	MZL	2
 TNPO1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
+TNRC18	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 TNRC6B	2013	beaLandscapeSomaticMutations2013	MCL	2
 TNRC6B	2021	sobeskyIndepthCellfreeDNA2021	cHL	2
 TOP2A	2012	schmitzBurkittLymphomaPathogenesis2012	BL	2
@@ -1254,6 +1271,9 @@ TP53	2012	rossiCodingGenomeSplenic2012	MZL	1
 TP53	2004	wildaInactivationARFMDM2p53Pathway2004	BL	1
 TP53	2016	mansouriFrequentNFKBIEDeletions2016	PMBL	1
 TP53	1996	chenP53MutationsHodgkins1996	cHL	1
+TP53BP1	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
+TP63	2018	renGeneticLandscapeHepatitis2018	DLBCL	1
+TP73	2018	renGeneticLandscapeHepatitis2018	DLBCL	1
 TPP1	2021	hubschmannMutationalMechanismsShaping2021	FL	2
 TPR	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 TPRKB	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -1269,8 +1289,9 @@ TRIM2	2015	novakWholeexomeAnalysisReveals2015	DLBCL	2
 TRIM37	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 TRIP11	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 TRIP11	2015	reichelFlowSortingExome2015	cHL	2
+TRIP12	2016	parkWholeexomeTranscriptomeSequencing2016	DLBCL	1
 TRPM6	2013	beaLandscapeSomaticMutations2013	MCL	2
-TRRAP	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+TRRAP	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	2
 TRRAP	2012	rossiCodingGenomeSplenic2012	MZL	2
 TSC2	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 TSC22D1	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
@@ -1298,11 +1319,13 @@ VANGL1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 VAX1	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 VMA21	2017	krysiakRecurrentSomaticMutations2017	FL	1
 VMP1	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	2
+VMP1	2018	renGeneticLandscapeHepatitis2018	DLBCL	1
 VPS13A	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 VWA7	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 WAC	2017	reddyGeneticFunctionalDrivers2017	DLBCL	3
 WAC	2012	rossiCodingGenomeSplenic2012	MZL	2
 WDFY3	2013	morinMutationalStructuralAnalysis2013	DLBCL	2
+WDR24	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 WDR65	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 WDR66	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 WDR67	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
@@ -1318,6 +1341,7 @@ WNK1	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	2
 WNK2	2019	paneaWholeGenomeLandscape2019	BL	2
 WNK4	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 WT1	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+XBP1	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 XDH	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 XIRP2	2023	russler-germainMutationsAssociatedProgression2023	FL	2
 XPO1	2016	mareschalWholeExomeSequencing2016	DLBCL	1
@@ -1329,6 +1353,7 @@ ZAN	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 ZBTB7A	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 ZBTB7A	2017	reddyGeneticFunctionalDrivers2017	DLBCL	3
 ZC3H12A	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	1
+ZC3H12D	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 ZCCHC7	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
 ZEB2	2017	reddyGeneticFunctionalDrivers2017	DLBCL	2
 ZFAT	2017	reddyGeneticFunctionalDrivers2017	DLBCL	3
@@ -1352,6 +1377,7 @@ ZNF385B	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	2
 ZNF423	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
 ZNF439	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 ZNF474	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
+ZNF516	2020	wrightProbabilisticClassificationTool2020	DLBCL	2
 ZNF521	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 ZNF608	2017	krysiakRecurrentSomaticMutations2017	FL	2
 ZNF608	2013	morinMutationalStructuralAnalysis2013	DLBCL	1
