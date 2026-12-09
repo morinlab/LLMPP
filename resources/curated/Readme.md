@@ -424,6 +424,21 @@ Rules:
 - **Any gene with a cited role in the pathway can be a member**, whatever its tier (e.g. SYK in BCR signalling). Figures apply their own rules (tier, whether the gene is loaded) when they are built.
 - **Roles (loss or gain of function) aren't recorded here.** They come from the curated mutation effect and the driver tables.
 
+### Pathway references
+
+[`pathway_references.tsv`](pathway_references.tsv) records the reviews a pathway's membership follows as a whole, so the members that are textbook biochemistry (no `citekey` in `pathways.tsv`) have a source. One row per pathway and review; a pathway can have several (e.g. one for its canonical and one for its non-canonical branch).
+
+| Column | Meaning |
+|:--|:--|
+| `slug` | The pathway, as in `pathways.tsv`. |
+| `scope` | What part of the pathway the review covers, e.g. `non-canonical NF-κB signalling`. |
+| `citekey`, `pmid` | The review. |
+| `notes` | Optional caveats. |
+
+Rules:
+- **Reviews, not books** (journal reviews or perspectives only, never books or chapters).
+- **Gene-specific sources stay in `pathways.tsv`.** A member whose place in the pathway isn't covered by these reviews needs its own `citekey`.
+
 ### Pathway edges
 
 [`pathway_edges.tsv`](pathway_edges.tsv) records directed relationships between members of a pathway, for drawing pathway maps. One row per relationship; a gene pair can have several rows (e.g. a feedback loop, or two mechanisms). Pathways can have members without any edges.
