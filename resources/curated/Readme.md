@@ -15,7 +15,7 @@ These lists are meant to be comprehensive lists of genes that are (reportedly) e
 |BCL7A|1|1|1|
 |CCND3|1|1|1|
 |CREBBP|1|1|1|
-|EZH2|1|1|1|
+|EZH2|1|1|3|
 |FOXO1|1|1|1|
 |GNA13|1|1|1|
 |GNAI2|1|1|1|
@@ -292,7 +292,7 @@ The core gene list at the time this document was prepared is shown below. _This 
 
 ### Burkitt lymphoma
 
-The master curated list for BL including DLBCL genes that have been scrutinized within BL is can be found in `bl_genes.tsv` (or [here](bl_genes.tsv)). 
+The master curated list for BL including DLBCL genes that have been scrutinized within BL is can be found in `bl_genes.tsv` (or [here](bl_genes.tsv)). As in the cHL list, Tier 3 can also hold, case by case, a gene whose reported BL mutations more likely reflect other diagnoses or variants of unknown significance, with the reason in `Notes` (EZH2, December 2026: its Y641 mutations mark DLBCL/HGBCL; see `gene_evidence.tsv`).
 
 ### Follicular lymphoma
 
@@ -318,8 +318,8 @@ Each gene list records two studies per gene: the first report (`citekey`) and, f
 | `gene` | HGNC symbol; must be on the entity's gene list (any tier). |
 | `entity` | `DLBCL`, `FL`, `BL`, `MCL`, `MZL`, `PMBCL`, `cHL` or `PBL`. |
 | `citekey`, `pmid` | The study; `citekey` must have a row in `misc/citations_details.tsv`. `pmid` may be left blank and is then taken from there. |
-| `role` | `supporting`: a further report of recurrent coding mutation in the entity, beyond the first report and confirmation. `functional`: functional data on the mutations in an appropriate model. `contested`: a study (often the first report or the confirmation itself) whose evidence for this gene is doubtful; say why in `note`. |
-| `evidence` | `genome`, `exome`, `panel`, `ctDNA`, `functional` or `other`. |
+| `role` | `supporting`: a further report of recurrent coding mutation in the entity, beyond the first report and confirmation. `functional`: functional data on the mutations in an appropriate model. `contested`: a study (often the first report or the confirmation itself) whose evidence for this gene is doubtful; say why in `note`. `against`: a study that looked for mutations in the gene in this entity and found them absent or rare, or presented them as a feature of another entity. |
+| `evidence` | `genome`, `exome`, `panel`, `ctDNA`, `functional` or `other` (e.g. RNA-seq). |
 | `note` | What the study shows for the gene, or why it is contested. |
 
 A `supporting` row uses the same bar as a confirmation (the gene is presented as a finding, not only in a threshold figure or a full-panel heatmap). This file doesn't change tiers: a tier still follows from `citekey` and `Additional_Support` under the rules above, and a tier change made because of a `contested` row is recorded in the list's `Notes` as well.

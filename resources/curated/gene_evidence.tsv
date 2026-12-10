@@ -1,3 +1,10 @@
 gene	entity	citekey	pmid	role	evidence	note
 NOTCH2	cHL	santisteban-espejoPathogenicVariantsAssociated2024	38473705	contested	panel	Origin study. Only 1 of its 15 NOTCH2 mutations (W2436*) truncates the PEST domain; the rest are missense of unknown significance (supplementary data; lymphopedia-site #9).
 NOTCH2	cHL	veltmaatMolecularProfilingCellfree2025	40198333	contested	ctDNA	Confirming study. Reported NOTCH2 missense mutations only, none PEST-truncating (lymphopedia-site #9).
+EZH2	BL	loveGeneticLandscapeMutations2012	23143597	contested	exome	Origin study. EZH2 in 7% of 59 BLs (8 cell lines), most without matched normals; mutation types not given. Panea 2019 (same group) does not mention EZH2.
+EZH2	BL	maSubtypespecificCooccurringGenetic2022	33792219	contested	panel	5/108 BLs (Y641N/F/S/H, D293G; none with matched normals, 2 molecular BL by expression); not significant within BL (MutSig2CV q = 0.18, Table S4); enriched in FL, under-represented in BL (Table S13). Shown only in the whole-cohort oncoplot.
+EZH2	BL	schmitzBurkittLymphomaPathogenesis2012	22885699	against	other	RNA-seq of 28 BL biopsies and 13 cell lines: EZH2 mutated in 0/41 (Table 1); "rarely if ever mutated in BL".
+EZH2	BL	thomasGeneticSubgroupsInform2023		against	genome	EZH2 in 1.7% of 230 BLs, at similar or higher rates in DLBCL; EZH2 hotspot mutations called "uncharacteristic of BL" and used to flag BLs that classify as DLBCL.
+EZH2	cHL	mauraMolecularEvolutionClassic2023	36723991	contested	genome	Former confirmer. EZH2 mutated in 1 of 61 tumours (Y646F and E645D in one exome, VAF ~0.15; Table S4); significant only by hotspot dN/dS, and "high confidence driver: no" (Table S5). Replaced by Aoki 2026.
+EZH2	cHL	spinaCirculatingTumorDNA2018	29449275	against	ctDNA	80 patients: epigenetic genes mutated in 35% "with the exception of EZH2, whose druggable mutations were rare in cHL".
+EZH2	cHL	tiacciPervasiveMutationsJAKSTAT2018	29650799	against	exome	34 microdissected HRS exomes: KMT2D, CREBBP, EP300 and EZH2, "which are frequent in diffuse large and follicular B-cell lymphoma, were only occasionally observed in cHL".
