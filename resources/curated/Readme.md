@@ -309,6 +309,21 @@ The master curated list for FL including DLBCL genes that have been scrutinized 
 
 `pbl_genes.tsv` (PBL) was started in December 2026 from the PBL sequencing studies of patient tumours (Garcia-Reyero 2021, Liu 2020, Leeman-Neill 2022, Ramis-Zaldivar 2021, Frontzek 2021, Witte 2022, Chen 2024, Pomares 2025; Montes-Moreno 2017 for PRDM1). Columns follow the cHL list: `citekey`/`earliest_description` is the first study presenting the gene as recurrently mutated in PBL, and `Additional_Support` the first later study from another group that makes it Tier 1. The same rules as for cHL apply: threshold figures and full-panel heatmaps don't count on their own, and aSHM targets (SOCS1, PIM1, SGK1, KLHL6, DTX1, MYC) are held at Tier 2. The Santander studies (Montes-Moreno 2017, Garcia-Reyero 2021, Pomares 2025) count as one group; Liu 2020 and Leeman-Neill 2022 (both Columbia, no shared authors) count as two. Left off: PRDM1 (its reported variants are SNPs or single cases; its role in PBL is deletion), genes Liu 2020 names only in a "1–5%" summary sentence, Frontzek 2021's repeat-region or unvalidated significant genes (e.g. ATN1, ATXN3), Witte 2022's significant genes outside its text (its MutSigCV figure isn't q-filtered; HNRNPUL2 and LNP1 are identical recurrent indels) and Pomares 2025's low-allele-fraction, tumour-only genes (e.g. PABPC1, PRRC2C). Chen 2024 was read from its abstract only.
 
+### Further evidence for listed genes
+
+Each gene list records two studies per gene: the first report (`citekey`) and, for Tier 1, the first independent confirmation (`Additional_Support`). [`gene_evidence.tsv`](gene_evidence.tsv) records any other study bearing on a listed gene, one row per gene, entity, study and role. It was started in December 2026 so that further reports, and doubts about the studies already cited, have a place other than `Notes`.
+
+| Column | Meaning |
+|:--|:--|
+| `gene` | HGNC symbol; must be on the entity's gene list (any tier). |
+| `entity` | `DLBCL`, `FL`, `BL`, `MCL`, `MZL`, `PMBCL`, `cHL` or `PBL`. |
+| `citekey`, `pmid` | The study; `citekey` must have a row in `misc/citations_details.tsv`. `pmid` may be left blank and is then taken from there. |
+| `role` | `supporting`: a further report of recurrent coding mutation in the entity, beyond the first report and confirmation. `functional`: functional data on the mutations in an appropriate model. `contested`: a study (often the first report or the confirmation itself) whose evidence for this gene is doubtful; say why in `note`. |
+| `evidence` | `genome`, `exome`, `panel`, `ctDNA`, `functional` or `other`. |
+| `note` | What the study shows for the gene, or why it is contested. |
+
+A `supporting` row uses the same bar as a confirmation (the gene is presented as a finding, not only in a threshold figure or a full-panel heatmap). This file doesn't change tiers: a tier still follows from `citekey` and `Additional_Support` under the rules above, and a tier change made because of a `contested` row is recorded in the list's `Notes` as well.
+
 ### aSHM regions
 
 The curated aSHM regions are in `aSHM/somatic_hypermutation_locations_GRCh37.txt` and `aSHM/somatic_hypermutation_locations_hg38.txt` (one row per region: chromosome, start, end, gene, region name, regulatory comment). These two files are the single source of the catalogue: the Lymphopedia reference database, GAMBLR.chat and the GAMBLR.data package (its `somatic_hypermutation_locations` and `*_ashm_regions` objects) are all built from them, so changes are made here and nowhere else. `aSHM/somatic_hypermutation_locations_GRCh37.bed` is the same GRCh37 regions in BED format, regenerated from the txt file whenever it changes. _Contributors willing to help fill in regions you think need to be added to this list are encouraged to submit a GitHub issue and we'll review the data we have to determine if this is warranted._

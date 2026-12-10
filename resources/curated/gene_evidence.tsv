@@ -1,0 +1,3 @@
+gene	entity	citekey	pmid	role	evidence	note
+NOTCH2	cHL	santisteban-espejoPathogenicVariantsAssociated2024	38473705	contested	panel	Origin study. Only 1 of its 15 NOTCH2 mutations (W2436*) truncates the PEST domain; the rest are missense of unknown significance (supplementary data; lymphopedia-site #9).
+NOTCH2	cHL	veltmaatMolecularProfilingCellfree2025	40198333	contested	ctDNA	Confirming study. Reported NOTCH2 missense mutations only, none PEST-truncating (lymphopedia-site #9).
