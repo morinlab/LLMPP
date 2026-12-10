@@ -27,7 +27,7 @@ bcr-signalling_e6	BCR signalling	BTK	PLCG2	activates	phosphorylation			rodriguez
 bcr-signalling_e7	BCR signalling	PLCG2	PRKCB	activates	second messenger		textbook			DAG (textbook)
 bcr-signalling_e8	BCR signalling	PRKCB	CARD11	activates	phosphorylation			shinoharaPKCBetaRegulates2005	16301747	Exit to NF-kB (CBM complex). Escaped by: CARD11 coiled-coil mutations (constitutive; Lenz 2008, PMID 18323416)
 bcr-signalling_e9	BCR signalling	SYK	PIK3CD	activates	phosphorylation			okadaBCAPTyrosineKinase2000	11163197	Via BCAP/CD19 adaptors
-bcr-signalling_e10	BCR signalling	PIK3R1	PIK3CD	inhibits	binding			yuRegulationP85p110Phosphatidylinositol1998	9488453	p85 stabilises and restrains p110 (shown for p110alpha)
+bcr-signalling_e10	BCR signalling	PIK3R1	PIK3CD	inhibits	binding			yuRegulationP85P1101998	9488453	p85 stabilises and restrains p110 (shown for p110alpha)
 bcr-signalling_e11	BCR signalling	PIK3CD	AKT1	activates	second messenger		textbook			PIP3 (textbook)
 bcr-signalling_e12	BCR signalling	TCL1A	AKT1	activates	binding			laineProtooncogeneTCL1Akt2000	10983986	AKT co-activator; also Pekarsky 2000 (PMID 10716693)
 bcr-signalling_e13	BCR signalling	ITPKB	AKT1	inhibits	second messenger			marechalInositol1345tetrakisphosphateControls2007	17709751	IP4 competes with PIP3 for PH-domain binding
@@ -59,10 +59,10 @@ nf-kb-signalling_e13	NF-κB signalling	TNFAIP3	TRAF6	inhibits	deubiquitination		
 nf-kb-signalling_e14	NF-κB signalling	TNIP1	TNFAIP3	activates	binding		textbook			ABIN-1, an A20-binding adaptor needed for A20 function (textbook)
 nf-kb-signalling_e15	NF-κB signalling	TNIP2	TNFAIP3	activates	binding		textbook			ABIN-2, an A20-binding inhibitor of NF-kB (textbook)
 nf-kb-signalling_e16	NF-κB signalling	MALT1	TNFAIP3	inhibits	cleavage			coornaertCellAntigenReceptor2008	18223652	Paracaspase cleavage inactivates A20 (shown in T cells)
-nf-kb-signalling_e17	NF-κB signalling	MALT1	ZC3H12A	inhibits	cleavage			uehataMalt1inducedCleavageRegnase12013	23706741	Paracaspase cleavage of Regnase-1 (shown in CD4 T cells)
+nf-kb-signalling_e17	NF-κB signalling	MALT1	ZC3H12A	inhibits	cleavage			uehataMalt1InducedCleavageRegnase12013	23706741	Paracaspase cleavage of Regnase-1 (shown in CD4 T cells)
 nf-kb-signalling_e18	NF-κB signalling	ZC3H12A	NFKBIZ	inhibits	mRNA decay			minoRegnase1RoquinRegulate2015a	26000482	Regnase-1 cleaves target mRNAs at 3' UTR stem-loops shared with roquin; in ABC DLBCL, MALT1 cleavage of regnase-1 de-represses NFKBIZ (Wimberger 2023, PMID 37623434). Escaped by: NFKBIZ 3' UTR mutations (Arthur 2018, PMID 30275490)
-nf-kb-signalling_e19	NF-κB signalling	TRAF3	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkBActivation2008	18997794	TRAF3-TRAF2-cIAP complex ubiquitinates NIK for degradation; also Vallabhapurapu 2008 (PMID 18997792)
-nf-kb-signalling_e20	NF-κB signalling	BIRC3	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkBActivation2008	18997794	cIAP E3 ligase in the TRAF3 complex; also Vallabhapurapu 2008 (PMID 18997792). Escaped by: BIRC3-MALT1 fusion, which cleaves NIK to a stable kinase (Rosebeck 2011, PMID 21273489)
+nf-kb-signalling_e19	NF-κB signalling	TRAF3	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkappaBActivation2008	18997794	TRAF3-TRAF2-cIAP complex ubiquitinates NIK for degradation; also Vallabhapurapu 2008 (PMID 18997792)
+nf-kb-signalling_e20	NF-κB signalling	BIRC3	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkappaBActivation2008	18997794	cIAP E3 ligase in the TRAF3 complex; also Vallabhapurapu 2008 (PMID 18997792). Escaped by: BIRC3-MALT1 fusion, which cleaves NIK to a stable kinase (Rosebeck 2011, PMID 21273489)
 nf-kb-signalling_e21	NF-κB signalling	REL	NFKBIA	activates	transcriptional		textbook			Negative feedback: NF-kB induces IkBalpha (textbook)
 nf-kb-signalling_e22	NF-κB signalling	REL	TNFAIP3	activates	transcriptional		textbook			Negative feedback: NF-kB induces A20 (textbook)
 nf-kb-signalling_e23	NF-κB signalling	KLHL6	RC3H2	inhibits	degradation	ABC DLBCL		choiLossKLHL6Promotes2018	29695787	Kelch-domain binding targets roquin2 (not roquin1) for degradation. Abolished by: KLHL6 mutations that disrupt CUL3 binding or ligase activity
@@ -73,7 +73,7 @@ nf-kb-signalling_e27	NF-κB signalling	RC3H1	TNFAIP3	inhibits	mRNA decay			murak
 nf-kb-signalling_e28	NF-κB signalling	RC3H1	NFKBIZ	inhibits	mRNA decay			jeltschCleavageRoquinRegnase12014	25282160	Roquin-1 represses the Nfkbiz 3' UTR together with regnase-1 (T cells); in ABC DLBCL, MALT1 cleavage of roquin-1/2 de-represses NFKBIZ (Wimberger 2023, PMID 37623434)
 nf-kb-signalling_e29	NF-κB signalling	MALT1	RC3H1	inhibits	cleavage	ABC DLBCL	cell line	wimbergerOncogeneinducedMALT1Protease2023	37623434	Paracaspase cleavage of roquin-1/2 (and regnase-1) downstream of mutant CARD11 and API2-MALT1; first shown in T cells (Jeltsch 2014, PMID 25282160)
 nf-kb-signalling_e30	NF-κB signalling	TRAF2	MAP3K14	inhibits	ubiquitination			vallabhapurapuNonredundantComplementaryFunctions2008	18997792	TRAF2 recruits cIAPs to TRAF3-bound NIK. Abolished by: TRAF2 mutations in MCL (Rahal 2014, PMID 24362935)
-nf-kb-signalling_e31	NF-κB signalling	BIRC2	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkBActivation2008	18997794	cIAP1 E3 ligase in the TRAF3 complex; redundant with cIAP2 (BIRC3)
+nf-kb-signalling_e31	NF-κB signalling	BIRC2	MAP3K14	inhibits	ubiquitination			zarnegarNoncanonicalNFkappaBActivation2008	18997794	cIAP1 E3 ligase in the TRAF3 complex; redundant with cIAP2 (BIRC3)
 nf-kb-signalling_e32	NF-κB signalling	MAP3K14	CHUK	activates	phosphorylation			senftlebenActivationIKKalphaSecond2001	11520989	NIK activates IKKalpha; CHUK is a context node here (not a pathway member)
 nf-kb-signalling_e33	NF-κB signalling	CHUK	NFKB2	activates	phosphorylation			senftlebenActivationIKKalphaSecond2001	11520989	IKKalpha phosphorylation triggers p100 processing to p52; also Xiao 2001 (PMID 11239468)
 nf-kb-signalling_e34	NF-κB signalling	NFKB2	RELB	binds	binding		textbook			p52:RELB is the non-canonical NF-kB dimer; unprocessed p100 holds RELB in the cytoplasm (textbook)

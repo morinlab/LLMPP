@@ -216,8 +216,8 @@ The core gene list at the time this document was prepared is shown below. _This 
 |HIST2H2BE|1|TRUE|NA||chapuyMolecularSubtypesDiffuse2018|29713087||||FALSE
 |HLA-A|1|FALSE|NA||lohrDiscoveryPrioritizationSomatic2012|22343534|LOF|34050029|fangazioGeneticMechanismsHLAI2021|TRUE
 |HLA-B|1|FALSE|NA||lohrDiscoveryPrioritizationSomatic2012|22343534|LOF|34050029|fangazioGeneticMechanismsHLAI2021|TRUE
-|HLA-C|1|FALSE|NA||chapuyMolecularSubtypesDiffuse2018|29713087|LOF|34050029|fangazioGeneticMechanismsHLAI2021|FALSE
-|HLA-DMB|1|FALSE|NA||hubschmannMutationalMechanismsShaping2021|33953289||||FALSE
+|HLA-C|1|FALSE|NA||schmitzGeneticsPathogenesisDiffuse2018|29641966|LOF|34050029|fangazioGeneticMechanismsHLAI2021|FALSE
+|HLA-DMB|1|FALSE|NA||schmitzGeneticsPathogenesisDiffuse2018|29641966||||FALSE
 |HNRNPU|1|FALSE|NA||reddyGeneticFunctionalDrivers2017|28985567||||FALSE
 |HVCN1|1|FALSE|NA||chapuyMolecularSubtypesDiffuse2018|29713087||||FALSE
 |IKZF3|1|FALSE|NA||morinFrequentMutationHistonemodifying2011|21796119|GOF|33689703|lazarianHotspotMutationTranscription2021|FALSE
@@ -323,6 +323,10 @@ Each gene list records two studies per gene: the first report (`citekey`) and, f
 | `note` | What the study shows for the gene, or why it is contested. |
 
 A `supporting` row uses the same bar as a confirmation (the gene is presented as a finding, not only in a threshold figure or a full-panel heatmap). This file doesn't change tiers: a tier still follows from `citekey` and `Additional_Support` under the rules above, and a tier change made because of a `contested` row is recorded in the list's `Notes` as well.
+
+A doubt about a whole study, rather than about one gene, goes in the `caveat` column of `misc/citations_details.tsv` (e.g. Burkhardt 2022: suspected inclusion of BCL2-translocated double-hit cases among its adult BLs). A caveat is documentation only: it doesn't stop the study serving as a first report or confirmation. Studies a caveat relies on are cited as `[@citekey]` and need their own row in `citations_details.tsv`.
+
+Citekeys throughout these files (gene lists, `gene_evidence.tsv`, `citations_details.tsv`, caveats, copy-number, rearrangement and pathway tables) are those of the maintained bibliography in the Lymphopedia site repository (`morinlab.bib`, plus `extra_references.bib` for references not yet in the Zotero export). `morinlab.bib` in this repository is a link to that file. The reference database build warns about any citekey missing from it. When a gene that rests on such a study is reviewed, the finding goes in `gene_evidence.tsv`.
 
 ### aSHM regions
 

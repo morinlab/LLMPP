@@ -195,7 +195,7 @@ CD58	2016	duboisNextGenerationSequencingDiffuse2016	PMBL	1
 CD70	2023	russler-germainMutationsAssociatedProgression2023	FL	2
 CD70	2011	morinFrequentMutationHistonemodifying2011	DLBCL	1
 CD70	2024	aligDistinctHodgkinLymphoma2024	cHL	2
-CD74	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	2
+CD74	2018	arthurGenomewideDiscoverySomatic2018	DLBCL	3
 CD74	2024	aligDistinctHodgkinLymphoma2024	cHL	2
 CD79A	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
 CD79A	2012	rossiCodingGenomeSplenic2012	MZL	2
@@ -422,7 +422,7 @@ EXTL3	2013	zhangGeneticHeterogeneityDiffuse2013	DLBCL	3
 EZH1	2017	jalladesExomeSequencingIdentifies2017	MZL	2
 EZH2	2010	morinSomaticMutationsAltering2010	DLBCL	1
 EZH2	2010	morinSomaticMutationsAltering2010	FL	1
-EZH2	2012	loveGeneticLandscapeMutations2012	BL	1
+EZH2	2012	loveGeneticLandscapeMutations2012	BL	3
 EZH2	2019	mottokIntegrativeGenomicAnalysis2019	PMBL	1
 EZH2	2021	sobeskyIndepthCellfreeDNA2021	cHL	1
 EZR	2019	deschGenotypingCirculatingTumor2020	cHL	2
@@ -587,12 +587,12 @@ HLA-A	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	1
 HLA-A	2019	deschGenotypingCirculatingTumor2020	cHL	2
 HLA-B	2012	lohrDiscoveryPrioritizationSomatic2012	DLBCL	1
 HLA-B	2019	wienandGenomicAnalysesFlowsorted2019	cHL	2
-HLA-C	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	1
+HLA-C	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	1
 HLA-C	2023	gomezUltraDeepSequencingReveals2023	cHL	2
 HLA-DMA	2018	chapuyMolecularSubtypesDiffuse2018	DLBCL	2
-HLA-DMB	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	1
+HLA-DMB	2018	schmitzGeneticsPathogenesisDiffuse2018	DLBCL	1
 HLA-DQA1	2021	hubschmannMutationalMechanismsShaping2021	DLBCL	3
-HLA-DQB1	2022	burkhardtClinicalRelevanceMolecular2022	BL	2
+HLA-DQB1	2022	burkhardtClinicalRelevanceMolecular2022	BL	3
 HLA-DRB1	2020	fanComprehensiveCharacterizationDriver2020	DLBCL	3
 HMGB1	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2
 HNF1B	2011	pasqualucciAnalysisCodingGenome2011	DLBCL	2

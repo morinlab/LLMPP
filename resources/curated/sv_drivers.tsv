@@ -7,7 +7,7 @@ BCL6	DLBCL	3q27 rearrangement	IGH;IGK;IGL;non-IG	yeCloningBcl6Locus1993;kerckaer
 BCL6	FL	3q27 rearrangement	IGH;IGK;IGL;non-IG	yeCloningBcl6Locus1993;kerckaertLAZ3NovelZincfinger1993	8504412;8220427	Discovery: the first cloning of the rearrangement (in DLBCL).
 CCND1	MCL	t(11;14)	IGH	tsujimotoMolecularCloningChromosomal1984	6610211	Cloned as the bcl-1 breakpoint; the gene was identified as cyclin D1 (PRAD1) later.
 FOXP1	MZL	t(3;14)	IGH	streubelT314p141q32InvolvingIGH2005	15703784	MALT lymphoma.
-FOXP1	DLBCL	FOXP1 rearrangement	IGH;non-IG	wlodarskaFOXP1GeneHighly2005a	15944719	
+FOXP1	DLBCL	FOXP1 rearrangement	IGH;non-IG	wlodarskaFOXP1GeneHighly2005	15944719	
 MALT1	MZL	t(11;18)	BIRC3	dierlammApoptosisInhibitorGene1999	10339464	MALT lymphoma; BIRC3 (API2)::MALT1 fusion.
 CIITA	PMBCL	CIITA fusions	non-IG	steidlMHCClassII2011	21368758	Also in classic Hodgkin lymphoma.
 CD274	PMBCL	CD274 rearrangement	non-IG	twaGenomicRearrangementsInvolving2014	24497532	

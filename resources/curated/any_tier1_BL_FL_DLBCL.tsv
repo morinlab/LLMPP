@@ -180,7 +180,7 @@ CD22	2			No
 CD274	2			No
 CD36	2			No
 CD44	2			No
-CD74	2			No
+CD74	3			No
 CDH9	2			No
 CEP164	2			No
 CNOT2	2			No
@@ -790,7 +790,7 @@ GGTLA4			2	No
 GTSE1			2	No
 HIST1H3D			2	No
 HIST1H4J			2	No
-HLA-DQB1			2	No
+HLA-DQB1			3	No
 KANK2			2	No
 KLHL26			2	No
 MYO18A			2	No

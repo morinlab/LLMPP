@@ -61,7 +61,7 @@ NF-κB signalling	nf-kb-signalling	Roquin mRNA decay	16	RC3H2	roquin-2	choiLossK
 NF-κB signalling	nf-kb-signalling	Non-canonical	17	TRAF3				
 NF-κB signalling	nf-kb-signalling	Non-canonical	18	BIRC3	cIAP2			
 NF-κB signalling	nf-kb-signalling	Non-canonical	19	TRAF2		rahalPharmacologicalGenomicProfiling2014	24362935	TRAF2-TRAF3-cIAP complex that ubiquitinates NIK for degradation; TRAF2 or BIRC3 mutated in 15% of MCL, with NIK dependence (Rahal 2014)
-NF-κB signalling	nf-kb-signalling	Non-canonical	20	BIRC2	cIAP1	zarnegarNoncanonicalNFkBActivation2008	18997794	cIAP1; E3 ligase in the TRAF3 complex, redundant with cIAP2 (BIRC3), its neighbour at 11q22
+NF-κB signalling	nf-kb-signalling	Non-canonical	20	BIRC2	cIAP1	zarnegarNoncanonicalNFkappaBActivation2008	18997794	cIAP1; E3 ligase in the TRAF3 complex, redundant with cIAP2 (BIRC3), its neighbour at 11q22
 NF-κB signalling	nf-kb-signalling	Non-canonical	21	MAP3K14	NIK			
 NF-κB signalling	nf-kb-signalling	Non-canonical	22	NFKB2	p100/p52			
 NF-κB signalling	nf-kb-signalling	NF-κB transcription	23	REL	c-REL			Copy number driver (2p16.1 gain/amplification); not recurrently mutated

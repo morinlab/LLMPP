@@ -71,7 +71,7 @@ GTSE1	2				schmitzBurkittLymphomaPathogenesis2012	22885699
 HIST1H3D	2	TRUE	PASS	3	paneaWholeGenomeLandscape2019	31558468					
 HIST1H3I	2	TRUE	PASS	4	paneaWholeGenomeLandscape2019	31558468					
 HIST1H4J	2	TRUE	PASS	3	paneaWholeGenomeLandscape2019	31558468					
-HLA-DQB1	2				burkhardtClinicalRelevanceMolecular2022	35794096					
+HLA-DQB1	3				burkhardtClinicalRelevanceMolecular2022	35794096					Retired to Tier 3 on review (December 2026): Burkhardt 2022, its only source, never mentions HLA genes in its text or figures; the gene came from its supplementary data. HLA-DQB1 is highly polymorphic, so panel calls are prone to germline false positives, and no other BL study reports it. Burkhardt 2022 may also include BCL2-translocated (double-hit) cases among its adult BLs.
 IKZF3	2	TRUE	PASS	3	paneaWholeGenomeLandscape2019	31558468					
 IRF8	2	TRUE	PASS	4	paneaWholeGenomeLandscape2019	31558468					
 KANK2	2				schmitzBurkittLymphomaPathogenesis2012	22885699					
