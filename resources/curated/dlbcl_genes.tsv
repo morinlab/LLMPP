@@ -63,7 +63,7 @@ HLA-A	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	34050029	f
 HLA-B	1	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534	LOF	34050029	fangazioGeneticMechanismsHLAI2021	TRUE	schmitzGeneticsPathogenesisDiffuse2018
 HLA-C	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087	LOF	34050029	fangazioGeneticMechanismsHLAI2021	FALSE	fanComprehensiveCharacterizationDriver2020
 HLA-DMB	1	FALSE	NA		hubschmannMutationalMechanismsShaping2021	33953289				FALSE	NA
-HNRNPU	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	NA
+HNRNPU	1	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567	LOF	42126254	qureshiHNRNPUMutationsRedirect2026	FALSE	NA
 HVCN1	1	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	arthurGenomewideDiscoverySomatic2018
 IKZF3	1	FALSE	NA		morinFrequentMutationHistonemodifying2011	21796119	GOF	33689703	lazarianHotspotMutationTranscription2021	FALSE	morinMutationalStructuralAnalysis2013
 IL10RA	2	FALSE	NA		schmitzGeneticsPathogenesisDiffuse2018	29641966				FALSE	
@@ -234,7 +234,7 @@ HIST1H2BO	2	FALSE	NA		lohrDiscoveryPrioritizationSomatic2012	22343534				FALSE
 HLA-DMA	2	FALSE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	
 HNF1B	2	FALSE	NA		pasqualucciAnalysisCodingGenome2011	21804550				FALSE	
 HNRNPD	2	FALSE	NA		reddyGeneticFunctionalDrivers2017	28985567				FALSE	
-HNRNPH1	2	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292				FALSE	
+HNRNPH1	2	FALSE	NA		pararajalingamCodingNoncodingDrivers2020	32160292	GOF	32160292	pararajalingamCodingNoncodingDrivers2020	FALSE	
 ID3	1	FALSE	NA		duboisNextGenerationSequencingDiffuse2016	26819451				TRUE	schmitzGeneticsPathogenesisDiffuse2018
 IFNGR1	2	FALSE	PASS	4	morinMutationalStructuralAnalysis2013	23699601				FALSE	
 IGLL5	1	TRUE	NA		chapuyMolecularSubtypesDiffuse2018	29713087				FALSE	

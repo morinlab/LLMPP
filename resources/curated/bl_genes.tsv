@@ -14,7 +14,7 @@ FOXO1	1				schmitzBurkittLymphomaPathogenesis2012	22885699	GOF	23460611	trinhAna
 GNA13	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	26616858	ohayreInactivatingMutationsGNA132016	loveGeneticLandscapeMutations2012
 GNAI2	1				grandeGenomewideDiscoverySomatic2019	30617194				thomasGeneticSubgroupsInform2023
 HIST1H1E	1	TRUE			grandeGenomewideDiscoverySomatic2019	30617194	LOF	33299181	yusufovaHistoneH1Loss2021	paneaWholeGenomeLandscape2019
-HNRNPU	1	TRUE			paneaWholeGenomeLandscape2019	31558468				thomasGeneticSubgroupsInform2023
+HNRNPU	1	TRUE			paneaWholeGenomeLandscape2019	31558468	LOF	42126254	qureshiHNRNPUMutationsRedirect2026	thomasGeneticSubgroupsInform2023
 ID3	1				schmitzBurkittLymphomaPathogenesis2012	22885699	LOF	22885699	schmitzBurkittLymphomaPathogenesis2012	loveGeneticLandscapeMutations2012
 KMT2D	1				grandeGenomewideDiscoverySomatic2019	30617194	LOF	26366712	zhangDisruptionKMT2DPerturbs2015	paneaWholeGenomeLandscape2019
 MYC	1	TRUE			johnstonCmycHypermutationBurkitts1992	1297477	GOF	38565249	freieGermlinePointMutation2024	loveGeneticLandscapeMutations2012
